@@ -1,0 +1,29 @@
+{
+  "c13_profe_ingles": [
+    ["cover", "Tu propio\nprofe de inglés\ngratis", "5 prompts para practicar con la IA"],
+    ["prompt", "1", "Conversa\nconmigo", "Actúa como mi profe de inglés.\nConversemos sobre [tema]\ncon frases cortas. Corrige\nmis errores al final."],
+    ["prompt", "2", "Corrige mi\nmensaje", "Corrige este texto en inglés,\nexplica cada error en español\ny dame una versión natural:\n[pega tu texto]"],
+    ["prompt", "3", "Ensaya tu\nentrevista", "Hazme una entrevista de\ntrabajo en inglés para\n[puesto], una pregunta a la\nvez. Dame consejos al final."],
+    ["prompt", "4", "Vocabulario\nde tu trabajo", "Dame 15 palabras en inglés\nque uso en [mi trabajo], con\ntraducción y un ejemplo\nde frase para cada una."],
+    ["prompt", "5", "Examen\nrápido", "Hazme 10 preguntas de\ninglés nivel [básico], de una\nen una. Espera mi respuesta\ny corrígeme si fallo."],
+    ["cta"]
+  ],
+  "c14_app_sin_programar": [
+    ["cover", "Crea tu propia\napp sin saber\nprogramar", "Gratis con los Artefactos de Claude"],
+    ["card", "1", "Activa la\nfunción", "Entra a claude.ai con tu\ncuenta gratis. En Configuración\n> Capacidades enciende\ncrear y editar archivos."],
+    ["card", "2", "Describe\ntu idea", "Pídelo en un chat normal:\n\"Crea una calculadora de\nganancias para mi tienda\ncon costo, precio y margen\""],
+    ["card", "3", "Pruébala\ny ajusta", "La app aparece al lado del\nchat. Pide cambios con tus\npalabras: \"más grande\",\n\"agrega un botón\"..."],
+    ["card", "4", "Ideas para\nempezar", "Un juego de preguntas para\ntus hijos, un control de\ngastos, un menú semanal\no un cronómetro de estudio."],
+    ["card", "!", "Ten en\ncuenta", "El plan gratis tiene límite\nde uso. Funciones como\nguardar datos o conectar\napps son de pago (Pro)."],
+    ["cta"]
+  ],
+  "c15_que_ia_gratis": [
+    ["cover", "¿Qué IA gratis\nusar para\ncada cosa?", "ChatGPT, Gemini o Claude: elige bien"],
+    ["card", "1", "Crear\nimágenes", "ChatGPT y Gemini crean\ny editan imágenes gratis.\n\nAmbas tienen un límite\nde uso en el plan gratis."],
+    ["card", "2", "Investigar\na fondo", "Gemini incluye Deep Research\nen su plan gratis: busca en\nla web y te arma un informe\ncon fuentes. Tiene límite."],
+    ["card", "3", "Hablar\npor voz", "El modo de voz de ChatGPT\ny Gemini Live son gratis.\n\nIdeales para practicar\no pensar en voz alta."],
+    ["card", "4", "Crear una\nmini app", "Los Artefactos de Claude\nson gratis: describes una\ncalculadora, juego o página\ny la tienes lista al lado."],
+    ["card", "!", "El mejor\ntruco", "No te cases con una sola.\nPrueba la misma pregunta\nen dos y quédate con la\nrespuesta que más te sirva."],
+    ["cta"]
+  ]
+}
