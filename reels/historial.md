@@ -78,3 +78,4 @@
 | 74 | 2026-11-28 | ¿Y si la IA organiza tu amigo secreto? Reglas, mensaje para el grupo e ideas de regalo con tope con ChatGPT (caso real) | video listo, falta programar 18:00 |
 | 75 | 2026-11-29 | Haz tu Excel sin saber Excel: control de gastos con fórmulas creado desde el chat de Claude, plan gratis (pasos) | video listo, falta programar 10:00 |
 | 76 | 2026-11-29 | Deja que la IA programe por ti: 3 cosas sin ser programador con Claude Code, plan Pro (web del negocio, ordenar archivos, juntar Excel) (lista) | video listo, falta programar 12:00 |
+| 77 | 2026-11-29 | ¿Y si la IA pensara antes de responderte? Comparar dos planes de celular con el botón Think de ChatGPT gratis (caso real) | video listo, falta programar 18:00 |
