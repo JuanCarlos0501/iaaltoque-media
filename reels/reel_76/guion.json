@@ -1,0 +1,21 @@
+{
+ "id": "reel_76",
+ "titulo": "Deja que la IA programe por ti: 3 cosas que haces sin ser programador",
+ "descripcion": "Claude Code es la IA de Anthropic que escribe y ejecuta código por ti. No necesitas terminal: está en la pestaña Code de la app de escritorio de Claude y en la web. Ojo: es de pago, viene con el plan Pro de Claude (20 dólares al mes, o 17 al mes pagando el año). 3 usos sin saber programar: la web de tu negocio, ordenar cientos de archivos y juntar varios Excel en un informe. Revisa siempre lo que hizo antes de usarlo 💻",
+ "hashtags": ["#IA", "#ClaudeCode", "#Claude", "#Anthropic", "#SinProgramar", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["La IA programa", "por ti"], "pill": "Sin ser programador",
+   "say": "¿Y si la IA programara por ti, aunque nunca hayas escrito una línea de código? Mira tres cosas que puedes hacer."},
+  {"type": "list", "badge": "LA HERRAMIENTA", "title": ["Claude Code,", "de Anthropic"], "items": ["Sin terminal", "App de escritorio y web", "Plan Pro: 20 USD/mes"],
+   "say": "Se llama Claude Code, de Anthropic. Le explicas lo que quieres y él escribe el código. Ojo: es de pago, viene con el plan Pro, de veinte dólares al mes."},
+  {"type": "step", "n": 1, "title": ["La web de", "tu negocio"], "lines": ["Describe tu negocio,", "tus precios y", "tu WhatsApp"],
+   "say": "Uno: la web de tu negocio. Le cuentas qué vendes, tus precios y tu WhatsApp, y te arma la página lista para ver."},
+  {"type": "step", "n": 2, "title": ["Ordena", "tus archivos"], "lines": ["Cientos de fotos", "o facturas en", "carpetas por fecha"],
+   "say": "Dos: ordena tus archivos. Cientos de fotos o facturas, renombradas y guardadas en carpetas por fecha, en segundos."},
+  {"type": "step", "n": 3, "title": ["Junta tus", "Excel"], "lines": ["Varios archivos", "en un solo informe", "con totales"],
+   "say": "Tres: junta varios Excel, por ejemplo las ventas de cada mes, en un solo informe con totales."},
+  {"type": "list", "badge": "OJO", "title": ["Revisa", "antes de usar"], "items": ["Pide que te explique", "Prueba con copias"],
+   "say": "Antes de aceptar cambios, pídele que te explique qué hizo, y prueba primero con una copia de tus archivos."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
