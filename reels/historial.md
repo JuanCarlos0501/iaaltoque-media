@@ -76,3 +76,4 @@
 | 72 | 2026-11-28 | Tu foto profesional para el CV sin fotógrafo: selfie convertida en foto de CV con ChatGPT (pasos) | video listo, falta programar 10:00 |
 | 73 | 2026-11-28 | Deja que la IA lea tu correo por ti: 3 usos gratis de Gemini en Gmail (resumen, Ayúdame a escribir, respuestas sugeridas) (lista) | video listo, falta programar 12:00 |
 | 74 | 2026-11-28 | ¿Y si la IA organiza tu amigo secreto? Reglas, mensaje para el grupo e ideas de regalo con tope con ChatGPT (caso real) | video listo, falta programar 18:00 |
+| 75 | 2026-11-29 | Haz tu Excel sin saber Excel: control de gastos con fórmulas creado desde el chat de Claude, plan gratis (pasos) | video listo, falta programar 10:00 |

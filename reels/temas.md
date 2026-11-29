@@ -5,7 +5,7 @@ Antes de usar un tema, vuelve a verificarlo en la web (función, plan, precio, d
 Si una función es de pago, dilo en la narración y en la descripción ("con el plan Pro, unos 20 dólares al mes").
 
 ## Claude (Anthropic): plan gratis
-- [ ] **Deja que la IA haga tu Excel por ti** (pasos): Claude crea y edita Excel, Word, PowerPoint y PDF desde el chat, también en el plan gratis (desde feb 2026). Ejemplo: control de gastos con fórmulas.
+- [x] ✅ reel 75 **Deja que la IA haga tu Excel por ti** (pasos): Claude crea y edita Excel, Word, PowerPoint y PDF desde el chat, también en el plan gratis (desde feb 2026). Ejemplo: control de gastos con fórmulas.
 - [ ] **Tu propio asistente que aprende tus tareas, gratis** (lista): Skills de Claude en el plan gratis. 3 usos: formato de informe del trabajo, respuestas a clientes, resumen semanal.
 - [ ] **Conecta la IA con tus apps sin programar** (lista): Conectores de Claude en el plan gratis (Canva, Notion, Slack…). 3 usos concretos.
 - [ ] **Una IA que recuerda lo que le contaste** (pasos): memoria de Claude (se activa en la web o la app). Verificar si está en el plan gratis.
