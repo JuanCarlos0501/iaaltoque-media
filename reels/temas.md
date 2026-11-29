@@ -14,7 +14,7 @@ Si una función es de pago, dilo en la narración y en la descripción ("con el 
 ## Claude Code y Anthropic (de pago: plan Pro de Claude, ~20 USD/mes; confirmar en claude.com/pricing)
 - [ ] **Crea tu propia página web sin saber programar** (caso real): un emprendedor le describe su negocio a Claude Code y obtiene su web. Decir claramente que necesita el plan Pro.
 - [ ] **Deja que la IA ordene tus archivos por ti** (caso real): Claude Code renombra y ordena en carpetas cientos de fotos o facturas.
-- [ ] **La IA que programa por ti, explicado en 1 minuto** (lista): qué es Claude Code, para qué sirve sin ser programador y cuánto cuesta.
+- [x] ✅ reel 76 **La IA que programa por ti, explicado en 1 minuto** (lista): qué es Claude Code, para qué sirve sin ser programador y cuánto cuesta.
 - [ ] **La empresa detrás de Claude salió a bolsa: ¿qué cambia para ti?** (curiosidad, máx. 1): debut de Anthropic en Wall Street (CNN en Español, 18 nov 2026) y nuevo modelo Claude Fable 5.2 (9 nov, planes de pago). Enfocarlo en lo práctico para el usuario.
 - [ ] Novedades a vigilar: Claude Sheets y Whiteboards (beta, 10 nov 2026); tareas programadas en Claude Code. Verificar planes antes de hacer un reel.
 
