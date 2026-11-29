@@ -11,13 +11,15 @@ Documento de marca y guiones: https://claude.ai/artifact/DjzGM379bGwBbW6b371mT1
 - Verificar con búsqueda web cualquier función, precio o dato de una herramienta. Nada inventado.
 - No repetir temas de `reels/historial.md`. Alternar formatos (pasos, lista, comparativa, caso real).
 - Nada de marcas o personajes ajenos dibujados; solo Kusi.
+- Variedad de herramientas (pedido del usuario, 29 nov): no todo Gemini/Google. En los 3 reels de cada día, como máximo 1 de Gemini/Google, al menos 1 de ChatGPT y al menos 1 de Claude (Anthropic). Al menos 2 reels por semana de Claude Code o de novedades de Anthropic.
+  Elige primero de `reels/temas.md` (banco de temas investigados), vuelve a verificarlo y márcalo como usado. Si la función es de pago (p. ej. Claude Code con el plan Pro), dilo en la narración y en la descripción.
 - Ganchos (lo que más funcionó en TikTok, datos de Metricool al 6 nov: "Edita videos sin saber editar" 486 vistas, "Crea tu propio asistente gratis" 214; los tutoriales sueltos de una herramienta, <70):
   - El `hook` y el `titulo` prometen un resultado sorprendente o un "sin saber": "Haz X sin saber X", "Tu propio asistente/tutor/editor gratis", "Deja que la IA haga X por ti".
   - Habla del beneficio para la persona, no del nombre de la herramienta: la herramienta se presenta en la segunda escena.
   - Al menos 2 de los 3 reels del día con este tipo de gancho; el tercero puede ser comparativa o caso real con gancho de curiosidad ("¿Cuál es mejor para…?").
 
 ## Pasos de cada día
-1. Elegir tema: revisar `reels/historial.md`; buscar en la web qué está en tendencia en IA práctica en español.
+1. Elegir tema: revisar `reels/historial.md` y `reels/temas.md`; buscar en la web qué está en tendencia en IA práctica en español.
    No usar vidIQ (dado de baja). Para estadísticas, usar Metricool.
 2. Crear `reels/reel_NN/guion.json` (ver formato en `tools/make_reel.py`). Añadir `titulo`, `descripcion` y `hashtags`.
 3. Voz: `python3 -c "import json,sys;sys.path.insert(0,'tools');from make_reel import narration;open('reels/reel_NN/voz.txt','w').write(narration(json.load(open('reels/reel_NN/guion.json'))))"`
