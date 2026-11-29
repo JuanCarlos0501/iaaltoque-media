@@ -1,0 +1,97 @@
+{
+ "id": "reel_75",
+ "titulo": "Haz tu Excel sin saber Excel: deja que la IA lo arme por ti",
+ "descripcion": "Claude (de Anthropic) crea archivos de Excel de verdad desde el chat, también en el plan gratis. Actívalo en Ajustes, en la opción para crear y editar archivos (en algunas versiones sale como “Ejecución de código y creación de archivos”), describe tu control de gastos y descarga el .xlsx con fórmulas listas. Revisa siempre las fórmulas antes de usarlo. También crea Word, PowerPoint y PDF 📊",
+ "hashtags": [
+  "#IA",
+  "#Claude",
+  "#Excel",
+  "#TrucosIA",
+  "#Productividad",
+  "#IAalToque"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tu Excel listo",
+    "sin saber Excel"
+   ],
+   "pill": "La IA lo arma por ti",
+   "say": "¿Necesitas un Excel con fórmulas y no sabes ni dónde empezar? Deja que la IA lo arme por ti, gratis y en un minuto."
+  },
+  {
+   "type": "list",
+   "badge": "LA HERRAMIENTA",
+   "title": [
+    "Claude,",
+    "plan gratis"
+   ],
+   "items": [
+    "Crea Excel de verdad",
+    "También Word y PDF",
+    "Web, PC y celular"
+   ],
+   "say": "La herramienta es Claude, de Anthropic. Crea archivos de Excel reales desde el chat, también en el plan gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Activa la",
+    "función"
+   ],
+   "lines": [
+    "En Ajustes, activa",
+    "crear y editar",
+    "archivos"
+   ],
+   "say": "Paso uno: entra a Ajustes, busca la opción para crear y editar archivos, y actívala. En el plan gratis ya suele venir encendida."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Describe",
+    "tu Excel"
+   ],
+   "lines": [
+    "Control de gastos",
+    "por mes, totales",
+    "y un gráfico"
+   ],
+   "say": "Paso dos: pídele lo que necesitas. Por ejemplo: un control de gastos por mes, con categorías, totales automáticos y un gráfico."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "title": [
+    "Descarga",
+    "y revisa"
+   ],
+   "lines": [
+    "Baja el archivo",
+    "xlsx y prueba",
+    "las fórmulas"
+   ],
+   "say": "Paso tres: descarga el archivo y ábrelo en Excel. Escribe un gasto de prueba y revisa que los totales cambien bien."
+  },
+  {
+   "type": "list",
+   "badge": "TIP",
+   "title": [
+    "¿Algo",
+    "no cuadra?"
+   ],
+   "items": [
+    "Pídele el cambio",
+    "Te da otra versión"
+   ],
+   "say": "¿Algo no cuadra? Pídele el cambio en el mismo chat, y te devuelve el archivo corregido."
+  },
+  {
+   "type": "cta",
+   "say": "Sigue a IA al Toque, para más trucos como este."
+  }
+ ]
+}

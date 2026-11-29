@@ -1,0 +1,13 @@
+¿Necesitas un Excel con fórmulas y no sabes ni dónde empezar? Deja que la IA lo arme por ti, gratis y en un minuto.
+
+La herramienta es Claude, de Anthropic. Crea archivos de Excel reales desde el chat, también en el plan gratis.
+
+Paso uno: entra a Ajustes, busca la opción para crear y editar archivos, y actívala. En el plan gratis ya suele venir encendida.
+
+Paso dos: pídele lo que necesitas. Por ejemplo: un control de gastos por mes, con categorías, totales automáticos y un gráfico.
+
+Paso tres: descarga el archivo y ábrelo en Excel. Escribe un gasto de prueba y revisa que los totales cambien bien.
+
+¿Algo no cuadra? Pídele el cambio en el mismo chat, y te devuelve el archivo corregido.
+
+Sigue a IA al Toque, para más trucos como este.
