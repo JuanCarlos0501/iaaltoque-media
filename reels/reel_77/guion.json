@@ -1,0 +1,21 @@
+{
+ "id": "reel_77",
+ "titulo": "¿Y si la IA pensara antes de responderte? El botón que casi nadie usa en ChatGPT",
+ "descripcion": "Caso real: Carlos dudaba entre dos planes de celular, uno con promoción de 6 meses. Le pidió a ChatGPT (gratis) que comparara el costo de todo el año y tocó el botón Think (Pensar), que da a la IA más tiempo para los problemas difíciles. Llegó desde agosto de 2026 al plan gratis. Revisa los números con tu contrato antes de decidir 📱",
+ "hashtags": ["#IA", "#ChatGPT", "#TrucosIA", "#Ahorro", "#Tecnologia", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["¿Y si la IA", "pensara antes?"], "pill": "El botón que nadie usa",
+   "say": "¿La IA te respondió rápido, pero mal? Hay un botón gratis que la hace pensar antes de responder. Mira lo que hizo Carlos."},
+  {"type": "list", "badge": "EL CASO", "title": ["Carlos y", "dos planes"], "items": ["Plan A: 6 meses en promo", "Plan B: precio fijo", "¿Cuál sale más barato?"],
+   "say": "Carlos dudaba entre dos planes de celular. Uno tenía precio de promoción solo seis meses, y el otro, precio fijo todo el año."},
+  {"type": "step", "n": 1, "title": ["El botón", "Think"], "lines": ["En ChatGPT gratis,", "toca Think", "antes de enviar"],
+   "say": "Abrió ChatGPT gratis y, antes de enviar su pregunta, tocó el botón Think, o Pensar. Así la IA piensa más."},
+  {"type": "step", "n": 2, "title": ["Todos", "los datos"], "lines": ["Precios, meses", "de promo y lo", "que pide comparar"],
+   "say": "Le dio todos los datos: precio de cada plan, cuántos meses dura la promoción, y le pidió el costo total de los doce meses."},
+  {"type": "step", "n": 3, "title": ["La", "respuesta"], "lines": ["Cuenta mes a mes", "y muestra cuál", "conviene más"],
+   "say": "ChatGPT hizo la cuenta mes a mes y le mostró que el plan barato al inicio terminaba costando más en el año."},
+  {"type": "list", "badge": "OJO", "title": ["Úsalo para", "lo difícil"], "items": ["Cuentas y problemas", "Revisa tu contrato"],
+   "say": "Usa este botón para cuentas y problemas difíciles. Y revisa siempre los números con tu contrato antes de decidir."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
