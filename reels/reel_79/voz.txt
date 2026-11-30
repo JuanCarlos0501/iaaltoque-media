@@ -1,0 +1,13 @@
+¿Y si la IA pudiera usar tus apps por ti? Un afiche, un hotel o tu playlist, solo pidiéndolo en el chat.
+
+Se llaman Conectores de Claude, y funcionan también en el plan gratis. Claude te los sugiere en el mismo chat.
+
+Uno: conecta Canva y pídele el afiche de tu evento o tu oferta. Claude crea el diseño en tu cuenta de Canva, listo para editar.
+
+Dos: con Tripadvisor, dile a qué ciudad viajas y tu presupuesto. Te compara hoteles con precios y opiniones de otros viajeros.
+
+Tres: conecta Spotify, cuéntale para qué es la música, por ejemplo una reunión familiar, y Claude te arma la playlist.
+
+Ojo: algunas funciones dependen del plan de cada app. Y revisa siempre antes de reservar o pagar.
+
+Sigue a IA al Toque, para más trucos como este.

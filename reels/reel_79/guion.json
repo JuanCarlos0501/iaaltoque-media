@@ -1,0 +1,21 @@
+{
+ "id": "reel_79",
+ "titulo": "Deja que la IA use tus apps por ti: 3 trucos gratis con Claude",
+ "descripcion": "Los Conectores de Claude unen la IA con tus apps, sin programar y también en el plan gratis. 3 usos: un afiche con Canva, comparar hoteles con opiniones de Tripadvisor y armar una playlist en Spotify. Claude te sugiere el conector en el chat o lo buscas en claude.ai/directory/connectors. Algunas funciones dependen del plan de cada app 🔌",
+ "hashtags": ["#IA", "#Claude", "#Canva", "#TrucosIA", "#Productividad", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["La IA usa", "tus apps por ti"], "pill": "Gratis y sin programar",
+   "say": "¿Y si la IA pudiera usar tus apps por ti? Un afiche, un hotel o tu playlist, solo pidiéndolo en el chat."},
+  {"type": "list", "badge": "QUÉ ES", "title": ["Conectores", "de Claude"], "items": ["Unen Claude con tus apps", "También en el plan gratis"],
+   "say": "Se llaman Conectores de Claude, y funcionan también en el plan gratis. Claude te los sugiere en el mismo chat."},
+  {"type": "step", "n": 1, "title": ["Tu afiche", "con Canva"], "lines": ["Pide el afiche", "y la IA lo crea", "en tu Canva"],
+   "say": "Uno: conecta Canva y pídele el afiche de tu evento o tu oferta. Claude crea el diseño en tu cuenta de Canva, listo para editar."},
+  {"type": "step", "n": 2, "title": ["Tu hotel con", "Tripadvisor"], "lines": ["Compara precios", "y opiniones", "de viajeros"],
+   "say": "Dos: con Tripadvisor, dile a qué ciudad viajas y tu presupuesto. Te compara hoteles con precios y opiniones de otros viajeros."},
+  {"type": "step", "n": 3, "title": ["Tu playlist", "en Spotify"], "lines": ["Describe el plan", "y la IA arma", "la playlist"],
+   "say": "Tres: conecta Spotify, cuéntale para qué es la música, por ejemplo una reunión familiar, y Claude te arma la playlist."},
+  {"type": "list", "badge": "OJO", "title": ["Antes de", "usarlo"], "items": ["Algunas apps piden plan", "Revisa antes de reservar"],
+   "say": "Ojo: algunas funciones dependen del plan de cada app. Y revisa siempre antes de reservar o pagar."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
