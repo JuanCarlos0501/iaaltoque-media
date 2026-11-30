@@ -6,13 +6,13 @@ Si una función es de pago, dilo en la narración y en la descripción ("con el 
 
 ## Claude (Anthropic): plan gratis
 - [x] ✅ reel 75 **Deja que la IA haga tu Excel por ti** (pasos): Claude crea y edita Excel, Word, PowerPoint y PDF desde el chat, también en el plan gratis (desde feb 2026). Ejemplo: control de gastos con fórmulas.
-- [ ] **Tu propio asistente que aprende tus tareas, gratis** (lista): Skills de Claude en el plan gratis. 3 usos: formato de informe del trabajo, respuestas a clientes, resumen semanal.
-- [ ] **Conecta la IA con tus apps sin programar** (lista): Conectores de Claude en el plan gratis (Canva, Notion, Slack…). 3 usos concretos.
+- [ ] **Tu propio asistente que aprende tus tareas, gratis** (lista): Skills de Claude en el plan gratis. Ojo (30 nov): crear una skill propia en el plan gratis exige subir un ZIP; 'Grabar una skill' es solo Pro/Mac. Enfocarlo con cuidado. 3 usos: formato de informe del trabajo, respuestas a clientes, resumen semanal.
+- [x] ✅ reel 79 **Conecta la IA con tus apps sin programar** (lista): Conectores de Claude en todos los planes (blog de Claude, 23 abr 2026). Usados: Canva, Tripadvisor, Spotify.
 - [ ] **Una IA que recuerda lo que le contaste** (pasos): memoria de Claude (se activa en la web o la app). Verificar si está en el plan gratis.
 - [ ] **¿Cuál hace mejor tu presentación gratis: Claude o ChatGPT?** (comparativa): los dos crean archivos de PowerPoint.
 
 ## Claude Code y Anthropic (de pago: plan Pro de Claude, ~20 USD/mes; confirmar en claude.com/pricing)
-- [ ] **Crea tu propia página web sin saber programar** (caso real): un emprendedor le describe su negocio a Claude Code y obtiene su web. Decir claramente que necesita el plan Pro.
+- [x] ✅ reel 78 **Crea tu propia página web sin saber programar** (hecho como pasos): un emprendedor le describe su negocio a Claude Code y obtiene su web. Decir claramente que necesita el plan Pro.
 - [ ] **Deja que la IA ordene tus archivos por ti** (caso real): Claude Code renombra y ordena en carpetas cientos de fotos o facturas.
 - [x] ✅ reel 76 **La IA que programa por ti, explicado en 1 minuto** (lista): qué es Claude Code, para qué sirve sin ser programador y cuánto cuesta.
 - [ ] **La empresa detrás de Claude salió a bolsa: ¿qué cambia para ti?** (curiosidad, máx. 1): debut de Anthropic en Wall Street (CNN en Español, 18 nov 2026) y nuevo modelo Claude Fable 5.2 (9 nov, planes de pago). Enfocarlo en lo práctico para el usuario.
@@ -20,5 +20,5 @@ Si una función es de pago, dilo en la narración y en la descripción ("con el 
 
 ## ChatGPT (OpenAI)
 - [x] ✅ reel 77 **Haz que la IA piense mejor antes de responderte** (pasos): botón Think en el plan gratis (desde ago 2026), para problemas difíciles.
-- [ ] **Tu navegador con IA gratis** (lista): ChatGPT Atlas (gratis; macOS seguro, verificar Windows/móvil). El modo agente es de pago.
+- [x] ❌ DESCARTADO: ChatGPT Atlas cerró el 9 ago 2026 (sin versión Windows). **Tu navegador con IA gratis** (lista): ChatGPT Atlas (gratis; macOS seguro, verificar Windows/móvil). El modo agente es de pago.
 - [ ] **¿Cuál hace mejor tu Excel gratis: ChatGPT o Claude?** (comparativa).
