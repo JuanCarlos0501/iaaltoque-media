@@ -80,3 +80,4 @@
 | 76 | 2026-11-29 | Deja que la IA programe por ti: 3 cosas sin ser programador con Claude Code, plan Pro (web del negocio, ordenar archivos, juntar Excel) (lista) | video listo, falta programar 12:00 |
 | 77 | 2026-11-29 | ¿Y si la IA pensara antes de responderte? Comparar dos planes de celular con el botón Think de ChatGPT gratis (caso real) | video listo, falta programar 18:00 |
 | 78 | 2026-11-30 | Crea la web de tu negocio sin saber programar: Claude Code arma tu página, plan Pro (pasos) | video listo, falta programar 10:00 |
+| 79 | 2026-11-30 | Deja que la IA use tus apps por ti: 3 usos gratis de los Conectores de Claude (afiche en Canva, hotel con Tripadvisor, playlist en Spotify) (lista) | video listo, falta programar 12:00 |
