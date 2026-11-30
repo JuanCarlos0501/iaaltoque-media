@@ -1,0 +1,21 @@
+{
+ "id": "reel_80",
+ "titulo": "¿Y si la IA reparte tu gratificación de diciembre? Así lo hizo Ana con ChatGPT",
+ "descripcion": "Caso real: Ana recibe su gratificación de diciembre (en Perú se paga hasta el 15 de diciembre; si estás en EsSalud viene con un 9% extra). Le pidió a ChatGPT gratis que la repartiera entre deudas, ahorro y fiestas, con tope para regalos y un plan semanal. Revisa tu boleta y tus números antes de decidir 💰",
+ "hashtags": ["#IA", "#ChatGPT", "#Gratificacion", "#Ahorro", "#FinanzasPersonales", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["¿Y si la IA reparte", "tu gratificación?"], "pill": "Antes de gastarla",
+   "say": "¿Tu gratificación de diciembre desaparece en dos semanas? Mira cómo Ana dejó que la IA la repartiera antes de gastar un sol."},
+  {"type": "list", "badge": "EL DATO", "title": ["Gratificación", "de diciembre"], "items": ["Se paga hasta el 15", "EsSalud: 9% extra"],
+   "say": "En Perú, la gratificación de diciembre se paga hasta el quince. Y si estás en EsSalud, llega con un nueve por ciento extra."},
+  {"type": "step", "n": 1, "title": ["Sus", "números"], "lines": ["Monto, deudas", "y gastos de", "las fiestas"],
+   "say": "Ana abrió ChatGPT gratis y le dio sus números: cuánto recibe, cuánto debe en la tarjeta y cuánto quiere gastar en las fiestas."},
+  {"type": "step", "n": 2, "title": ["El", "reparto"], "lines": ["Primero la deuda,", "luego ahorro,", "y el resto fiestas"],
+   "say": "Le pidió repartirla así: primero la deuda que más intereses cobra, luego un ahorro, y el resto para Navidad."},
+  {"type": "step", "n": 3, "title": ["Tope y", "plan semanal"], "lines": ["Tope para regalos", "y cuánto gastar", "cada semana"],
+   "say": "ChatGPT le armó una tabla con el monto de cada parte, un tope para regalos y cuánto puede gastar cada semana hasta enero."},
+  {"type": "list", "badge": "OJO", "title": ["Antes de", "decidir"], "items": ["Revisa tu boleta", "Tú decides, no la IA"],
+   "say": "Revisa el monto en tu boleta y tus cuentas. La IA te ordena, pero la decisión es tuya."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
