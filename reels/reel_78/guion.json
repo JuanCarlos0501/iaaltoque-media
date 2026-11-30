@@ -1,0 +1,21 @@
+{
+ "id": "reel_78",
+ "titulo": "Crea la web de tu negocio sin saber programar: la IA la hace por ti",
+ "descripcion": "Con Claude Code en la web (claude.ai, pestaña Code) le describes tu negocio con tus palabras y la IA arma tu página: portada, servicios y botón de WhatsApp. Ojo: Claude Code es de pago, viene con el plan Pro de Claude (unos 20 dólares al mes) y te pide conectar una cuenta gratis de GitHub, donde se guarda tu web. Revisa precios y datos antes de publicar 💻",
+ "hashtags": ["#IA", "#ClaudeCode", "#Claude", "#Emprendedores", "#TrucosIA", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["Tu web", "sin programar"], "pill": "La IA la hace por ti",
+   "say": "¿Tu negocio no tiene página web porque no sabes programar? Deja que la IA la haga por ti, solo con tus palabras."},
+  {"type": "step", "n": 1, "title": ["Abre", "Claude Code"], "lines": ["claude.ai,", "pestaña Code", "(plan Pro)"],
+   "say": "Entra a claude.ai y abre la pestaña Code. Es Claude Code, la IA que programa por ti. Ojo, es de pago: viene con el plan Pro, unos veinte dólares al mes."},
+  {"type": "step", "n": 2, "title": ["Conecta", "GitHub"], "lines": ["Cuenta gratis", "donde se guarda", "tu web"],
+   "say": "Te pedirá conectar una cuenta de GitHub. Es gratis, y ahí se guarda tu web."},
+  {"type": "step", "n": 3, "title": ["Describe", "tu negocio"], "lines": ["Qué vendes,", "precios, colores", "y tu WhatsApp"],
+   "say": "Ahora escríbele como a una persona: qué vendes, tus precios, tus colores y tu número de WhatsApp. Pídele una web sencilla para celular."},
+  {"type": "step", "n": 4, "title": ["Pide", "cambios"], "lines": ["Otro color,", "más fotos,", "otro texto"],
+   "say": "Claude Code arma la página y te la muestra. Si algo no te gusta, pídele cambios: otro color, otro texto o una sección nueva."},
+  {"type": "list", "badge": "OJO", "title": ["Antes de", "publicar"], "items": ["Revisa precios y datos", "Prueba en tu celular"],
+   "say": "Antes de publicar, revisa tus precios y datos, y pruébala en tu celular."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}

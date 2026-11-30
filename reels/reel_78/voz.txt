@@ -1,0 +1,13 @@
+¿Tu negocio no tiene página web porque no sabes programar? Deja que la IA la haga por ti, solo con tus palabras.
+
+Entra a claude.ai y abre la pestaña Code. Es Claude Code, la IA que programa por ti. Ojo, es de pago: viene con el plan Pro, unos veinte dólares al mes.
+
+Te pedirá conectar una cuenta de GitHub. Es gratis, y ahí se guarda tu web.
+
+Ahora escríbele como a una persona: qué vendes, tus precios, tus colores y tu número de WhatsApp. Pídele una web sencilla para celular.
+
+Claude Code arma la página y te la muestra. Si algo no te gusta, pídele cambios: otro color, otro texto o una sección nueva.
+
+Antes de publicar, revisa tus precios y datos, y pruébala en tu celular.
+
+Sigue a IA al Toque, para más trucos como este.
