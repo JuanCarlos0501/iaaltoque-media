@@ -1,0 +1,21 @@
+{
+ "id": "reel_81",
+ "titulo": "Traduce como nativo sin saber inglés: tu traductor gratis con ChatGPT",
+ "descripcion": "ChatGPT Translate es la página de traducción gratis de ChatGPT (chatgpt.com/translate): más de 50 idiomas, detecta el idioma solo y, a diferencia de un traductor común, te deja ajustar el tono (más formal, más natural, más simple). Ideal para un correo de trabajo o un mensaje a un cliente. Revisa nombres, cifras y datos antes de enviar 🌎",
+ "hashtags": ["#IA", "#ChatGPT", "#Traductor", "#Ingles", "#TrucosIA", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["Traduce como nativo", "sin saber inglés"], "pill": "Gratis",
+   "say": "¿Tienes que escribir en inglés y no sabes inglés? Tu propio traductor gratis, que además cuida el tono."},
+  {"type": "list", "badge": "QUÉ ES", "title": ["ChatGPT", "Translate"], "items": ["Gratis en el navegador", "Más de 50 idiomas"],
+   "say": "Se llama ChatGPT Translate. Es gratis, funciona en el navegador y traduce más de cincuenta idiomas."},
+  {"type": "step", "n": 1, "title": ["Entra a", "la página"], "lines": ["chatgpt.com/translate", "elige el idioma", "de destino"],
+   "say": "Paso uno: entra a chatgpt punto com barra translate y elige a qué idioma quieres traducir. El idioma de origen lo detecta solo."},
+  {"type": "step", "n": 2, "title": ["Pega", "tu texto"], "lines": ["Tu correo", "o tu mensaje", "en español"],
+   "say": "Paso dos: escribe o pega tu texto en español, por ejemplo el correo para pedir un presupuesto a un proveedor de afuera."},
+  {"type": "step", "n": 3, "title": ["Ajusta", "el tono"], "lines": ["Más formal,", "más natural", "o más simple"],
+   "say": "Paso tres: aquí está el truco. Pídele que suene más formal para el trabajo, más natural, o más simple, y la traducción se adapta."},
+  {"type": "list", "badge": "OJO", "title": ["Antes de", "enviar"], "items": ["Revisa nombres y cifras", "No pegues datos privados"],
+   "say": "Ojo: revisa nombres, cifras y fechas antes de enviarlo, y no pegues contraseñas ni datos privados."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
