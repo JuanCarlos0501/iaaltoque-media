@@ -82,3 +82,4 @@
 | 78 | 2026-11-30 | Crea la web de tu negocio sin saber programar: Claude Code arma tu página, plan Pro (pasos) | video listo, falta programar 10:00 |
 | 79 | 2026-11-30 | Deja que la IA use tus apps por ti: 3 usos gratis de los Conectores de Claude (afiche en Canva, hotel con Tripadvisor, playlist en Spotify) (lista) | video listo, falta programar 12:00 |
 | 80 | 2026-11-30 | ¿Y si la IA reparte tu gratificación de diciembre? Deuda, ahorro, tope de regalos y plan semanal con ChatGPT gratis (caso real) | video listo, falta programar 18:00 |
+| 81 | 2026-12-01 | Traduce como nativo sin saber inglés: tu traductor gratis con ChatGPT Translate, ajustando el tono (pasos) | video listo, falta programar 10:00 |
