@@ -1,0 +1,11 @@
+¿Qué IA gratis te arma mejor una presentación para el trabajo o el cole? Comparamos Claude y ChatGPT.
+
+Claude, la IA de Anthropic, crea el archivo de PowerPoint desde el chat, también en el plan gratis. Le pides el tema y te lo da para descargar, sin tener PowerPoint instalado.
+
+ChatGPT tiene un complemento oficial que trabaja dentro de PowerPoint, en una barra lateral. Funciona con la cuenta gratis, pero con uso limitado.
+
+Mi veredicto: si no tienes PowerPoint, o quieres el archivo listo rápido, usa Claude. Si ya trabajas en PowerPoint y quieres ayuda ahí mismo, usa ChatGPT.
+
+Tip: dale tus propios datos y revisa cada diapositiva antes de presentar.
+
+Sigue a IA al Toque, para más trucos como este.

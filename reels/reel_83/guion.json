@@ -1,0 +1,19 @@
+{
+ "id": "reel_83",
+ "titulo": "¿Cuál te arma mejor tu presentación gratis: Claude o ChatGPT?",
+ "descripcion": "Comparativa gratis: Claude crea el archivo de PowerPoint desde el chat (también en el plan gratis) y te lo da para descargar, sin tener PowerPoint. ChatGPT para PowerPoint es un complemento que trabaja dentro de PowerPoint, en una barra lateral; en el plan gratis tiene uso limitado. Si no tienes PowerPoint, Claude; si ya trabajas en PowerPoint, ChatGPT. Revisa siempre los datos de tus diapositivas 📊",
+ "hashtags": ["#IA", "#Claude", "#ChatGPT", "#PowerPoint", "#TrucosIA", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["¿Cuál arma mejor", "tu presentación?"], "pill": "Claude vs ChatGPT",
+   "say": "¿Qué IA gratis te arma mejor una presentación para el trabajo o el cole? Comparamos Claude y ChatGPT."},
+  {"type": "list", "badge": "CLAUDE", "title": ["Crea el", "archivo"], "items": ["Gratis desde el chat", "Te da el PowerPoint", "No necesitas Office"],
+   "say": "Claude, la IA de Anthropic, crea el archivo de PowerPoint desde el chat, también en el plan gratis. Le pides el tema y te lo da para descargar, sin tener PowerPoint instalado."},
+  {"type": "list", "badge": "CHATGPT", "title": ["Dentro de", "PowerPoint"], "items": ["Complemento oficial", "Barra lateral", "Gratis con uso limitado"],
+   "say": "ChatGPT tiene un complemento oficial que trabaja dentro de PowerPoint, en una barra lateral. Funciona con la cuenta gratis, pero con uso limitado."},
+  {"type": "list", "badge": "VEREDICTO", "title": ["¿Cuál", "elijo?"], "items": ["Sin PowerPoint: Claude", "Ya lo usas: ChatGPT"],
+   "say": "Mi veredicto: si no tienes PowerPoint, o quieres el archivo listo rápido, usa Claude. Si ya trabajas en PowerPoint y quieres ayuda ahí mismo, usa ChatGPT."},
+  {"type": "list", "badge": "TIP", "title": ["Antes de", "presentar"], "items": ["Dale tus datos reales", "Revisa cada diapositiva"],
+   "say": "Tip: dale tus propios datos y revisa cada diapositiva antes de presentar."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
