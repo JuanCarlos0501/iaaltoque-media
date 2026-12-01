@@ -1,0 +1,21 @@
+{
+ "id": "reel_82",
+ "titulo": "Tu propio asistente que se acuerda de ti, gratis: 3 trucos con la memoria de Claude",
+ "descripcion": "Desde marzo de 2026 la memoria de Claude también está en el plan gratis. 3 usos: actívala en Ajustes para no repetir tu contexto en cada chat, trae lo que ChatGPT ya sabe de ti con la opción de importar memoria (función experimental), y usa el chat de incógnito cuando no quieras que recuerde nada. Puedes ver y borrar lo que recuerda cuando quieras 🧠",
+ "hashtags": ["#IA", "#Claude", "#Anthropic", "#TrucosIA", "#Productividad", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["Tu asistente que", "se acuerda de ti"], "pill": "Gratis",
+   "say": "¿Cansado de explicarle lo mismo a la IA en cada chat? Ten tu propio asistente que se acuerda de ti, gratis."},
+  {"type": "list", "badge": "QUÉ ES", "title": ["Memoria", "de Claude"], "items": ["Gratis desde marzo", "Recuerda tu contexto"],
+   "say": "Es la memoria de Claude, la IA de Anthropic. Desde marzo también está en el plan gratis, y recuerda lo que le cuentas entre chats."},
+  {"type": "step", "n": 1, "title": ["Actívala", "en Ajustes"], "lines": ["Ajustes, busca", "Memoria y activa", "la de tus chats"],
+   "say": "Uno: entra a Ajustes, busca Memoria y activa la memoria de tus chats. Desde ahí, ya no repites tu trabajo ni tus proyectos."},
+  {"type": "step", "n": 2, "title": ["Trae lo que", "sabe ChatGPT"], "lines": ["Usa la opción", "de importar", "memoria"],
+   "say": "Dos: si vienes de ChatGPT, usa la opción de importar memoria. Claude te da un texto para pegar en ChatGPT, y copias la respuesta de vuelta."},
+  {"type": "step", "n": 3, "title": ["Modo", "incógnito"], "lines": ["Un chat que", "no se guarda", "en la memoria"],
+   "say": "Tres: para algo privado, abre un chat de incógnito. Ese chat no se guarda en la memoria."},
+  {"type": "list", "badge": "OJO", "title": ["Tú tienes", "el control"], "items": ["Mira lo que recuerda", "Bórralo cuando quieras"],
+   "say": "Ojo: en Ajustes puedes ver lo que recuerda y borrarlo cuando quieras."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}

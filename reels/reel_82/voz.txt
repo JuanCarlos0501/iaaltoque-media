@@ -1,0 +1,13 @@
+¿Cansado de explicarle lo mismo a la IA en cada chat? Ten tu propio asistente que se acuerda de ti, gratis.
+
+Es la memoria de Claude, la IA de Anthropic. Desde marzo también está en el plan gratis, y recuerda lo que le cuentas entre chats.
+
+Uno: entra a Ajustes, busca Memoria y activa la memoria de tus chats. Desde ahí, ya no repites tu trabajo ni tus proyectos.
+
+Dos: si vienes de ChatGPT, usa la opción de importar memoria. Claude te da un texto para pegar en ChatGPT, y copias la respuesta de vuelta.
+
+Tres: para algo privado, abre un chat de incógnito. Ese chat no se guarda en la memoria.
+
+Ojo: en Ajustes puedes ver lo que recuerda y borrarlo cuando quieras.
+
+Sigue a IA al Toque, para más trucos como este.
