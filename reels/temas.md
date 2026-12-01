@@ -8,7 +8,7 @@ Si una función es de pago, dilo en la narración y en la descripción ("con el 
 - [x] ✅ reel 75 **Deja que la IA haga tu Excel por ti** (pasos): Claude crea y edita Excel, Word, PowerPoint y PDF desde el chat, también en el plan gratis (desde feb 2026). Ejemplo: control de gastos con fórmulas.
 - [ ] **Tu propio asistente que aprende tus tareas, gratis** (lista): Skills de Claude en el plan gratis. Ojo (30 nov): crear una skill propia en el plan gratis exige subir un ZIP; 'Grabar una skill' es solo Pro/Mac. Enfocarlo con cuidado. 3 usos: formato de informe del trabajo, respuestas a clientes, resumen semanal.
 - [x] ✅ reel 79 **Conecta la IA con tus apps sin programar** (lista): Conectores de Claude en todos los planes (blog de Claude, 23 abr 2026). Usados: Canva, Tripadvisor, Spotify.
-- [ ] **Una IA que recuerda lo que le contaste** (pasos): memoria de Claude (se activa en la web o la app). Verificar si está en el plan gratis.
+- [x] ✅ reel 82 **Una IA que recuerda lo que le contaste** (hecho como lista): memoria de Claude, gratis desde marzo 2026; importar memoria de ChatGPT (experimental); chat de incógnito.
 - [ ] **¿Cuál hace mejor tu presentación gratis: Claude o ChatGPT?** (comparativa): los dos crean archivos de PowerPoint.
 
 ## Claude Code y Anthropic (de pago: plan Pro de Claude, ~20 USD/mes; confirmar en claude.com/pricing)
