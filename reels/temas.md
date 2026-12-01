@@ -9,7 +9,7 @@ Si una función es de pago, dilo en la narración y en la descripción ("con el 
 - [ ] **Tu propio asistente que aprende tus tareas, gratis** (lista): Skills de Claude en el plan gratis. Ojo (30 nov): crear una skill propia en el plan gratis exige subir un ZIP; 'Grabar una skill' es solo Pro/Mac. Enfocarlo con cuidado. 3 usos: formato de informe del trabajo, respuestas a clientes, resumen semanal.
 - [x] ✅ reel 79 **Conecta la IA con tus apps sin programar** (lista): Conectores de Claude en todos los planes (blog de Claude, 23 abr 2026). Usados: Canva, Tripadvisor, Spotify.
 - [x] ✅ reel 82 **Una IA que recuerda lo que le contaste** (hecho como lista): memoria de Claude, gratis desde marzo 2026; importar memoria de ChatGPT (experimental); chat de incógnito.
-- [ ] **¿Cuál hace mejor tu presentación gratis: Claude o ChatGPT?** (comparativa): los dos crean archivos de PowerPoint.
+- [x] ✅ reel 83 **¿Cuál hace mejor tu presentación gratis: Claude o ChatGPT?** (comparativa): Claude crea el .pptx desde el chat (gratis); ChatGPT para PowerPoint es un complemento dentro de PowerPoint (Free con uso limitado).
 
 ## Claude Code y Anthropic (de pago: plan Pro de Claude, ~20 USD/mes; confirmar en claude.com/pricing)
 - [x] ✅ reel 78 **Crea tu propia página web sin saber programar** (hecho como pasos): un emprendedor le describe su negocio a Claude Code y obtiene su web. Decir claramente que necesita el plan Pro.
