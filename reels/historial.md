@@ -85,3 +85,4 @@
 | 81 | 2026-12-01 | Traduce como nativo sin saber inglés: tu traductor gratis con ChatGPT Translate, ajustando el tono (pasos) | video listo, falta programar 10:00 |
 | 82 | 2026-12-01 | Tu propio asistente que se acuerda de ti, gratis: 3 usos de la memoria de Claude (activarla, importar desde ChatGPT, chat de incógnito) (lista) | video listo, falta programar 12:00 |
 | 83 | 2026-12-01 | ¿Cuál te arma mejor tu presentación gratis: Claude (crea el PowerPoint desde el chat) o ChatGPT para PowerPoint (complemento)? (comparativa) | video listo, falta programar 18:00 |
+| 84 | 2026-12-02 | Revive tus fotos antiguas sin saber editar: foto rota o borrosa restaurada con ChatGPT gratis, con límite diario (pasos) | video listo, falta programar 10:00 |
