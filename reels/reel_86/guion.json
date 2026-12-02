@@ -1,0 +1,21 @@
+{
+ "id": "reel_86",
+ "titulo": "¿Y si la IA ordena 800 fotos por ti? Así lo hizo Rosa con Claude Code",
+ "descripcion": "Caso real: Rosa tenía 800 fotos del celular mezcladas en una carpeta con nombres como IMG_4521. Le pidió a Claude Code que las ordenara en carpetas por año y mes, según la fecha en que se tomaron, y que las renombrara con la fecha. Primero le pidió el plan, lo revisó y recién ahí le dijo que lo hiciera. Claude Code es de pago: viene con el plan Pro de Claude (unos 20 dólares al mes). Haz una copia de la carpeta antes de empezar 📂",
+ "hashtags": ["#IA", "#ClaudeCode", "#Claude", "#Productividad", "#TrucosIA", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["¿Y si la IA ordena", "800 fotos por ti?"], "pill": "Sin mover un dedo",
+   "say": "¿Tienes cientos de fotos mezcladas y nunca encuentras nada? Mira cómo Rosa dejó que la IA ordenara ochocientas fotos por ella."},
+  {"type": "list", "badge": "LA HERRAMIENTA", "title": ["Claude", "Code"], "items": ["De Anthropic", "Plan Pro: unos $20/mes"],
+   "say": "Usó Claude Code, de Anthropic, que trabaja con los archivos de tu computadora. Ojo, es de pago: viene con el plan Pro de Claude, unos veinte dólares al mes."},
+  {"type": "step", "n": 1, "title": ["Primero,", "una copia"], "lines": ["Copió la carpeta", "de fotos por si", "algo sale mal"],
+   "say": "Primero, Rosa hizo una copia de su carpeta de fotos, por si algo salía mal."},
+  {"type": "step", "n": 2, "title": ["Su", "pedido"], "lines": ["Carpetas por", "año y mes, y", "renombrar con fecha"],
+   "say": "Luego le pidió: ordena estas fotos en carpetas por año y mes, según la fecha en que se tomaron, y ponles la fecha en el nombre."},
+  {"type": "step", "n": 3, "title": ["Revisó", "el plan"], "lines": ["Le pidió el plan", "antes de mover", "nada"],
+   "say": "El truco: le pidió que primero le mostrara el plan, sin mover nada. Lo revisó, y recién ahí le dijo: hazlo."},
+  {"type": "list", "badge": "RESULTADO", "title": ["En", "minutos"], "items": ["Fotos por año y mes", "Nombres con fecha"],
+   "say": "En minutos tenía sus fotos ordenadas por año y mes, con la fecha en cada nombre."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
