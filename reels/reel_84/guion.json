@@ -1,0 +1,21 @@
+{
+ "id": "reel_84",
+ "titulo": "Revive tus fotos antiguas sin saber editar: tu restaurador gratis con ChatGPT",
+ "descripcion": "Sube una foto vieja, rota o borrosa a ChatGPT y pídele una restauración conservadora: quita rayas y manchas, mejora la nitidez y, si quieres, le da color. Funciona en el plan gratis, con un límite de imágenes por día. Ojo: la IA no repara la foto original, crea una versión nueva, así que compara las caras y guarda siempre la original. Ideal para regalar en Navidad 🎄📸",
+ "hashtags": ["#IA", "#ChatGPT", "#FotosAntiguas", "#RestaurarFotos", "#TrucosIA", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["Revive tus fotos", "sin saber editar"], "pill": "Gratis",
+   "say": "¿Tienes una foto de tus abuelos rota o borrosa? Revívela en un minuto, sin saber editar y gratis."},
+  {"type": "list", "badge": "LA HERRAMIENTA", "title": ["ChatGPT", "con imágenes"], "items": ["Plan gratis", "Límite de fotos al día"],
+   "say": "Lo haces con ChatGPT. Funciona en el plan gratis, aunque tiene un límite de imágenes por día."},
+  {"type": "step", "n": 1, "title": ["Toma una", "buena foto"], "lines": ["Con buena luz,", "sin reflejos", "y de frente"],
+   "say": "Paso uno: tómale una foto a la foto vieja con el celular, con buena luz, de frente y sin reflejos."},
+  {"type": "step", "n": 2, "title": ["Súbela", "a ChatGPT"], "lines": ["Toca el clip", "y adjunta", "la imagen"],
+   "say": "Paso dos: abre ChatGPT, toca el botón para adjuntar y sube la imagen."},
+  {"type": "step", "n": 3, "title": ["Pide una", "restauración"], "lines": ["Quita rayas", "y manchas, sin", "cambiar las caras"],
+   "say": "Paso tres: escribe: restaura esta foto de forma conservadora, quita rayas y manchas, mejora la nitidez y no cambies las caras. Si quieres, pídele que le dé color."},
+  {"type": "list", "badge": "OJO", "title": ["Antes de", "regalarla"], "items": ["Compara las caras", "Guarda la original"],
+   "say": "Ojo: la IA crea una versión nueva, no repara la original. Compara las caras con cuidado y guarda siempre tu foto original."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
