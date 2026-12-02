@@ -1,0 +1,21 @@
+{
+ "id": "reel_85",
+ "titulo": "Diseña como profesional sin saber diseñar: tu propio diseñador gratis con Claude",
+ "descripcion": "Claude Design es la herramienta de diseño de Anthropic: le describes lo que quieres y te arma el diseño en un lienzo que puedes ir corrigiendo con mensajes. Ya viene en el plan gratis de Claude (con límites de uso). 3 usos: post para las redes de tu negocio, invitación para la cena de Navidad y folleto de una página. Lo descargas en PDF o lo pasas a Canva. Revisa precios, fechas y datos antes de publicar 🎨",
+ "hashtags": ["#IA", "#Claude", "#ClaudeDesign", "#Diseño", "#TrucosIA", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["Diseña como pro", "sin saber diseñar"], "pill": "Gratis",
+   "say": "¿Necesitas un diseño bonito y no sabes diseñar? Ten tu propio diseñador gratis, que trabaja con solo describirle lo que quieres."},
+  {"type": "list", "badge": "LA HERRAMIENTA", "title": ["Claude", "Design"], "items": ["De Anthropic", "En el plan gratis", "Con límites de uso"],
+   "say": "Se llama Claude Design, de Anthropic. Ya viene en el plan gratis de Claude, con límites de uso. Le describes la idea y te arma el diseño."},
+  {"type": "list", "badge": "USO 1", "title": ["Post para", "tu negocio"], "items": ["Oferta de la semana", "Con tus colores"],
+   "say": "Uno: el post para las redes de tu negocio. Dile qué vendes, la oferta y tus colores, y te arma la pieza."},
+  {"type": "list", "badge": "USO 2", "title": ["Invitación", "de Navidad"], "items": ["Fecha, hora y lugar", "Pide otro estilo"],
+   "say": "Dos: la invitación para la cena de Navidad con la familia. Si no te gusta, pídele otro estilo y lo cambia al toque."},
+  {"type": "list", "badge": "USO 3", "title": ["Folleto de", "una página"], "items": ["Servicios y precios", "Descarga en PDF", "O pásalo a Canva"],
+   "say": "Tres: un folleto de una página con tus servicios y precios. Lo descargas en PDF para imprimir, o lo pasas a Canva para retocarlo."},
+  {"type": "list", "badge": "OJO", "title": ["Antes de", "publicar"], "items": ["Revisa precios y fechas", "Corrige la ortografía"],
+   "say": "Ojo: revisa precios, fechas y ortografía antes de publicar."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
