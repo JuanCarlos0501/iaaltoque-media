@@ -1,0 +1,21 @@
+{
+ "id": "reel_87",
+ "titulo": "Haz tus propios stickers para WhatsApp sin saber diseñar, gratis con ChatGPT",
+ "descripcion": "Crea un paquete de stickers con tu idea (o con tu mascota, tu familia o tu negocio) sin saber diseñar. En la app de ChatGPT, en el menú entra a Imágenes y elige Stickers: describe lo que quieres, escoge un estilo y te arma hasta 9 stickers con fondo transparente. Luego tócalos para añadirlos a WhatsApp (pide mínimo 3). Funciona en el plan gratis, en la app de celular (iPhone y Android), con el límite diario de imágenes de tu plan. Si no te aparece todavía, actualiza la app 🎨",
+ "hashtags": ["#IA", "#ChatGPT", "#Stickers", "#WhatsApp", "#TrucosIA", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["Tus propios stickers", "sin saber diseñar"], "pill": "Gratis",
+   "say": "¿Quieres stickers de WhatsApp con tus propias ideas, sin saber diseñar? Mira cómo hacerlos gratis, en menos de un minuto."},
+  {"type": "list", "badge": "LA HERRAMIENTA", "title": ["La app de", "ChatGPT"], "items": ["Plan gratis", "iPhone y Android"],
+   "say": "Usa la app de ChatGPT en tu celular. La función se llama Stickers y funciona en el plan gratis, en iPhone y en Android."},
+  {"type": "step", "n": 1, "title": ["Abre", "Stickers"], "lines": ["Menú lateral,", "luego Imágenes", "y Stickers"],
+   "say": "Paso uno: abre el menú lateral, entra a Imágenes y toca Stickers."},
+  {"type": "step", "n": 2, "title": ["Describe", "tu idea"], "lines": ["Ej.: mi perro", "diciendo buenos", "días y gracias"],
+   "say": "Paso dos: describe tu idea. Por ejemplo: mi perro diciendo buenos días, gracias y ya llegué. Elige uno de los estilos."},
+  {"type": "step", "n": 3, "title": ["Mándalos a", "WhatsApp"], "lines": ["Hasta 9 stickers", "con fondo", "transparente"],
+   "say": "Paso tres: te arma un paquete de hasta nueve stickers con fondo transparente. Toca la opción para añadirlos a WhatsApp."},
+  {"type": "list", "badge": "OJO", "title": ["Ten en", "cuenta"], "items": ["Mínimo 3 stickers", "Límite diario de imágenes"],
+   "say": "Ojo: WhatsApp pide mínimo tres stickers, y en el plan gratis tienes un límite diario de imágenes."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
