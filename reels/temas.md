@@ -16,7 +16,7 @@ Si una función es de pago, dilo en la narración y en la descripción ("con el 
 - [x] ✅ reel 86 **Deja que la IA ordene tus archivos por ti** (caso real): Claude Code renombra y ordena en carpetas cientos de fotos o facturas.
 - [x] ✅ reel 76 **La IA que programa por ti, explicado en 1 minuto** (lista): qué es Claude Code, para qué sirve sin ser programador y cuánto cuesta.
 - [ ] **La empresa detrás de Claude salió a bolsa: ¿qué cambia para ti?** (curiosidad, máx. 1): debut de Anthropic en Wall Street (CNN en Español, 18 nov 2026) y nuevo modelo Claude Fable 5.2 (9 nov, planes de pago). Enfocarlo en lo práctico para el usuario.
-- [ ] Novedades a vigilar: Claude Sheets y Whiteboards (beta, 10 nov 2026); tareas programadas en Claude Code. Verificar planes antes de hacer un reel.
+- [x] ✅ reel 88 Claude Sheets, Whiteboards y Data (beta, 10 nov 2026; solo planes de pago). Pendiente: tareas programadas en Claude Code. Verificar planes antes de hacer un reel.
 
 ## ChatGPT (OpenAI)
 - [x] ✅ reel 77 **Haz que la IA piense mejor antes de responderte** (pasos): botón Think en el plan gratis (desde ago 2026), para problemas difíciles.
