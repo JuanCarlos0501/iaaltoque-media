@@ -1,0 +1,93 @@
+{
+ "id": "reel_88",
+ "titulo": "Deja que la IA arme tus tablas, pizarras y tableros por ti: 3 novedades de Claude",
+ "descripcion": "Desde el 10 de noviembre de 2026, Claude suma tres herramientas dentro del chat: Claude Sheets (beta), una hoja de cálculo que Claude arma y edita contigo y que guarda cada cambio; Claude Whiteboards (beta), una pizarra para hacer lluvia de ideas con tu equipo; y Claude Data, para convertir tus datos en un tablero con gráficos. Ojo: son de pago, vienen con los planes Pro (unos 20 dólares al mes), Max y superiores; no están en el plan gratis. Funcionan en web, escritorio y celular 📊",
+ "hashtags": [
+  "#IA",
+  "#Claude",
+  "#Anthropic",
+  "#Productividad",
+  "#TrucosIA",
+  "#IAalToque"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Deja que la IA",
+    "arme tus tablas"
+   ],
+   "pill": "Y tus pizarras",
+   "say": "¿Pierdes horas armando tablas, pizarras de ideas y gráficos? Deja que la IA los arme por ti. Son tres novedades."
+  },
+  {
+   "type": "list",
+   "badge": "LA HERRAMIENTA",
+   "title": [
+    "Claude,",
+    "de Anthropic"
+   ],
+   "items": [
+    "Nuevo: 10 de noviembre",
+    "Plan Pro: unos $20/mes"
+   ],
+   "say": "Son de Claude, de Anthropic, y llegaron el diez de noviembre. Ojo, son de pago: vienen con el plan Pro, unos veinte dólares al mes."
+  },
+  {
+   "type": "list",
+   "badge": "NOVEDAD 1",
+   "title": [
+    "Claude",
+    "Sheets"
+   ],
+   "items": [
+    "Hoja de cálculo con IA",
+    "Guarda cada cambio"
+   ],
+   "say": "Uno: Claude Sheets. Una hoja de cálculo que Claude arma y edita contigo, y guarda cada cambio. Por ahora está en beta."
+  },
+  {
+   "type": "list",
+   "badge": "NOVEDAD 2",
+   "title": [
+    "Claude",
+    "Whiteboards"
+   ],
+   "items": [
+    "Pizarra de ideas",
+    "Con tu equipo"
+   ],
+   "say": "Dos: Claude Whiteboards. Una pizarra donde haces lluvia de ideas con tu equipo y con Claude. También está en beta."
+  },
+  {
+   "type": "list",
+   "badge": "NOVEDAD 3",
+   "title": [
+    "Claude",
+    "Data"
+   ],
+   "items": [
+    "Tablero con gráficos",
+    "Tus números de un vistazo"
+   ],
+   "say": "Tres: Claude Data. Convierte tus datos en un tablero con gráficos, para ver tus números de un vistazo."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Ten en",
+    "cuenta"
+   ],
+   "items": [
+    "No están en el plan gratis",
+    "Web, escritorio y celular"
+   ],
+   "say": "No están en el plan gratis, pero funcionan en la web, en la computadora y en el celular."
+  },
+  {
+   "type": "cta",
+   "say": "Sigue a IA al Toque, para más trucos como este."
+  }
+ ]
+}
