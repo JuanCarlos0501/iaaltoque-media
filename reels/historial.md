@@ -87,3 +87,4 @@
 | 83 | 2026-12-01 | ¿Cuál te arma mejor tu presentación gratis: Claude (crea el PowerPoint desde el chat) o ChatGPT para PowerPoint (complemento)? (comparativa) | video listo, falta programar 18:00 |
 | 84 | 2026-12-02 | Revive tus fotos antiguas sin saber editar: foto rota o borrosa restaurada con ChatGPT gratis, con límite diario (pasos) | video listo, falta programar 10:00 |
 | 85 | 2026-12-02 | Diseña como profesional sin saber diseñar: 3 usos de Claude Design en el plan gratis (post del negocio, invitación de Navidad, folleto en PDF/Canva) (lista) | video listo, falta programar 12:00 |
+| 86 | 2026-12-04 | ¿Y si la IA ordena 800 fotos por ti? Rosa ordena y renombra sus fotos por año y mes con Claude Code, plan Pro (caso real) | video listo, falta programar 10:00 |
