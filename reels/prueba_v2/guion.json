@@ -1,0 +1,35 @@
+{
+  "id": "prueba_v2",
+  "plantilla": "v2",
+  "titulo": "Cómo estudiar 4 exámenes en 2 semanas con IA",
+  "descripcion": "4 exámenes, 14 días y 2 horas al día: la IA gratis te arma el horario en un minuto. ¿Qué IA usas tú para estudiar? Guárdalo para después 📚",
+  "hashtags": ["#iaaltoque", "#estudiarconia", "#chatgpt", "#gemini", "#examenes"],
+  "result": {
+    "title": "Horario de estudio",
+    "cols": ["Días", "Materia", "Qué haces"],
+    "rows": [
+      ["1-4", "Matemática", "Teoría + 20 ejercicios"],
+      ["5-7", "Biología", "Resumen + preguntas"],
+      ["8-9", "Historia", "Fechas en fichas"],
+      ["10-11", "Inglés", "Lectura + vocabulario"],
+      ["12", "Libre", "Descanso total"],
+      ["13-14", "Repaso", "Simulacro de las 4"]
+    ],
+    "focus": [0, 5]
+  },
+  "scenes": [
+    {"type": "hook", "title": "4 exámenes en 14 días", "hi": "14 días", "pill": "Horario hecho con IA gratis",
+     "say": "Cuatro exámenes en catorce días y solo dos horas libres al día. Así se arma el horario en un minuto con IA gratis."},
+    {"type": "prompt", "tool": "ChatGPT o Gemini (gratis)",
+     "prompt": "Tengo 4 exámenes en 14 días y 2 horas libres al día: Matemática (la más difícil), Biología, Historia e Inglés. Hazme un horario por días, empieza por lo más difícil, con un día libre y repaso al final.",
+     "say": "Abre ChatGPT o Gemini, en su versión gratis, y pégale este prompt: tus exámenes, tus días, tus horas, y que empiece por lo más difícil."},
+    {"type": "result",
+     "say": "En segundos te da el horario por días: primero Matemática, luego Biología, Historia e Inglés, con un día libre y dos días de repaso al final."},
+    {"type": "numbers", "items": [["4", "exámenes"], ["14", "días"], ["2 h", "al día"]],
+     "say": "Cuatro exámenes, catorce días, dos horas diarias. Todo ordenado sin que tengas que pensar nada."},
+    {"type": "tip", "badge": "EL TRUCO", "text": "Me atrasé un día, reordena el horario",
+     "say": "Y el truco: si te atrasas, escríbele me atrasé un día, reordena el horario, y te lo ajusta al instante."},
+    {"type": "cta", "keyword": "ESTUDIO", "line": "y te paso el prompt",
+     "say": "Comenta ESTUDIO y te paso el prompt completo. Y sigue a IA al Toque."}
+  ]
+}
