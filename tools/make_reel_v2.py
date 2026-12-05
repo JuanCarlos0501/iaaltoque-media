@@ -148,7 +148,7 @@ def header(d):
 
 def table(d, res, x0, y0, w, reveal=1.0, focus=None, scale=1.0):
     cols, rows = res["cols"], res["rows"]
-    fh, fb = font(int(34 * scale)), font(int(32 * scale), "Medium")
+    fh, fb = font(int(34 * scale)), font(int(29 * scale), "Medium")
     rh = int(78 * scale)
     widths = [0.22, 0.33, 0.45]
     rr(d, (x0, y0, x0 + w, y0 + rh * (len(rows) + 1) + int(30 * scale)), int(26 * scale), PANEL, LINE)
@@ -156,7 +156,7 @@ def table(d, res, x0, y0, w, reveal=1.0, focus=None, scale=1.0):
     cx = x0 + int(24 * scale)
     for c, cw in zip(cols, widths):
         d.text((cx, y + rh * 0.22), c, font=fh, fill=CYAN)
-        cx += int((w - 48 * scale) * cw)
+        cx += int((w - 100 * scale) * cw)
     shown = reveal * len(rows)
     for i, row in enumerate(rows):
         y += rh
@@ -171,7 +171,11 @@ def table(d, res, x0, y0, w, reveal=1.0, focus=None, scale=1.0):
         for j, (c, cw) in enumerate(zip(row, widths)):
             ff = fh if j == 1 else fb
             d.text((cx, y + rh * 0.24), c, font=ff, fill=(YELLOW if (focus and i in focus and j == 0) else col))
-            cx += int((w - 48 * scale) * cw)
+            cx += int((w - 100 * scale) * cw)
+        if a >= 1 and reveal < 1.02:
+            pop = min(1.0, (shown - i - 1) * 3 + 0.4) if shown - i < 1.4 else 1.0
+            sz = int(34 * scale * max(0.3, pop))
+            check(d, x0 + w - int(52 * scale), y + rh // 2 - sz // 2, sz)
     return y + rh
 
 
@@ -210,6 +214,22 @@ def chat_window(d, top=300, bottom=1330):
     d.line([(50, top + 86), (W - 50, top + 86)], fill=LINE, width=2)
     rr(d, (90, bottom - 110, W - 90, bottom - 34), 38, PANEL2)
     d.text((130, bottom - 94), "Escribe tu mensaje…", font=font(32, "Regular"), fill=(110, 118, 150))
+    d.ellipse((W - 160, bottom - 104, W - 96, bottom - 40), fill=CYAN)
+    d.polygon([(W - 140, bottom - 88), (W - 112, bottom - 72), (W - 140, bottom - 56)], fill=BG1)
+
+
+def tap(d, x, y, q):
+    """Toque de dedo: círculo que se expande y se desvanece (q de 0 a 1)."""
+    if 0 < q < 1:
+        r = 20 + 70 * q
+        a = int(255 * (1 - q))
+        d.ellipse((x - r, y - r, x + r, y + r), outline=(255, 255, 255, a), width=8)
+        d.ellipse((x - 26, y - 26, x + 26, y + 26), fill=(255, 255, 255, int(160 * (1 - q))))
+
+
+def check(d, x, y, sz, colr=(74, 222, 128)):
+    d.ellipse((x, y, x + sz, y + sz), fill=colr)
+    d.line([(x + sz * .25, y + sz * .52), (x + sz * .43, y + sz * .7), (x + sz * .76, y + sz * .32)], fill=BG1, width=max(3, sz // 7))
 
 
 def scene_hook(d, s, spec, p, t):
@@ -234,6 +254,7 @@ def scene_prompt(d, s, spec, p, t):
     rr(d, (x1 - 820, 470, x1, 470 + bh), 32, (30, 92, 120))
     for k, ln in enumerate(lines):
         d.text((x1 - 790, 492 + k * 64), ln, font=f, fill=WHITE)
+    tap(d, W - 128, 1330 - 72, (p - 0.80) / 0.15)
     if p > 0.85:
         d.text((90, 520 + bh), "Pensando…" if int(t * 2) % 2 else "Pensando", font=font(32, "Medium"), fill=MUTED)
 
@@ -289,6 +310,12 @@ def scene_cta(d, s, spec, p, t):
     d.text(((W - text_w(d, s["line"], f2)) / 2, 940), s["line"], font=f2, fill=WHITE)
     s3 = "y sigue a IA al Toque"
     d.text(((W - text_w(d, s3, font(46, "Medium"))) / 2, 1050), s3, font=font(46, "Medium"), fill=CYAN)
+    rr(d, (90, 1180, W - 90, 1290), 55, PANEL2, LINE)
+    typed = kw[:int(len(kw) * ease((p - 0.15) * 2.5))]
+    d.text((150, 1206), typed or "Añade un comentario…", font=font(46 if typed else 36, "Bold" if typed else "Regular"), fill=WHITE if typed else (110, 118, 150))
+    d.ellipse((W - 190, 1195, W - 110, 1275), fill=CYAN)
+    d.polygon([(W - 165, 1215), (W - 128, 1235), (W - 165, 1255)], fill=BG1)
+    tap(d, W - 150, 1235, (p - 0.58) / 0.2)
 
 
 DRAW = {"hook": scene_hook, "prompt": scene_prompt, "result": scene_result,
@@ -315,12 +342,65 @@ def captions(d, words, t):
         x += text_w(d, w.upper(), f) + sp
 
 
+KUSI_POS = {  # (x centro, y base) por escena; Kusi viaja entre ellas
+    "hook": (880, 1420), "prompt": (190, 1430), "result": (890, 1430),
+    "numbers": (900, 1420), "tip": (190, 1430), "cta": (890, 590)}
+KUSI_SAY = {"hook": "¡Mira esto!", "prompt": "Copia esto", "result": "¡En segundos!",
+            "numbers": "Así de fácil", "tip": "Truco pro", "cta": "¡Comenta!"}
+
+
+def kusi_frame(kusi, scenes, spec, si, p, t, a):
+    """Devuelve (imagen, x, y) de Kusi: viaja, flota, 'habla' con cada palabra y reacciona."""
+    s = spec["scenes"][si]
+    typ = s["type"]
+    tx, ty = KUSI_POS.get(typ, (180, 1430))
+    if si > 0:
+        px, py = KUSI_POS.get(spec["scenes"][si - 1]["type"], (180, 1430))
+        k = ease((t - a) / 0.5)
+        x, y = lerp(px, tx, k), lerp(py, ty, k) - 90 * math.sin(math.pi * min(1, (t - a) / 0.5))  # salto en arco
+    else:
+        k = ease(t / 0.45)
+        x, y = tx, lerp(H + 200, ty, k)  # entra desde abajo
+    y += 14 * math.sin(t * 2 * math.pi * 1.1)  # flota
+    talk = 0.0
+    for _, wt in s.get("_words", []):
+        if 0 <= t - wt < 0.14:
+            talk = 1 - (t - wt) / 0.14
+    sc = 1 + 0.07 * talk
+    ang = 6 * math.sin(t * 2 * math.pi * 0.8)
+    if typ == "result" and 0.35 < p < 0.6:  # salta de alegría con el resultado
+        y -= 70 * math.sin(math.pi * (p - 0.35) / 0.25)
+        sc *= 1.08
+    if typ == "cta":  # saluda moviéndose de lado a lado
+        ang = 16 * math.sin(t * 2 * math.pi * 1.6)
+        sc *= 1.15
+    if typ in ("prompt", "tip"):  # se inclina hacia el chat
+        ang += -10 if tx < W / 2 else 10
+    pop = min(1.0, 0.6 + (t - a) / 0.35) if si > 0 else 1.0
+    img = kusi.resize((int(kusi.width * sc * pop), int(kusi.height * sc * pop)), Image.BICUBIC)
+    img = img.rotate(ang, resample=Image.BICUBIC, expand=True)
+    return img, int(x - img.width / 2), int(y - img.height)
+
+
+def kusi_bubble(d, typ, x, ytop, q, text=None):
+    text = text or KUSI_SAY.get(typ)
+    if not text or q <= 0:
+        return
+    f = font(int(38 * min(1, q * 1.5)) or 1)
+    tw = text_w(d, text, f)
+    bx = min(max(40, x - tw / 2 - 30), W - tw - 100)
+    by = ytop - 90
+    rr(d, (bx, by, bx + tw + 60, by + 70), 35, WHITE)
+    d.polygon([(x - 14, by + 68), (x + 14, by + 68), (x, by + 92)], fill=WHITE)
+    d.text((bx + 30, by + 12), text, font=f, fill=BG1)
+
+
 def kusi_png():
     WORK.mkdir(parents=True, exist_ok=True)
     svg = WORK / "kusi.svg"
     svg.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480">{KUSI}</svg>')
     out = WORK / "kusi.png"
-    subprocess.run(["rsvg-convert", "-w", "150", "-o", str(out), str(svg)], check=True)
+    subprocess.run(["rsvg-convert", "-w", "210", "-o", str(out), str(svg)], check=True)
     return Image.open(out).convert("RGBA")
 
 
@@ -349,7 +429,7 @@ def main():
         p = (t - a) / max(b - a, 0.01)
         s = spec["scenes"][si]
         layer = bg.copy()
-        d = ImageDraw.Draw(layer)
+        d = ImageDraw.Draw(layer, "RGBA")
         header(d)
         DRAW[s["type"]](d, s, spec, p, t)
         # cámara: acercamiento lento continuo en cada escena (movimiento constante)
@@ -362,9 +442,15 @@ def main():
         # entrada de escena: barrido corto
         if t - a < 0.18 and si > 0:
             layer = Image.blend(layer, bg, 1 - (t - a) / 0.18)
-        d = ImageDraw.Draw(layer)
+        d = ImageDraw.Draw(layer, "RGBA")
         captions(d, s["_words"], t)
-        layer.paste(kusi, (40, H - kusi.height - 150), kusi)
+        d.rounded_rectangle((60, 46, W - 60, 56), 5, fill=(40, 48, 84))
+        d.rounded_rectangle((60, 46, 60 + (W - 120) * t / total, 56), 5, fill=CYAN)
+        kimg, kx, ky = kusi_frame(kusi, times, spec, si, p, t, a)
+        layer.paste(kimg, (kx, ky), kimg)
+        bq = (t - a - 0.45) / 0.25
+        if bq > 0 and t - a < 2.6:
+            kusi_bubble(d, s["type"], kx + kimg.width // 2, ky, bq, s.get("kusi"))
         ff.stdin.write(layer.tobytes())
     ff.stdin.close()
     ff.wait()
