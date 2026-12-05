@@ -6,13 +6,21 @@ Metricool: brand/blogId `7867705`, zona horaria `America/Lima`.
 Documento de marca y guiones: https://claude.ai/artifact/DjzGM379bGwBbW6b371mT1
 
 ## Reglas de contenido
-- 45–60 s, 5–7 escenas: `hook` → `step`/`list` → `cta`. Narración total de 600–750 caracteres.
+- 35–50 s, 5–6 escenas: `hook` → `step`/`list` → `cta`. Narración total de 480–650 caracteres (más corto = más gente lo ve completo).
 - Español latino neutro, frases cortas, un truco concreto y útil por reel.
 - Verificar con búsqueda web cualquier función, precio o dato de una herramienta. Nada inventado.
 - No repetir temas de `reels/historial.md`. Alternar formatos (pasos, lista, comparativa, caso real).
 - Nada de marcas o personajes ajenos dibujados; solo Kusi.
-- Variedad de herramientas (pedido del usuario, 29 nov): no todo Gemini/Google. En los 3 reels de cada día, como máximo 1 de Gemini/Google, al menos 1 de ChatGPT y al menos 1 de Claude (Anthropic). Al menos 2 reels por semana de Claude Code o de novedades de Anthropic.
-  Elige primero de `reels/temas.md` (banco de temas investigados), vuelve a verificarlo y márcalo como usado. Si la función es de pago (p. ej. Claude Code con el plan Pro), dilo en la narración y en la descripción.
+- PLAN DE ALCANCE (5 dic, revisión con datos de Metricool de 90 videos de TikTok): el promedio bajó de ~190 vistas (5–17 nov) a ~120 (29 nov–4 dic). Los 10 mejores son TODOS de estudio, trabajo o comparativas con herramientas gratis y conocidas: Gems de Gemini 1.073, fichas de NotebookLM 849, NotebookLM vs ChatGPT 535, resumen en video de NotebookLM 521, editar videos sin saber 500, modos de estudio Gemini vs ChatGPT 424, fórmulas de Excel con ChatGPT 420, Google Lens vs ChatGPT 410. Los peores: funciones de pago y novedades de Claude/Claude Code (58–77 vistas), casos reales genéricos sin resultado visible (47–75).
+  Reglas desde el 5 dic (reemplazan la cuota de Claude del 29 nov):
+  - Temas, en este orden de prioridad: 1) estudiar y exámenes (NotebookLM/Gemini Notebook, modos de estudio, fichas), 2) trabajo y oficina (Excel, correos, CV, PDF), 3) comparativas "¿Cuál es mejor para…?" entre IA gratis, 4) trucos del celular (WhatsApp, Google Lens, Fotos). Al menos 1 comparativa al día.
+  - Solo herramientas GRATIS que la gente ya tiene (ChatGPT, Gemini, WhatsApp, Google, CapCut, Claude gratis). Nada de funciones de pago ni de "novedades" de una marca. Claude solo si es gratis y el tema es de estudio/trabajo (máximo 1 al día, no obligatorio).
+  - Variedad: como máximo 2 de los 3 reels del día con la misma marca.
+  - Cada reel debe MOSTRAR el resultado, no solo explicarlo: en la escena del gancho o la segunda, pon el prompt exacto entre comillas y en la siguiente el resultado concreto (la tabla, la fórmula, la respuesta, las fichas). "Prompt + resultado" es lo que se guarda y se comparte.
+  - Título y gancho cortos (máx. 55 caracteres) con la palabra que la gente busca en TikTok: "Cómo estudiar con IA gratis", "Fórmulas de Excel con ChatGPT". Nada de títulos de 2 líneas.
+  - Descripción corta (máx. 300 caracteres): 1 frase de resultado + 1 pregunta para comentar ("¿Qué IA usas tú para estudiar?") + "Guárdalo para después" + 5 hashtags (incluye #iaaltoque). Nunca uses los signos < ni >: YouTube rechaza la descripción (pasó con el reel 89).
+  - Escena final (cta): pide comentar una palabra para recibir el prompt ("Comenta EXCEL y te paso el prompt") o seguir para la parte 2.
+  Elige primero de `reels/temas.md` (banco de temas investigados), vuelve a verificarlo y márcalo como usado; salta los temas de pago.
 - Ganchos (lo que más funcionó en TikTok, datos de Metricool al 6 nov: "Edita videos sin saber editar" 486 vistas, "Crea tu propio asistente gratis" 214; los tutoriales sueltos de una herramienta, <70):
   - El `hook` y el `titulo` prometen un resultado sorprendente o un "sin saber": "Haz X sin saber X", "Tu propio asistente/tutor/editor gratis", "Deja que la IA haga X por ti".
   - Habla del beneficio para la persona, no del nombre de la herramienta: la herramienta se presenta en la segunda escena.
