@@ -48,7 +48,13 @@ def font(size, w="Bold"):
                 _FONTS[key] = ImageFont.truetype(str(p), size)
                 break
         else:
-            _FONTS[key] = ImageFont.truetype("DejaVuSans-Bold.ttf", size)
+            # Poppins instalada en otra ruta (p. ej. el entorno de producción): pedírsela a fontconfig
+            try:
+                style = {"SemiBold": "Bold", "Medium": "Medium"}.get(w, w)
+                fp = subprocess.check_output(["fc-match", "-f", "%{file}", f"Poppins:style={style}"], text=True).strip()
+                _FONTS[key] = ImageFont.truetype(fp, size)
+            except Exception:
+                _FONTS[key] = ImageFont.truetype("DejaVuSans-Bold.ttf", size)
     return _FONTS[key]
 
 
