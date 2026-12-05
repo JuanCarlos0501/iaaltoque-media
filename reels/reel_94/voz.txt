@@ -1,0 +1,13 @@
+Diez fichas y un examen de práctica gratis. ¿Gemini o NotebookLM? Mismo pedido en las dos, y cuál te conviene.
+
+El pedido: hazme diez fichas y un examen de cinco preguntas sobre la Independencia del Perú.
+
+En Gemini lo escribes en el chat y te arma fichas para voltear y un examen interactivo, sin subir nada.
+
+En NotebookLM primero subes tus apuntes o el PDF del profe. Todo sale de ese material, y eliges la dificultad y cuántas preguntas.
+
+Veredicto: para un tema general, Gemini. Para el examen de tu profe, con sus apuntes, NotebookLM, porque no se sale de tu material.
+
+Ojo: las dos son gratis, pero con un límite diario. Y revisa siempre las respuestas con tu libro.
+
+Comenta FICHAS y te paso los dos prompts. Y sigue a IA al Toque.
