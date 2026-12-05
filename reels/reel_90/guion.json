@@ -1,0 +1,15 @@
+{
+ "id": "reel_90",
+ "titulo": "Deja que la IA corrija tus textos por ti: 3 usos gratis del Canvas de ChatGPT",
+ "descripcion": "¿Escribes un correo, un trabajo o una carta y no sabes si está bien? En ChatGPT, plan gratis, abre Canvas (toca + y elige Canvas, o escribe /canvas) y pega tu texto. En el menú de atajos de la esquina inferior derecha: 1) Sugerir ediciones, para que marque errores y mejoras; 2) Ajustar longitud, para alargarlo o acortarlo con una barra; 3) Nivel de lectura, para hacerlo más sencillo o más formal. Luego lo descargas en PDF o Word. Funciona en la web y en la app de computadora ✍️",
+ "hashtags": ["#IA", "#ChatGPT", "#Redacción", "#Productividad", "#TrucosIA", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["Deja que la IA", "corrija tus textos"], "pill": "Gratis", "say": "¿Escribes un correo o un trabajo y no sabes si quedó bien? Deja que la IA lo corrija por ti, gratis. Aquí van tres usos."},
+  {"type": "list", "badge": "LA HERRAMIENTA", "title": ["Canvas de", "ChatGPT"], "items": ["Plan gratis", "Web y computadora"], "say": "Usa Canvas, de ChatGPT, en el plan gratis. Toca el signo más, elige Canvas y pega tu texto. Funciona en la web y en la computadora."},
+  {"type": "list", "badge": "USO 1", "title": ["Sugerir", "ediciones"], "items": ["Marca errores", "Tú aceptas o no"], "say": "Uno: en el menú de atajos, abajo a la derecha, toca Sugerir ediciones. ChatGPT marca errores y mejoras, y tú decides cuáles aceptar."},
+  {"type": "list", "badge": "USO 2", "title": ["Ajustar", "longitud"], "items": ["Más corto o más largo", "Con una barra"], "say": "Dos: Ajustar longitud. Con una barra lo haces más corto o más largo, ideal si te pasaste del límite de palabras."},
+  {"type": "list", "badge": "USO 3", "title": ["Nivel de", "lectura"], "items": ["Más sencillo", "O más formal"], "say": "Tres: Nivel de lectura. Lo vuelves más sencillo para cualquiera, o más formal para tu jefe."},
+  {"type": "list", "badge": "EXTRA", "title": ["Descárgalo", "listo"], "items": ["En PDF o Word", "Sin copiar y pegar"], "say": "Extra: cuando quede listo, descárgalo en PDF o en Word, sin copiar y pegar."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}
