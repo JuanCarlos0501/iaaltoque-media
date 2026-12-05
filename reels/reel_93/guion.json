@@ -1,0 +1,103 @@
+{
+ "id": "reel_93",
+ "titulo": "Pasa tu cuaderno a Excel sin tipear nada",
+ "descripcion": "Una foto de tu cuaderno de cuentas se vuelve una tabla con totales y la llevas a Excel, gratis con Gemini. ¿Tú todavía anotas en cuaderno? Guárdalo para después 📒",
+ "hashtags": [
+  "#iaaltoque",
+  "#excel",
+  "#gemini",
+  "#trucosia",
+  "#emprendedores"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tu cuaderno a Excel",
+    "sin tipear nada"
+   ],
+   "pill": "Con Gemini gratis",
+   "say": "¿Tienes tus cuentas en un cuaderno? Tómale una foto y la IA te la pasa a una hoja de cálculo, con totales, sin tipear nada."
+  },
+  {
+   "type": "list",
+   "badge": "LA HERRAMIENTA",
+   "title": [
+    "Gemini,",
+    "de Google"
+   ],
+   "items": [
+    "Plan gratis",
+    "App o gemini.google.com"
+   ],
+   "say": "Usa Gemini gratis, en la app o en la web. Toma una foto clara, con buena luz."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Sube la foto",
+    "y pega esto"
+   ],
+   "lines": [
+    "\"Pasa esta foto a una",
+    "tabla: fecha, cliente",
+    "y monto en soles, y",
+    "suma el total por",
+    "cliente\""
+   ],
+   "say": "Sube la foto y escribe: pasa esta foto a una tabla con fecha, cliente y monto en soles, y suma el total por cliente."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Tu tabla",
+    "con totales"
+   ],
+   "lines": [
+    "Rosa: S/ 45.50",
+    "Pedro: S/ 32.00",
+    "Lucía: S/ 18.00",
+    "TOTAL: S/ 95.50"
+   ],
+   "say": "Te devuelve la tabla: Rosa, cuarenta y cinco con cincuenta; Pedro, treinta y dos; Lucía, dieciocho. Total: noventa y cinco con cincuenta."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "title": [
+    "Llévala",
+    "a Excel"
+   ],
+   "lines": [
+    "Exportar a Hojas",
+    "de cálculo",
+    "Se guarda en tu Drive",
+    "Descárgala como Excel"
+   ],
+   "say": "Debajo de la tabla, toca Exportar a Hojas de cálculo. Se guarda en tu Drive y desde ahí la descargas como Excel."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Revisa los",
+    "montos"
+   ],
+   "items": [
+    "Letra clara, buena luz",
+    "Compara con tu cuaderno"
+   ],
+   "say": "Ojo: si la letra no se entiende, puede equivocarse. Revisa los montos con tu cuaderno antes de cobrar."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "EXCEL"
+   ],
+   "say": "Comenta EXCEL y te paso el prompt. Y sigue a IA al Toque."
+  }
+ ]
+}

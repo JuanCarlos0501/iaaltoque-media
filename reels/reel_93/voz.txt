@@ -1,0 +1,13 @@
+¿Tienes tus cuentas en un cuaderno? Tómale una foto y la IA te la pasa a una hoja de cálculo, con totales, sin tipear nada.
+
+Usa Gemini gratis, en la app o en la web. Toma una foto clara, con buena luz.
+
+Sube la foto y escribe: pasa esta foto a una tabla con fecha, cliente y monto en soles, y suma el total por cliente.
+
+Te devuelve la tabla: Rosa, cuarenta y cinco con cincuenta; Pedro, treinta y dos; Lucía, dieciocho. Total: noventa y cinco con cincuenta.
+
+Debajo de la tabla, toca Exportar a Hojas de cálculo. Se guarda en tu Drive y desde ahí la descargas como Excel.
+
+Ojo: si la letra no se entiende, puede equivocarse. Revisa los montos con tu cuaderno antes de cobrar.
+
+Comenta EXCEL y te paso el prompt. Y sigue a IA al Toque.
