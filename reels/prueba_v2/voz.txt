@@ -1,0 +1,11 @@
+Cuatro exámenes en catorce días y solo dos horas libres al día. Así se arma el horario en un minuto con IA gratis.
+
+Abre ChatGPT o Gemini, en su versión gratis, y pégale este prompt: tus exámenes, tus días, tus horas, y que empiece por lo más difícil.
+
+En segundos te da el horario por días: primero Matemática, luego Biología, Historia e Inglés, con un día libre y dos días de repaso al final.
+
+Cuatro exámenes, catorce días, dos horas diarias. Todo ordenado sin que tengas que pensar nada.
+
+Y el truco: si te atrasas, escríbele me atrasé un día, reordena el horario, y te lo ajusta al instante.
+
+Comenta ESTUDIO y te paso el prompt completo. Y sigue a IA al Toque.

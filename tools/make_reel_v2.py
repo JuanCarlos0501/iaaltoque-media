@@ -451,8 +451,14 @@ def main():
         bq = (t - a - 0.45) / 0.25
         if bq > 0 and t - a < 2.6:
             kusi_bubble(d, s["type"], kx + kimg.width // 2, ky, bq, s.get("kusi"))
-        ff.stdin.write(layer.tobytes())
-    ff.stdin.close()
+        try:
+            ff.stdin.write(layer.tobytes())
+        except BrokenPipeError:  # -shortest corta al terminar la voz
+            break
+    try:
+        ff.stdin.close()
+    except BrokenPipeError:
+        pass
     ff.wait()
     print(f"ok {out} {total:.1f}s")
 
