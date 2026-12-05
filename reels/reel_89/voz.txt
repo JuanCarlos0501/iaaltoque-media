@@ -1,0 +1,13 @@
+¿Tienes una idea para una app, pero no sabes programar? Mira cómo crearla gratis, solo describiéndola con tus palabras.
+
+Usa Claude, de Anthropic. Las apps se llaman artefactos y funcionan en el plan gratis, en la web, en la computadora y en el celular.
+
+Paso uno: entra a Ajustes, luego a Funciones, y activa la opción para crear y editar archivos.
+
+Paso dos: describe tu app. Por ejemplo: crea un juego de preguntas de ciencias para repasar con mi hijo, con puntaje al final.
+
+Paso tres: Claude la arma en segundos y la pruebas ahí mismo. Pídele cambios, como: agrega un temporizador.
+
+Extra: tu app empieza privada, pero puedes compartirla con un enlace para que tu familia también la use.
+
+Sigue a IA al Toque, para más trucos como este.

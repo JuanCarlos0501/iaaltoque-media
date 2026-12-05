@@ -1,0 +1,15 @@
+{
+ "id": "reel_89",
+ "titulo": "Crea tu propia app sin saber programar, gratis con Claude",
+ "descripcion": "Haz una app sencilla solo describiéndola, sin saber programar. En Claude (de Anthropic), plan gratis: activa en Ajustes > Funciones la opción para crear y editar archivos, y luego pídele tu app en el chat, por ejemplo un juego de preguntas para repasar con tus hijos o un control de hábitos. Claude la arma como un artefacto que puedes usar al instante, pedirle cambios (\"agrega un temporizador\") y compartir con un enlace. Funciona en la web, en la computadora y en la app del celular 📱",
+ "hashtags": ["#IA", "#Claude", "#Anthropic", "#SinProgramar", "#TrucosIA", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["Tu propia app", "sin programar"], "pill": "Gratis", "say": "¿Tienes una idea para una app, pero no sabes programar? Mira cómo crearla gratis, solo describiéndola con tus palabras."},
+  {"type": "list", "badge": "LA HERRAMIENTA", "title": ["Claude,", "de Anthropic"], "items": ["Plan gratis", "Web, PC y celular"], "say": "Usa Claude, de Anthropic. Las apps se llaman artefactos y funcionan en el plan gratis, en la web, en la computadora y en el celular."},
+  {"type": "step", "n": 1, "title": ["Activa", "la función"], "lines": ["Ajustes, Funciones:", "crear y editar", "archivos"], "say": "Paso uno: entra a Ajustes, luego a Funciones, y activa la opción para crear y editar archivos."},
+  {"type": "step", "n": 2, "title": ["Describe", "tu app"], "lines": ["Ej.: un juego", "de preguntas para", "repasar con mi hijo"], "say": "Paso dos: describe tu app. Por ejemplo: crea un juego de preguntas de ciencias para repasar con mi hijo, con puntaje al final."},
+  {"type": "step", "n": 3, "title": ["Pruébala", "y mejórala"], "lines": ["Pide cambios:", "agrega un", "temporizador"], "say": "Paso tres: Claude la arma en segundos y la pruebas ahí mismo. Pídele cambios, como: agrega un temporizador."},
+  {"type": "list", "badge": "EXTRA", "title": ["Compártela", "con un enlace"], "items": ["Empieza privada", "Tú decides compartir"], "say": "Extra: tu app empieza privada, pero puedes compartirla con un enlace para que tu familia también la use."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}

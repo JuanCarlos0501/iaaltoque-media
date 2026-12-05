@@ -90,3 +90,4 @@
 | 86 | 2026-12-04 | ¿Y si la IA ordena 800 fotos por ti? Rosa ordena y renombra sus fotos por año y mes con Claude Code, plan Pro (caso real) | video listo, falta programar 10:00 |
 | 87 | 2026-12-04 | Haz tus propios stickers para WhatsApp sin saber diseñar: paquete de hasta 9 stickers con la función Stickers de ChatGPT gratis (pasos) | video listo, falta programar 12:00 |
 | 88 | 2026-12-04 | Deja que la IA arme tus tablas, pizarras y tableros por ti: 3 novedades de Claude, plan Pro (Claude Sheets, Whiteboards y Data) (lista) | video listo, falta programar 18:00 |
+| 89 | 2026-12-05 | Crea tu propia app sin saber programar: juego de preguntas para repasar con tu hijo hecho con los artefactos de Claude, plan gratis (pasos) | video listo, falta programar 10:00 |
