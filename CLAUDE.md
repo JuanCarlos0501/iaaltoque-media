@@ -6,7 +6,16 @@ Metricool: brand/blogId `7867705`, zona horaria `America/Lima`.
 Documento de marca y guiones: https://claude.ai/artifact/DjzGM379bGwBbW6b371mT1
 
 ## Reglas de contenido
-- 35–50 s, 5–6 escenas: `hook` → `step`/`list` → `cta`. Narración total de 480–650 caracteres (más corto = más gente lo ve completo).
+- 40–60 s, 5–7 escenas: `hook` → `step`/`list` → `cta`. Narración total de 550–750 caracteres. La duración no es el problema (las referencias que funcionan duran 57–82 s); lo que retiene es que algo se mueva y pase en pantalla todo el tiempo.
+- REFERENCIAS (5 dic, 5 videos de cuentas que crecen, analizados): lo que se repite en todos:
+  1. El primer segundo ya muestra el resultado o algo llamativo (el asistente hablando, 36 agentes trabajando en un panel, el escritorio con el monitor), nunca una pantalla de título sola.
+  2. Movimiento continuo: la cámara recorre una interfaz o un esquema que se va llenando; nada de láminas quietas.
+  3. Números concretos todo el tiempo (S/25 000, 39 segundos, 14 centavos al día, 41 personas preguntando, quedan 60).
+  4. Historia de un resultado para la persona o su negocio ("cómo 36 agentes manejan una tienda", "cómo saber si un Yape es real"), no "la función X de la herramienta Y".
+  5. Contexto local cuando se puede (Yape, soles, Perú).
+  6. Subtítulos palabra por palabra, grandes, con la palabra clave resaltada en color.
+  7. Cierre con palabra clave a cambio de algo ("Escríbeme JARVIS y te mando la guía", "Comenta TIENDA y te paso el plano") o con pregunta de debate ("¿Tú pondrías un mini PC en casa o prefieres la nube?").
+  Formato objetivo de la plantilla nueva (en desarrollo): gancho con el resultado ya hecho → pantalla de chat/panel animada (prompt escribiéndose + respuesta real + zoom) → números → cierre con palabra clave. Kusi pequeño en una esquina, no en el centro.
 - Español latino neutro, frases cortas, un truco concreto y útil por reel.
 - Verificar con búsqueda web cualquier función, precio o dato de una herramienta. Nada inventado.
 - No repetir temas de `reels/historial.md`. Alternar formatos (pasos, lista, comparativa, caso real).
