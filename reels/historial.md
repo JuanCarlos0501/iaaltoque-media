@@ -95,3 +95,4 @@
 | 91 | 2026-12-05 | ¿Y si la IA organiza la chocolatada de tu barrio? Carmen arma compras, aporte por vecino, juegos y mensaje para 40 niños con Gemini gratis (caso real) | video listo, falta programar 18:00 |
 | 92 | 2026-12-05 | La IA te toma examen oral y te pone nota: 5 preguntas de Biología y nota sobre 20 con el modo de voz de ChatGPT gratis (pasos) | video listo, falta programar 10:00 |
 | 93 | 2026-12-05 | Pasa tu cuaderno a Excel sin tipear nada: foto del cuaderno de cuentas convertida en tabla con totales por cliente y exportada a Hojas de cálculo con Gemini gratis (pasos) | video listo, falta programar 12:00 |
+| 94 | 2026-12-05 | ¿Fichas para tu examen: Gemini o NotebookLM? 10 fichas y examen de 5 preguntas; Gemini para un tema general, NotebookLM para los apuntes del profe, ambos gratis (comparativa) | video listo, falta programar 18:00 |
