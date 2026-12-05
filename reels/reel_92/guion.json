@@ -1,0 +1,101 @@
+{
+ "id": "reel_92",
+ "titulo": "La IA te toma examen oral y te pone nota",
+ "descripcion": "La IA te toma examen oral en voz alta, te corrige y te pone nota sobre 20, gratis con el modo de voz de ChatGPT. ¿Qué curso practicarías primero? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#estudiarconia",
+  "#chatgpt",
+  "#examenes",
+  "#trucosia"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Examen oral con IA:",
+    "16 de 20"
+   ],
+   "pill": "Gratis en tu celular",
+   "say": "La IA me tomó examen oral de Biología, en voz alta, y al final me puso dieciséis de veinte. Así lo haces tú, gratis."
+  },
+  {
+   "type": "list",
+   "badge": "LA HERRAMIENTA",
+   "title": [
+    "Modo de voz",
+    "de ChatGPT"
+   ],
+   "items": [
+    "Gratis, con límite diario",
+    "Toca el ícono de voz"
+   ],
+   "say": "Abre ChatGPT, en su versión gratis, y toca el ícono de voz. Tiene un límite diario, pero alcanza para practicar."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Dile este",
+    "prompt"
+   ],
+   "lines": [
+    "\"Tómame examen oral",
+    "de Biología, la célula:",
+    "5 preguntas, una por",
+    "una, corrígeme y dame",
+    "mi nota sobre 20\""
+   ],
+   "say": "Dile: tómame examen oral de Biología, tema la célula. Hazme cinco preguntas, una por una, corrígeme y dame mi nota sobre veinte."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Responde",
+    "en voz alta"
+   ],
+   "lines": [
+    "IA: ¿Qué hace la",
+    "mitocondria?",
+    "Tú: Da energía.",
+    "IA: Bien, produce ATP."
+   ],
+   "say": "Te pregunta, por ejemplo, qué hace la mitocondria. Respondes en voz alta, y si te falta algo, te lo completa al momento."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tu nota:",
+    "16 de 20"
+   ],
+   "items": [
+    "4 de 5 correctas",
+    "Repasa: membrana celular"
+   ],
+   "say": "Al final te da tu nota: dieciséis de veinte, cuatro de cinco bien, y te dice qué tema repasar."
+  },
+  {
+   "type": "list",
+   "badge": "EL TRUCO",
+   "title": [
+    "Pídele otra",
+    "ronda más difícil"
+   ],
+   "items": [
+    "\"Otra ronda, más difícil\"",
+    "Sirve para cualquier curso"
+   ],
+   "say": "El truco: dile otra ronda, más difícil, y repite hasta sacar veinte. Sirve para cualquier curso."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "EXAMEN"
+   ],
+   "say": "Comenta EXAMEN y te paso el prompt completo. Y sigue a IA al Toque."
+  }
+ ]
+}
