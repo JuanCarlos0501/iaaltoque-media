@@ -1,0 +1,13 @@
+¿Te tocó organizar la chocolatada del barrio y no sabes por dónde empezar? Mira cómo Carmen dejó que la IA la organizara por ella.
+
+Usó Gemini, de Google, en el plan gratis, desde su celular.
+
+Primero le dio los datos: cuarenta niños, su presupuesto total y la fecha de la chocolatada.
+
+Luego le pidió: arma la lista de compras con cantidades, cuánto debe aportar cada vecino y un horario de juegos para los niños.
+
+El truco: le pidió que ajustara todo a su presupuesto y que lo pusiera en una tabla. Así vio rápido en qué gastar menos.
+
+Al final, Gemini le escribió el mensaje para el grupo de vecinos. Carmen solo revisó los precios en su mercado, y listo.
+
+Sigue a IA al Toque, para más trucos como este.

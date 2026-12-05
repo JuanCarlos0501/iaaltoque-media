@@ -1,0 +1,15 @@
+{
+ "id": "reel_91",
+ "titulo": "¿Y si la IA organiza la chocolatada de tu barrio? Así lo hizo Carmen con Gemini",
+ "descripcion": "Carmen organizó la chocolatada navideña para 40 niños de su barrio con la ayuda de Gemini, gratis. Le dio los datos (cantidad de niños, presupuesto y fecha) y le pidió: lista de compras con cantidades, cuánto aporta cada vecino, horario de juegos y un mensaje para el grupo de WhatsApp. El truco: pedirle que ajuste todo a su presupuesto y que lo ponga en una tabla. Revisa siempre los precios en tu mercado o tienda 🎄☕",
+ "hashtags": ["#IA", "#Gemini", "#Chocolatada", "#Navidad", "#TrucosIA", "#IAalToque"],
+ "scenes": [
+  {"type": "hook", "title": ["¿Y si la IA organiza", "tu chocolatada?"], "pill": "Para 40 niños", "say": "¿Te tocó organizar la chocolatada del barrio y no sabes por dónde empezar? Mira cómo Carmen dejó que la IA la organizara por ella."},
+  {"type": "list", "badge": "LA HERRAMIENTA", "title": ["Gemini,", "de Google"], "items": ["Plan gratis", "Web y celular"], "say": "Usó Gemini, de Google, en el plan gratis, desde su celular."},
+  {"type": "step", "n": 1, "title": ["Le dio", "los datos"], "lines": ["40 niños, su", "presupuesto y", "la fecha"], "say": "Primero le dio los datos: cuarenta niños, su presupuesto total y la fecha de la chocolatada."},
+  {"type": "step", "n": 2, "title": ["Su", "pedido"], "lines": ["Lista de compras,", "aporte por vecino", "y juegos"], "say": "Luego le pidió: arma la lista de compras con cantidades, cuánto debe aportar cada vecino y un horario de juegos para los niños."},
+  {"type": "step", "n": 3, "title": ["El", "truco"], "lines": ["Ajusta todo a", "mi presupuesto,", "en una tabla"], "say": "El truco: le pidió que ajustara todo a su presupuesto y que lo pusiera en una tabla. Así vio rápido en qué gastar menos."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Todo listo", "en minutos"], "items": ["Mensaje para WhatsApp", "Revisó los precios"], "say": "Al final, Gemini le escribió el mensaje para el grupo de vecinos. Carmen solo revisó los precios en su mercado, y listo."},
+  {"type": "cta", "say": "Sigue a IA al Toque, para más trucos como este."}
+ ]
+}

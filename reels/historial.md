@@ -92,3 +92,4 @@
 | 88 | 2026-12-04 | Deja que la IA arme tus tablas, pizarras y tableros por ti: 3 novedades de Claude, plan Pro (Claude Sheets, Whiteboards y Data) (lista) | video listo, falta programar 18:00 |
 | 89 | 2026-12-05 | Crea tu propia app sin saber programar: juego de preguntas para repasar con tu hijo hecho con los artefactos de Claude, plan gratis (pasos) | video listo, falta programar 10:00 |
 | 90 | 2026-12-05 | Deja que la IA corrija tus textos por ti: 3 usos gratis del Canvas de ChatGPT (sugerir ediciones, ajustar longitud, nivel de lectura) (lista) | video listo, falta programar 12:00 |
+| 91 | 2026-12-05 | ¿Y si la IA organiza la chocolatada de tu barrio? Carmen arma compras, aporte por vecino, juegos y mensaje para 40 niños con Gemini gratis (caso real) | video listo, falta programar 18:00 |
