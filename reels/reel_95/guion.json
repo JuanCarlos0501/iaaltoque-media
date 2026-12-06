@@ -1,0 +1,103 @@
+{
+ "id": "reel_95",
+ "titulo": "Graba tu clase y la IA te hace los apuntes",
+ "descripcion": "Grabas 10 minutos de clase y Gemini gratis te da 5 ideas clave y 3 preguntas de examen. ¿Tú grabas tus clases? Guárdalo para después 🎧",
+ "hashtags": [
+  "#iaaltoque",
+  "#estudiarconia",
+  "#gemini",
+  "#apuntes",
+  "#examenes"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Graba tu clase y la IA",
+    "te hace los apuntes"
+   ],
+   "pill": "Con Gemini gratis",
+   "say": "Diez minutos de clase grabada, y en segundos tienes cinco ideas clave y tres preguntas de examen. Sin copiar nada."
+  },
+  {
+   "type": "list",
+   "badge": "LA HERRAMIENTA",
+   "title": [
+    "Gemini,",
+    "de Google"
+   ],
+   "items": [
+    "Plan gratis",
+    "Hasta 10 min de audio",
+    "MP3, M4A o WAV"
+   ],
+   "say": "Usa Gemini gratis: acepta hasta diez minutos de audio, en MP3, M4A o WAV."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Graba",
+    "la clase"
+   ],
+   "lines": [
+    "Grabadora del celular",
+    "Cerca del profe",
+    "Pide permiso antes"
+   ],
+   "say": "Graba la clase con tu celular, cerca del profe. Y pide permiso antes."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Sube el audio",
+    "y pega esto"
+   ],
+   "lines": [
+    "\"Hazme apuntes de esta",
+    "clase: 5 ideas clave y",
+    "3 preguntas de examen",
+    "con su respuesta\""
+   ],
+   "say": "En Gemini toca el más, sube el audio y escribe: hazme apuntes de esta clase, cinco ideas clave y tres preguntas de examen con su respuesta."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "title": [
+    "Tus apuntes",
+    "listos"
+   ],
+   "lines": [
+    "1. Luz + agua + CO2",
+    "2. Da glucosa y oxígeno",
+    "3. Pasa en el cloroplasto",
+    "P: ¿Qué gas libera?",
+    "R: Oxígeno"
+   ],
+   "say": "Te devuelve tus apuntes. De una clase de fotosíntesis: usa luz, agua y CO2, produce glucosa y oxígeno, y pasa en el cloroplasto. Y una pregunta: ¿qué gas libera? Oxígeno."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Revisa",
+    "los datos"
+   ],
+   "items": [
+    "Audio claro, sin ruido",
+    "Compara con tu libro"
+   ],
+   "say": "Ojo: si hay mucho ruido, puede equivocarse. Compara los datos con tu libro antes del examen."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "APUNTES"
+   ],
+   "say": "Comenta APUNTES y te paso el prompt. Y sigue a IA al Toque."
+  }
+ ]
+}
