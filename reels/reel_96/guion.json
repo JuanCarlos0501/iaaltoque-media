@@ -1,0 +1,22 @@
+{
+ "id": "reel_96",
+ "titulo": "¿ChatGPT o Gemini para mejorar tu CV?",
+ "descripcion": "Mismo prompt en las dos IA gratis: tu CV pasa de 'Atendí clientes' a logros con números. ChatGPT para pulir el texto, Gemini para llevarlo a Docs. ¿Cuál usas tú? Guárdalo para después 💼",
+ "hashtags": ["#iaaltoque", "#cv", "#chatgpt", "#gemini", "#empleo"],
+ "scenes": [
+  {"type": "hook", "title": ["¿ChatGPT o Gemini", "para tu CV?"], "pill": "Las dos gratis",
+   "say": "Atendí clientes. Así tu CV no destaca. Así sí: atendí cuarenta clientes al día. ¿ChatGPT o Gemini para mejorarlo? Mismo pedido en las dos."},
+  {"type": "step", "n": 1, "title": ["El mismo", "prompt"], "lines": ["\"Mejora mi CV para", "practicante de ventas.", "Pregúntame mis números", "y escribe 3 logros\""],
+   "say": "El pedido: mejora mi CV para practicante de ventas. Pregúntame mis números y escribe tres logros."},
+  {"type": "step", "n": 2, "title": ["El", "resultado"], "lines": ["Antes: Atendí clientes", "Después: Atendí 40", "clientes al día y vendí", "S/ 3 000 al mes"],
+   "say": "Las dos te piden tus datos y lo convierten en logros: de atendí clientes, a atendí cuarenta clientes al día y vendí tres mil soles al mes."},
+  {"type": "list", "badge": "CHATGPT", "title": ["ChatGPT:", "para pulirlo"], "items": ["Ábrelo en Canvas", "Edita frase por frase", "Pide más corto o formal"],
+   "say": "En ChatGPT puedes abrirlo en Canvas y editar frase por frase, o pedirle que lo haga más corto o más formal."},
+  {"type": "list", "badge": "GEMINI", "title": ["Gemini:", "directo a Docs"], "items": ["Exportar a Documentos", "Queda en tu Drive", "Bájalo en PDF o Word"],
+   "say": "En Gemini tocas Exportar a Documentos: queda en tu Drive y lo bajas en PDF o Word."},
+  {"type": "list", "badge": "VEREDICTO", "title": ["¿Cuál", "te conviene?"], "items": ["Pulir texto: ChatGPT", "Tenerlo en Docs: Gemini", "Solo números reales"],
+   "say": "Para pulir el texto, ChatGPT. Para tenerlo listo en Docs, Gemini. Y pon solo números reales."},
+  {"type": "cta", "title": ["Comenta", "CV"],
+   "say": "Comenta CV y te paso el prompt. Y sigue a IA al Toque."}
+ ]
+}
