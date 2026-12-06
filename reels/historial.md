@@ -96,3 +96,4 @@
 | 92 | 2026-12-05 | La IA te toma examen oral y te pone nota: 5 preguntas de Biología y nota sobre 20 con el modo de voz de ChatGPT gratis (pasos) | video listo, falta programar 10:00 |
 | 93 | 2026-12-05 | Pasa tu cuaderno a Excel sin tipear nada: foto del cuaderno de cuentas convertida en tabla con totales por cliente y exportada a Hojas de cálculo con Gemini gratis (pasos) | video listo, falta programar 12:00 |
 | 94 | 2026-12-05 | ¿Fichas para tu examen: Gemini o NotebookLM? 10 fichas y examen de 5 preguntas; Gemini para un tema general, NotebookLM para los apuntes del profe, ambos gratis (comparativa) | video listo, falta programar 18:00 |
+| 95 | 2026-12-06 | Graba tu clase y la IA te hace los apuntes: audio de 10 min convertido en 5 ideas clave y 3 preguntas de examen con Gemini gratis (pasos) | video listo, falta programar 10:00 |
