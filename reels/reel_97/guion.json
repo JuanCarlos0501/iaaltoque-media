@@ -1,0 +1,22 @@
+{
+ "id": "reel_97",
+ "titulo": "Tu foto familiar en postal navideña sin saber editar",
+ "descripcion": "Una foto de tu familia convertida en postal de Navidad con un solo prompt en ChatGPT gratis. ¿A quién se la mandarías primero? Guárdalo para después 🎄",
+ "hashtags": ["#iaaltoque", "#navidad", "#chatgpt", "#trucosia", "#fotos"],
+ "scenes": [
+  {"type": "hook", "title": ["Tu foto en postal", "navideña sin editar"], "pill": "Con ChatGPT gratis",
+   "say": "Una foto cualquiera de tu familia, convertida en postal navideña en treinta segundos. Sin saber editar."},
+  {"type": "list", "badge": "LA HERRAMIENTA", "title": ["ChatGPT,", "plan gratis"], "items": ["Sube tu foto con el +", "Caras de frente", "Límite diario de imágenes"],
+   "say": "Usa ChatGPT gratis. Toca el más y sube una foto clara, con las caras de frente."},
+  {"type": "step", "n": 1, "title": ["Pega", "este prompt"], "lines": ["\"Convierte esta foto en", "postal navideña: luces,", "nieve suave y el texto", "Feliz Navidad, familia", "Quispe. Mismas caras\""],
+   "say": "Escribe: convierte esta foto en postal navideña, con luces, nieve suave y el texto Feliz Navidad, familia Quispe. Mantén las mismas caras."},
+  {"type": "step", "n": 2, "title": ["Tu postal", "lista"], "lines": ["Mismas 4 caras", "Luces y nieve de fondo", "Texto: Feliz Navidad", "Descárgala y envíala"],
+   "say": "En segundos tienes la postal: las mismas cuatro caras, luces y nieve de fondo, y tu texto. La descargas y la mandas por WhatsApp."},
+  {"type": "step", "n": 3, "title": ["Ajústala", "a tu gusto"], "lines": ["\"Hazla más cálida y", "pon el texto abajo", "en letra dorada\""],
+   "say": "¿No te convence? Pídele: hazla más cálida y pon el texto abajo, en letra dorada."},
+  {"type": "list", "badge": "OJO", "title": ["Revisa", "antes de enviar"], "items": ["Caras y manos bien", "Nombres bien escritos"],
+   "say": "Ojo: revisa que las caras y los nombres salgan bien. En el plan gratis hay un límite de imágenes al día."},
+  {"type": "cta", "title": ["Comenta", "POSTAL"],
+   "say": "Comenta POSTAL y te paso el prompt. Y sigue a IA al Toque."}
+ ]
+}
