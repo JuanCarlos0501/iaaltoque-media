@@ -1,0 +1,20 @@
+{
+ "id": "reel_100",
+ "titulo": "Tu horario para los exámenes finales con IA",
+ "descripcion": "4 exámenes, 3 horas al día: ChatGPT gratis te arma el horario de estudio en una tabla, con repasos y descansos. Lo pegas en Excel y listo. ¿Cuántos exámenes te quedan? Guárdalo para después 📅",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#estudiar", "#examenesfinales", "#excel"],
+ "scenes": [
+  {"type": "hook", "title": ["Tu horario de", "exámenes en 1 minuto"], "pill": "4 exámenes, 3 h al día",
+   "say": "Cuatro exámenes finales, tres horas al día, y tu horario de estudio listo en un minuto. Sin pensar en cómo repartirlo."},
+  {"type": "step", "n": 1, "title": ["El", "prompt"], "lines": ["\"Tengo examen de Mate", "el 15, Historia el 16,", "Inglés el 17 y Física el 18.", "Estudio 3 h al día.", "Hazme un horario en tabla\""],
+   "say": "Abre ChatGPT gratis y escribe: tengo examen de Mate el quince, Historia el dieciséis, Inglés el diecisiete y Física el dieciocho. Estudio tres horas al día. Hazme un horario en tabla."},
+  {"type": "step", "n": 2, "title": ["El", "resultado"], "lines": ["Lun 8: Mate 2 h, Física 1 h", "Mar 9: Historia 2 h", "...", "Dom 14: simulacro Mate", "Descanso de 10 min/hora"],
+   "say": "El resultado: una tabla día por día. Lunes, dos horas de Mate y una de Física. Más horas al curso más difícil, un simulacro el día antes y diez minutos de descanso por hora."},
+  {"type": "list", "badge": "AJÚSTALO", "title": ["Pídele", "cambios"], "items": ["\"Más horas a Física\"", "\"Libre el domingo\"", "\"Añade repasos cortos\""],
+   "say": "Si no te cuadra, pídele cambios: más horas a Física, el domingo libre o repasos cortos de quince minutos."},
+  {"type": "list", "badge": "TRUCO", "title": ["Llévalo", "a Excel"], "items": ["Copia la tabla", "Pégala en Excel o Sheets", "Marca lo que terminas"],
+   "say": "Copia la tabla, pégala en Excel o en Hojas de cálculo, y marca cada bloque que terminas."},
+  {"type": "cta", "title": ["Comenta", "HORARIO"],
+   "say": "Comenta HORARIO y te paso el prompt. Y sigue a IA al Toque."}
+ ]
+}

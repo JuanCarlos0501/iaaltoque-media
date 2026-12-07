@@ -1,0 +1,11 @@
+Cuatro exámenes finales, tres horas al día, y tu horario de estudio listo en un minuto. Sin pensar en cómo repartirlo.
+
+Abre ChatGPT gratis y escribe: tengo examen de Mate el quince, Historia el dieciséis, Inglés el diecisiete y Física el dieciocho. Estudio tres horas al día. Hazme un horario en tabla.
+
+El resultado: una tabla día por día. Lunes, dos horas de Mate y una de Física. Más horas al curso más difícil, un simulacro el día antes y diez minutos de descanso por hora.
+
+Si no te cuadra, pídele cambios: más horas a Física, el domingo libre o repasos cortos de quince minutos.
+
+Copia la tabla, pégala en Excel o en Hojas de cálculo, y marca cada bloque que terminas.
+
+Comenta HORARIO y te paso el prompt. Y sigue a IA al Toque.
