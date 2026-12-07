@@ -1,0 +1,13 @@
+La mayoría responde treinta soles y está mal. Mismo ejercicio en ChatGPT, Gemini y Claude, las tres gratis.
+
+El pedido: explícame paso a paso. Un polo cuesta veinticinco soles con veinte por ciento de descuento. ¿Cuánto costaba antes?
+
+El error común es decir treinta. Lo correcto: pagas el ochenta por ciento, así que veinticinco entre cero ochenta da treinta y uno con veinticinco.
+
+ChatGPT tiene el Modo estudio: te hace preguntas y avanza paso por paso. Ideal si te trabas.
+
+Gemini tiene el Aprendizaje guiado: explica con imágenes y te arma un mini quiz. Ideal para repasar.
+
+Claude tiene el estilo Aprendizaje: te deja intentarlo y corrige tu razonamiento.
+
+Comenta EXAMEN y te paso el prompt. ¿Cuál usas tú?

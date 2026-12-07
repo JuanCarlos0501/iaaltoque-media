@@ -1,0 +1,103 @@
+{
+ "id": "reel_99",
+ "titulo": "¿ChatGPT, Gemini o Claude para tu examen?",
+ "descripcion": "Mismo ejercicio en las 3 IA gratis: un polo de S/ 25 con 20% de descuento. Las tres llegan a S/ 31,25, pero cada una te enseña distinto. ¿Cuál usas tú para estudiar? Guárdalo para después 🧮",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#claude",
+  "#estudiar"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿Cuál te explica",
+    "mejor tu examen?"
+   ],
+   "pill": "Las 3 gratis",
+   "say": "La mayoría responde treinta soles y está mal. Mismo ejercicio en ChatGPT, Gemini y Claude, las tres gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Explícame paso a paso:",
+    "un polo cuesta S/ 25",
+    "con 20% de descuento.",
+    "¿Cuánto costaba antes?\""
+   ],
+   "say": "El pedido: explícame paso a paso. Un polo cuesta veinticinco soles con veinte por ciento de descuento. ¿Cuánto costaba antes?"
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "El",
+    "resultado"
+   ],
+   "lines": [
+    "Error común: S/ 30",
+    "Pagas el 80%:",
+    "25 ÷ 0,80 = S/ 31,25",
+    "Las 3 lo resuelven"
+   ],
+   "say": "El error común es decir treinta. Lo correcto: pagas el ochenta por ciento, así que veinticinco entre cero ochenta da treinta y uno con veinticinco."
+  },
+  {
+   "type": "list",
+   "badge": "CHATGPT",
+   "title": [
+    "ChatGPT:",
+    "Modo estudio"
+   ],
+   "items": [
+    "Te pregunta primero",
+    "Va paso por paso",
+    "Ideal si te trabas"
+   ],
+   "say": "ChatGPT tiene el Modo estudio: te hace preguntas y avanza paso por paso. Ideal si te trabas."
+  },
+  {
+   "type": "list",
+   "badge": "GEMINI",
+   "title": [
+    "Gemini:",
+    "Aprendizaje guiado"
+   ],
+   "items": [
+    "Explica con imágenes",
+    "Te arma un mini quiz",
+    "Ideal para repasar"
+   ],
+   "say": "Gemini tiene el Aprendizaje guiado: explica con imágenes y te arma un mini quiz. Ideal para repasar."
+  },
+  {
+   "type": "list",
+   "badge": "CLAUDE",
+   "title": [
+    "Claude:",
+    "estilo Aprendizaje"
+   ],
+   "items": [
+    "Te deja intentarlo",
+    "Corrige tu razonamiento",
+    "Ideal para entender"
+   ],
+   "say": "Claude tiene el estilo Aprendizaje: te deja intentarlo y corrige tu razonamiento."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "EXAMEN"
+   ],
+   "say": "Comenta EXAMEN y te paso el prompt. ¿Cuál usas tú?"
+  }
+ ]
+}
