@@ -100,3 +100,4 @@
 | 96 | 2026-12-06 | ¿ChatGPT o Gemini para mejorar tu CV? Mismo prompt, logros con números; ChatGPT para pulir en Canvas, Gemini para exportar a Docs, ambos gratis (comparativa) | video listo, falta programar 12:00 |
 | 97 | 2026-12-06 | Tu foto familiar en postal navideña sin saber editar: foto convertida en postal con luces, nieve y texto con ChatGPT gratis, con límite diario (pasos) | video listo, falta programar 18:00 |
 | 98 | 2026-12-07 | Tu libro entero en un mapa mental gratis: PDF de 40 páginas de Historia convertido en mapa mental con NotebookLM, tocas una rama y te la explica (pasos) | video listo, falta programar 10:00 |
+| 99 | 2026-12-07 | ¿ChatGPT, Gemini o Claude para tu examen? Mismo ejercicio (polo de S/ 25 con 20% de descuento = S/ 31,25); Modo estudio vs Aprendizaje guiado vs estilo Aprendizaje, las 3 gratis (comparativa) | video listo, falta programar 12:00 |
