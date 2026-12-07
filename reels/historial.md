@@ -99,3 +99,4 @@
 | 95 | 2026-12-06 | Graba tu clase y la IA te hace los apuntes: audio de 10 min convertido en 5 ideas clave y 3 preguntas de examen con Gemini gratis (pasos) | video listo, falta programar 10:00 |
 | 96 | 2026-12-06 | ¿ChatGPT o Gemini para mejorar tu CV? Mismo prompt, logros con números; ChatGPT para pulir en Canvas, Gemini para exportar a Docs, ambos gratis (comparativa) | video listo, falta programar 12:00 |
 | 97 | 2026-12-06 | Tu foto familiar en postal navideña sin saber editar: foto convertida en postal con luces, nieve y texto con ChatGPT gratis, con límite diario (pasos) | video listo, falta programar 18:00 |
+| 98 | 2026-12-07 | Tu libro entero en un mapa mental gratis: PDF de 40 páginas de Historia convertido en mapa mental con NotebookLM, tocas una rama y te la explica (pasos) | video listo, falta programar 10:00 |
