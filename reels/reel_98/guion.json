@@ -1,0 +1,20 @@
+{
+ "id": "reel_98",
+ "titulo": "Tu libro entero en un mapa mental gratis",
+ "descripcion": "Sube tu PDF de 40 páginas a NotebookLM y en un minuto tienes el mapa mental del curso: tocas una rama y te la explica. ¿Qué curso estudiarías así? Guárdalo para después 📚",
+ "hashtags": ["#iaaltoque", "#notebooklm", "#estudiar", "#examenes", "#mapamental"],
+ "scenes": [
+  {"type": "hook", "title": ["Tu libro entero", "en un mapa mental"], "pill": "40 páginas en 1 minuto",
+   "say": "Cuarenta páginas de Historia convertidas en un mapa mental en un minuto. Tocas una rama y te la explica. Y es gratis."},
+  {"type": "step", "n": 1, "title": ["Sube", "tu PDF"], "lines": ["Entra a NotebookLM", "Crea un cuaderno nuevo", "Sube el PDF del curso", "(libro o apuntes)"],
+   "say": "Entra a NotebookLM, la app gratis de Google para estudiar. Crea un cuaderno nuevo y sube el PDF de tu curso: el libro o tus apuntes."},
+  {"type": "step", "n": 2, "title": ["Toca", "Mapa mental"], "lines": ["En Studio:", "toca Mapa mental", "y escribe en el chat:", "\"Explícame esta rama", "con un ejemplo\""],
+   "say": "En el panel Studio toca Mapa mental. Luego escribe en el chat: explícame esta rama con un ejemplo."},
+  {"type": "step", "n": 3, "title": ["El", "resultado"], "lines": ["Independencia del Perú", "- 4 causas", "- 6 batallas clave", "- 3 personajes"],
+   "say": "El resultado: Independencia del Perú, con cuatro causas, seis batallas clave y tres personajes. Cada rama se abre en más detalle."},
+  {"type": "list", "badge": "PARA TU EXAMEN", "title": ["Úsalo", "así"], "items": ["Toca una rama: te explica", "Pide 10 fichas del tema", "Descárgalo como imagen"],
+   "say": "Toca una rama y te la explica con tu propio libro. Pídele diez fichas del tema. Y descarga el mapa como imagen para repasar en el celular."},
+  {"type": "cta", "title": ["Comenta", "MAPA"],
+   "say": "Comenta MAPA y te paso los pasos. Y sigue a IA al Toque."}
+ ]
+}
