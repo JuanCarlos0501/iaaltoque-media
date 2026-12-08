@@ -1,0 +1,91 @@
+{
+ "id": "reel_101",
+ "titulo": "Tus citas en APA sin saber APA",
+ "descripcion": "Pegas los datos de tus 5 fuentes y ChatGPT gratis te da la lista en APA 7, en orden alfabético, con la cita para el texto. ¿Cuántas fuentes pide tu profe? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#apa7",
+  "#estudiar",
+  "#trabajofinal"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tus citas en APA",
+    "sin saber APA"
+   ],
+   "pill": "5 fuentes en 1 minuto",
+   "say": "Cinco fuentes de tu trabajo final, en formato APA en un minuto. Sin abrir el manual."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El",
+    "prompt"
+   ],
+   "lines": [
+    "\"Pon en APA 7 estas",
+    "5 fuentes en orden",
+    "alfabético. No inventes",
+    "datos: si falta uno,",
+    "avísame\""
+   ],
+   "say": "Abre ChatGPT gratis, pega el título, autor, año y enlace de cada fuente, y escribe: pon en APA siete estas cinco fuentes, en orden alfabético. No inventes datos: si falta uno, avísame."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "El",
+    "resultado"
+   ],
+   "lines": [
+    "Keller, J. E. (2016).",
+    "El libro de los engaños.",
+    "The University of",
+    "North Carolina Press.",
+    "Cita: (Keller, 2016)"
+   ],
+   "say": "El resultado: tu lista lista para pegar. Apellido, inicial, año entre paréntesis, título y editorial. Y la cita para el texto: Keller, dos mil dieciséis."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "No le pidas",
+    "las fuentes"
+   ],
+   "items": [
+    "47% eran inventadas",
+    "Dale tú los datos",
+    "Revisa en Google Académico"
+   ],
+   "say": "Ojo: no le pidas que busque las fuentes. En un estudio, el cuarenta y siete por ciento de las referencias que dio no existían. Tú le das los datos y revisas en Google Académico."
+  },
+  {
+   "type": "list",
+   "badge": "TRUCO",
+   "title": [
+    "Pídele las",
+    "citas del texto"
+   ],
+   "items": [
+    "\"Dame la cita narrativa\"",
+    "\"Con número de página\"",
+    "Pégalo en Word o Docs"
+   ],
+   "say": "Truco: pídele también la cita narrativa y con página, y pégala en Word o Docs."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "APA"
+   ],
+   "say": "Comenta APA y te paso el prompt. Y sigue a IA al Toque."
+  }
+ ]
+}

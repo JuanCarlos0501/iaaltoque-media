@@ -1,0 +1,11 @@
+Cinco fuentes de tu trabajo final, en formato APA en un minuto. Sin abrir el manual.
+
+Abre ChatGPT gratis, pega el título, autor, año y enlace de cada fuente, y escribe: pon en APA siete estas cinco fuentes, en orden alfabético. No inventes datos: si falta uno, avísame.
+
+El resultado: tu lista lista para pegar. Apellido, inicial, año entre paréntesis, título y editorial. Y la cita para el texto: Keller, dos mil dieciséis.
+
+Ojo: no le pidas que busque las fuentes. En un estudio, el cuarenta y siete por ciento de las referencias que dio no existían. Tú le das los datos y revisas en Google Académico.
+
+Truco: pídele también la cita narrativa y con página, y pégala en Word o Docs.
+
+Comenta APA y te paso el prompt. Y sigue a IA al Toque.
