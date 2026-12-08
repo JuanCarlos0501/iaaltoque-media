@@ -104,3 +104,4 @@
 | 100 | 2026-12-07 | Tu horario para los exámenes finales con IA: 4 exámenes y 3 h al día convertidos en tabla de estudio con simulacro y descansos con ChatGPT gratis, pegada en Excel (pasos) | video listo, falta programar 18:00 |
 | 101 | 2026-12-08 | Tus citas en APA sin saber APA: datos de 5 fuentes convertidos en lista APA 7 en orden alfabético con cita para el texto, con ChatGPT gratis; ojo con las fuentes inventadas (pasos) | video listo, falta programar 10:00 |
 | 102 | 2026-12-08 | ¿Gemini o Claude para pasar tu PDF a Excel? Mismo PDF de 30 filas y mismo prompt; Gemini exporta a Hojas de cálculo en Drive, Claude crea el .xlsx con total y suma, ambos gratis (comparativa) | video listo, falta programar 12:00 |
+| 103 | 2026-12-08 | Encuentra la foto de tu DNI en 3 segundos: búsqueda de texto dentro de las fotos de Google Fotos (DNI, recibo, clave del wifi), comillas para texto exacto y copiar con Lens, gratis (pasos) | video listo, falta programar 18:00 |
