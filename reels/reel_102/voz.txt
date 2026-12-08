@@ -1,0 +1,11 @@
+Un PDF con treinta filas de precios, convertido en Excel sin tipear nada. Lo probé con Gemini y con Claude, los dos gratis.
+
+Sube el PDF y escribe el mismo prompt en los dos: pasa la tabla de este PDF a Excel, con una columna de total y la suma al final.
+
+Gemini te muestra la tabla en el mismo chat. Tocas Exportar a Hojas de cálculo y queda guardada en tu Drive, lista para editar.
+
+Claude crea un archivo de Excel de verdad, con el total y la suma incluidos. Lo descargas y lo abres en Excel o en el celular.
+
+¿Cuál te conviene? Si trabajas en Google, Gemini. Si tu oficina usa Excel, Claude. En los dos, revisa dos o tres filas contra el PDF.
+
+Comenta EXCEL y te paso el prompt. ¿Tú cuál usarías?

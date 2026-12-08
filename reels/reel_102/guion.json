@@ -1,0 +1,88 @@
+{
+ "id": "reel_102",
+ "titulo": "¿Gemini o Claude para pasar tu PDF a Excel?",
+ "descripcion": "Mismo PDF de 30 filas y mismo prompt: Gemini lo exporta a Hojas de cálculo y Claude te da el archivo de Excel. Los dos gratis. ¿Tú cuál usarías? Guárdalo para después 📊",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#claude",
+  "#excel",
+  "#oficina"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tu PDF a Excel:",
+    "¿Gemini o Claude?"
+   ],
+   "pill": "30 filas, 0 tipeo",
+   "say": "Un PDF con treinta filas de precios, convertido en Excel sin tipear nada. Lo probé con Gemini y con Claude, los dos gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Pasa la tabla de este",
+    "PDF a Excel, con una",
+    "columna de total y",
+    "la suma al final\""
+   ],
+   "say": "Sube el PDF y escribe el mismo prompt en los dos: pasa la tabla de este PDF a Excel, con una columna de total y la suma al final."
+  },
+  {
+   "type": "list",
+   "badge": "GEMINI",
+   "title": [
+    "Gemini:",
+    "tabla al toque"
+   ],
+   "items": [
+    "Tabla en el mismo chat",
+    "Exportar a Hojas",
+    "Queda en tu Drive"
+   ],
+   "say": "Gemini te muestra la tabla en el mismo chat. Tocas Exportar a Hojas de cálculo y queda guardada en tu Drive, lista para editar."
+  },
+  {
+   "type": "list",
+   "badge": "CLAUDE",
+   "title": [
+    "Claude:",
+    "archivo .xlsx"
+   ],
+   "items": [
+    "Crea el Excel real",
+    "Total y suma incluidos",
+    "Lo descargas y abres"
+   ],
+   "say": "Claude crea un archivo de Excel de verdad, con el total y la suma incluidos. Lo descargas y lo abres en Excel o en el celular."
+  },
+  {
+   "type": "list",
+   "badge": "VEREDICTO",
+   "title": [
+    "¿Cuál",
+    "te conviene?"
+   ],
+   "items": [
+    "Usas Google: Gemini",
+    "Usas Excel: Claude",
+    "Revisa 2 o 3 filas"
+   ],
+   "say": "¿Cuál te conviene? Si trabajas en Google, Gemini. Si tu oficina usa Excel, Claude. En los dos, revisa dos o tres filas contra el PDF."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "EXCEL"
+   ],
+   "say": "Comenta EXCEL y te paso el prompt. ¿Tú cuál usarías?"
+  }
+ ]
+}
