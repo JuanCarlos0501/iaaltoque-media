@@ -102,3 +102,4 @@
 | 98 | 2026-12-07 | Tu libro entero en un mapa mental gratis: PDF de 40 páginas de Historia convertido en mapa mental con NotebookLM, tocas una rama y te la explica (pasos) | video listo, falta programar 10:00 |
 | 99 | 2026-12-07 | ¿ChatGPT, Gemini o Claude para tu examen? Mismo ejercicio (polo de S/ 25 con 20% de descuento = S/ 31,25); Modo estudio vs Aprendizaje guiado vs estilo Aprendizaje, las 3 gratis (comparativa) | video listo, falta programar 12:00 |
 | 100 | 2026-12-07 | Tu horario para los exámenes finales con IA: 4 exámenes y 3 h al día convertidos en tabla de estudio con simulacro y descansos con ChatGPT gratis, pegada en Excel (pasos) | video listo, falta programar 18:00 |
+| 101 | 2026-12-08 | Tus citas en APA sin saber APA: datos de 5 fuentes convertidos en lista APA 7 en orden alfabético con cita para el texto, con ChatGPT gratis; ojo con las fuentes inventadas (pasos) | video listo, falta programar 10:00 |
