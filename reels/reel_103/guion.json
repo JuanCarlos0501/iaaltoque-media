@@ -1,0 +1,89 @@
+{
+ "id": "reel_103",
+ "titulo": "Encuentra la foto de tu DNI en 3 segundos",
+ "descripcion": "Google Fotos lee el texto dentro de tus fotos: escribes DNI o recibo y aparece al instante, gratis en Android y iPhone. ¿Cuántas fotos tienes en tu celular? Guárdalo para después 📱",
+ "hashtags": [
+  "#iaaltoque",
+  "#googlefotos",
+  "#trucosdecelular",
+  "#android",
+  "#iphone"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "La foto de tu DNI",
+    "en 3 segundos"
+   ],
+   "pill": "Entre 5 000 fotos",
+   "say": "Tienes cinco mil fotos en el celular y necesitas la de tu DNI ya. La encuentras en tres segundos, sin bajar y bajar."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Abre",
+    "Google Fotos"
+   ],
+   "lines": [
+    "Toca Buscar",
+    "Escribe una palabra",
+    "que salga en la foto:",
+    "\"DNI\" o \"recibo\""
+   ],
+   "say": "Abre Google Fotos, gratis en Android y iPhone, toca Buscar y escribe una palabra que aparezca escrita en la foto, como DNI o recibo."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "El",
+    "resultado"
+   ],
+   "lines": [
+    "\"DNI\": tus fotos del DNI",
+    "\"recibo\": tus recibos",
+    "\"wifi\": la clave que",
+    "le tomaste foto"
+   ],
+   "say": "El resultado: Google lee el texto dentro de tus fotos. Escribes DNI y salen tus fotos del DNI. Escribes wifi y aparece la clave que fotografiaste."
+  },
+  {
+   "type": "list",
+   "badge": "TRUCO",
+   "title": [
+    "Usa",
+    "comillas"
+   ],
+   "items": [
+    "\"boleta\" entre comillas",
+    "Busca el texto exacto",
+    "Copia el número con Lens"
+   ],
+   "say": "Truco: pon la palabra entre comillas para buscar el texto exacto. Y con el botón de Lens copias el número del recibo para pegarlo donde quieras."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Activa la",
+    "copia de seguridad"
+   ],
+   "items": [
+    "Pausada: salen menos",
+    "Mejor con letra clara",
+    "No con fotos borrosas"
+   ],
+   "say": "Ojo: si la copia de seguridad está pausada, la búsqueda puede salir incompleta. Y funciona mejor con letra clara, no con fotos borrosas."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "FOTOS"
+   ],
+   "say": "Comenta FOTOS y te paso dos trucos más. Y sigue a IA al Toque."
+  }
+ ]
+}
