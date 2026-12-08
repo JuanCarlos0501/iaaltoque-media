@@ -103,3 +103,4 @@
 | 99 | 2026-12-07 | ¿ChatGPT, Gemini o Claude para tu examen? Mismo ejercicio (polo de S/ 25 con 20% de descuento = S/ 31,25); Modo estudio vs Aprendizaje guiado vs estilo Aprendizaje, las 3 gratis (comparativa) | video listo, falta programar 12:00 |
 | 100 | 2026-12-07 | Tu horario para los exámenes finales con IA: 4 exámenes y 3 h al día convertidos en tabla de estudio con simulacro y descansos con ChatGPT gratis, pegada en Excel (pasos) | video listo, falta programar 18:00 |
 | 101 | 2026-12-08 | Tus citas en APA sin saber APA: datos de 5 fuentes convertidos en lista APA 7 en orden alfabético con cita para el texto, con ChatGPT gratis; ojo con las fuentes inventadas (pasos) | video listo, falta programar 10:00 |
+| 102 | 2026-12-08 | ¿Gemini o Claude para pasar tu PDF a Excel? Mismo PDF de 30 filas y mismo prompt; Gemini exporta a Hojas de cálculo en Drive, Claude crea el .xlsx con total y suma, ambos gratis (comparativa) | video listo, falta programar 12:00 |
