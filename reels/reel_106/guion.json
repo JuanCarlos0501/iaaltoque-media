@@ -1,0 +1,89 @@
+{
+ "id": "reel_106",
+ "titulo": "¿Tienda falsa? La IA te lo dice en 10 segundos",
+ "descripcion": "Sube la captura de la tienda a Gemini gratis y te marca las señales de estafa antes de yapear. ¿Alguna vez te quisieron estafar? Guárdalo para después 🛍️",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#estafas",
+  "#yape",
+  "#peru"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿Tienda falsa?",
+    "Descúbrelo ya"
+   ],
+   "pill": "Zapatillas a S/ 40",
+   "say": "Una tienda en Instagram vende zapatillas de marca a cuarenta soles y solo acepta Yape. Antes de pagar, descubre en diez segundos si es una estafa."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Sube la",
+    "captura"
+   ],
+   "lines": [
+    "Captura del perfil",
+    "y del chat. En Gemini:",
+    "\"¿Qué señales de",
+    "estafa ves aquí?\""
+   ],
+   "say": "Toma captura del perfil y del chat, súbelas a Gemini gratis y pregunta: ¿qué señales de estafa ves aquí?"
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "El",
+    "resultado"
+   ],
+   "lines": [
+    "Precio 70% más bajo",
+    "Cuenta de 3 semanas",
+    "Yape a número personal",
+    "Sin RUC ni boleta"
+   ],
+   "say": "El resultado: te marca las señales. Precio setenta por ciento más bajo, cuenta creada hace tres semanas, Yape a un número personal y sin RUC ni boleta."
+  },
+  {
+   "type": "list",
+   "badge": "TRUCO",
+   "title": [
+    "Revisa",
+    "el RUC"
+   ],
+   "items": [
+    "Búscalo en SUNAT",
+    "¿Coincide el negocio?",
+    "Pueden copiar uno"
+   ],
+   "say": "Truco: busca su RUC en la consulta de SUNAT y mira si el negocio coincide. Ojo, algunos estafadores usan el RUC de otra empresa."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Si te",
+    "yapean"
+   ],
+   "items": [
+    "No creas en capturas",
+    "Mira tu app de Yape",
+    "Sin adelantos grandes"
+   ],
+   "say": "Y si vendes tú, no confíes en la captura de un yapeo: revisa que el pago llegó en tu app. Y no pagues adelantos grandes a desconocidos."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "TIENDA"
+   ],
+   "say": "Comenta TIENDA y te paso el prompt. ¿Alguna vez te quisieron estafar?"
+  }
+ ]
+}
