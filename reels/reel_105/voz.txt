@@ -1,0 +1,11 @@
+Tu ensayo de trescientas palabras corregido como lo haría el profe, con nota sobre veinte. ¿Quién lo hace mejor, ChatGPT o Gemini? Los dos gratis.
+
+Pega tu ensayo y escribe en los dos: corrige mi ensayo como profesor, ponle nota sobre veinte y dime tres cosas que debo mejorar.
+
+En ChatGPT, abre el Canvas y toca Sugerir ediciones. Te deja comentarios junto a cada párrafo y los aplicas con un toque.
+
+En Gemini, también en Canvas, resaltas el párrafo flojo y le pides que lo mejore. Luego lo exportas a Documentos de Google.
+
+¿Cuál te conviene? Para aprender de tus errores, ChatGPT con sus comentarios. Para entregar en Docs, Gemini. Y esa nota es solo una guía.
+
+Comenta ENSAYO y te paso el prompt. ¿Tú cuál usarías?

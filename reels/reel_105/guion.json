@@ -1,0 +1,88 @@
+{
+ "id": "reel_105",
+ "titulo": "¿ChatGPT o Gemini para corregir tu ensayo?",
+ "descripcion": "Mismo ensayo y mismo prompt: nota sobre 20 y 3 mejoras. ChatGPT te deja comentarios, Gemini lo exporta a Docs. Los dos gratis. ¿Tú cuál usarías? Guárdalo para después ✍️",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#estudiar",
+  "#ensayo"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿Quién corrige",
+    "mejor tu ensayo?"
+   ],
+   "pill": "Nota sobre 20",
+   "say": "Tu ensayo de trescientas palabras corregido como lo haría el profe, con nota sobre veinte. ¿Quién lo hace mejor, ChatGPT o Gemini? Los dos gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Corrige mi ensayo",
+    "como profesor: nota",
+    "sobre 20 y 3 cosas",
+    "que debo mejorar\""
+   ],
+   "say": "Pega tu ensayo y escribe en los dos: corrige mi ensayo como profesor, ponle nota sobre veinte y dime tres cosas que debo mejorar."
+  },
+  {
+   "type": "list",
+   "badge": "CHATGPT",
+   "title": [
+    "ChatGPT:",
+    "comentarios"
+   ],
+   "items": [
+    "Abre el Canvas",
+    "Sugerir ediciones",
+    "Notas junto al texto"
+   ],
+   "say": "En ChatGPT, abre el Canvas y toca Sugerir ediciones. Te deja comentarios junto a cada párrafo y los aplicas con un toque."
+  },
+  {
+   "type": "list",
+   "badge": "GEMINI",
+   "title": [
+    "Gemini:",
+    "edita y exporta"
+   ],
+   "items": [
+    "También en Canvas",
+    "Resalta un párrafo",
+    "Exporta a Docs"
+   ],
+   "say": "En Gemini, también en Canvas, resaltas el párrafo flojo y le pides que lo mejore. Luego lo exportas a Documentos de Google."
+  },
+  {
+   "type": "list",
+   "badge": "VEREDICTO",
+   "title": [
+    "¿Cuál",
+    "te conviene?"
+   ],
+   "items": [
+    "Aprender: ChatGPT",
+    "Entregar en Docs: Gemini",
+    "La nota es solo guía"
+   ],
+   "say": "¿Cuál te conviene? Para aprender de tus errores, ChatGPT con sus comentarios. Para entregar en Docs, Gemini. Y esa nota es solo una guía."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "ENSAYO"
+   ],
+   "say": "Comenta ENSAYO y te paso el prompt. ¿Tú cuál usarías?"
+  }
+ ]
+}
