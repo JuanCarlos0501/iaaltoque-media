@@ -16,7 +16,7 @@ Antes de usar un tema, verifícalo en la web (que siga gratis y disponible en La
 
 ## Diciembre, semana del 14 al 24: Navidad
 - [x] ✅ reel 97 **Tu foto familiar convertida en postal navideña en 30 segundos** (pasos): edición de imagen gratis de Gemini o ChatGPT, con el antes y después en el gancho.
-- [ ] **Detecta una tienda falsa antes de comprar en Navidad** (lista): captura de la página o del Yape/Plin → la IA marca las señales de estafa. Contexto Perú.
+- [x] ✅ reel 106 **Detecta una tienda falsa antes de comprar en Navidad** (lista): captura de la página o del Yape/Plin → la IA marca las señales de estafa. Contexto Perú.
 - [ ] **La cena de Navidad para 10 personas con 200 soles** (caso real): menú + lista de compras por puesto del mercado + cuánto pone cada uno. (Cena de fin de año: 268.)
 - [ ] **Traduce en vivo con tus audífonos a la familia que vive afuera** (pasos): traducción en vivo de Google Traductor. (194 en YouTube.)
 - [ ] **WhatsApp: 3 trucos con IA que casi nadie usa** (lista): transcribir audios, Meta AI en el grupo, stickers con IA. (Meta AI: 149 en YouTube; stickers: 259 en TikTok.)
