@@ -1,0 +1,11 @@
+Mañana expones y no tienes nada. En un minuto tienes el guion de tres minutos, cinco diapositivas y las preguntas que te hará el profe.
+
+Abre ChatGPT gratis y escribe: hazme un guion de tres minutos sobre el reciclaje, con cinco diapositivas y tres preguntas que me haría el profe.
+
+El resultado: cada diapositiva con su texto y su tiempo. Introducción de treinta segundos, tres partes de cuarenta y un cierre de treinta. Tres minutos justos.
+
+Truco: toca el modo de voz y exponle tu guion. Te escucha y luego te hace las tres preguntas como si fuera el profe.
+
+Ojo: revisa cada dato y cambia las frases a tu forma de hablar. Lleva fichas con palabras clave, no leas la pantalla.
+
+Comenta EXPO y te paso el prompt completo. Y sigue a IA al Toque.

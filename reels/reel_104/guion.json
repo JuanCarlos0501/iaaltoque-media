@@ -1,0 +1,89 @@
+{
+ "id": "reel_104",
+ "titulo": "Tu exposición de 3 minutos lista en 1 minuto",
+ "descripcion": "Un prompt en ChatGPT gratis y tienes guion de 3 minutos, 5 diapositivas y las 3 preguntas del profe. ¿Cuándo es tu próxima exposición? Guárdalo para después 🎤",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#estudiar",
+  "#exposicion",
+  "#universidad"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tu exposición de",
+    "3 minutos, lista"
+   ],
+   "pill": "5 diapos + 3 preguntas",
+   "say": "Mañana expones y no tienes nada. En un minuto tienes el guion de tres minutos, cinco diapositivas y las preguntas que te hará el profe."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El",
+    "prompt"
+   ],
+   "lines": [
+    "\"Guion de 3 minutos",
+    "sobre el reciclaje,",
+    "5 diapositivas y 3",
+    "preguntas del profe\""
+   ],
+   "say": "Abre ChatGPT gratis y escribe: hazme un guion de tres minutos sobre el reciclaje, con cinco diapositivas y tres preguntas que me haría el profe."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "El",
+    "resultado"
+   ],
+   "lines": [
+    "Diapo 1: intro, 30 s",
+    "Diapos 2 a 4: 40 s c/u",
+    "Diapo 5: cierre, 30 s",
+    "Total: 3 minutos"
+   ],
+   "say": "El resultado: cada diapositiva con su texto y su tiempo. Introducción de treinta segundos, tres partes de cuarenta y un cierre de treinta. Tres minutos justos."
+  },
+  {
+   "type": "list",
+   "badge": "TRUCO",
+   "title": [
+    "Ensaya",
+    "con la voz"
+   ],
+   "items": [
+    "Toca el modo de voz",
+    "Exponle tu guion",
+    "Te hace las 3 preguntas"
+   ],
+   "say": "Truco: toca el modo de voz y exponle tu guion. Te escucha y luego te hace las tres preguntas como si fuera el profe."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Dilo con",
+    "tus palabras"
+   ],
+   "items": [
+    "Revisa cada dato",
+    "Cámbialo a tu estilo",
+    "Lleva fichas, no leas"
+   ],
+   "say": "Ojo: revisa cada dato y cambia las frases a tu forma de hablar. Lleva fichas con palabras clave, no leas la pantalla."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "EXPO"
+   ],
+   "say": "Comenta EXPO y te paso el prompt completo. Y sigue a IA al Toque."
+  }
+ ]
+}
