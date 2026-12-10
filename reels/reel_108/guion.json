@@ -1,0 +1,89 @@
+{
+ "id": "reel_108",
+ "titulo": "¿ChatGPT o Gemini para tu tarjeta navideña?",
+ "descripcion": "Misma foto y mismo prompt: tu tarjeta de Navidad lista para WhatsApp. ChatGPT para pulir una, Gemini para probar varias. Los dos gratis. ¿Tú cuál usarías? Guárdalo para después 🎄",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#navidad",
+  "#tarjetanavideña"
+ ],
+ "scenes": [
+  {
+   "title": [
+    "¿Quién hace",
+    "tu tarjeta?"
+   ],
+   "pill": "Mismo prompt, gratis",
+   "say": "Tu tarjeta de Navidad con tu foto, lista para mandar por WhatsApp. ¿Quién la hace mejor, ChatGPT o Gemini? Los dos gratis.",
+   "type": "hook"
+  },
+  {
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Tarjeta navideña",
+    "vertical con mi foto,",
+    "luces doradas y el",
+    "texto Feliz Navidad,",
+    "familia Quispe\""
+   ],
+   "say": "Sube tu foto y escribe en los dos: tarjeta navideña vertical con mi foto, luces doradas y el texto Feliz Navidad, familia Quispe.",
+   "type": "step"
+  },
+  {
+   "badge": "CHATGPT",
+   "title": [
+    "ChatGPT:",
+    "pule en el chat"
+   ],
+   "items": [
+    "Sube tu foto",
+    "Pide cambios al texto",
+    "Pocas imágenes al día"
+   ],
+   "say": "En ChatGPT la creas y la ajustas en el mismo chat: cambia el texto, el color o el fondo. Pero el plan gratis te da pocas imágenes al día.",
+   "type": "list"
+  },
+  {
+   "badge": "GEMINI",
+   "title": [
+    "Gemini:",
+    "más intentos"
+   ],
+   "items": [
+    "Misma foto y prompt",
+    "Unas 20 imágenes al día",
+    "Prueba varias versiones"
+   ],
+   "say": "En Gemini subes la misma foto y el mismo prompt. Su modelo estándar te deja unas veinte imágenes al día, así que pruebas varias versiones.",
+   "type": "list"
+  },
+  {
+   "badge": "VEREDICTO",
+   "title": [
+    "¿Cuál",
+    "te conviene?"
+   ],
+   "items": [
+    "Pulir una: ChatGPT",
+    "Muchas versiones: Gemini",
+    "Revisa el texto"
+   ],
+   "say": "¿Cuál te conviene? Si quieres pulir una sola, ChatGPT. Si quieres probar muchas versiones, Gemini. Y en las dos, revisa que el texto salga bien escrito.",
+   "type": "list"
+  },
+  {
+   "title": [
+    "Comenta",
+    "TARJETA"
+   ],
+   "say": "Comenta TARJETA y te paso el prompt. ¿Tú cuál usarías?",
+   "type": "cta"
+  }
+ ]
+}
