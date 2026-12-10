@@ -1,0 +1,89 @@
+{
+ "id": "reel_107",
+ "titulo": "Tu reclamo formal sin saber redactar",
+ "descripcion": "Te cobraron doble: un prompt en ChatGPT gratis y tienes tu reclamo listo para el Libro de Reclamaciones. ¿Alguna vez te cobraron de más? Guárdalo para después 🧾",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#peru",
+  "#trabajo",
+  "#reclamo"
+ ],
+ "scenes": [
+  {
+   "title": [
+    "Tu reclamo formal",
+    "sin saber redactar"
+   ],
+   "pill": "Listo en 1 minuto",
+   "say": "Te cobraron doble y no sabes cómo reclamar. En un minuto tienes tu reclamo formal para el Libro de Reclamaciones, con IA gratis.",
+   "type": "hook"
+  },
+  {
+   "n": 1,
+   "title": [
+    "El",
+    "prompt"
+   ],
+   "lines": [
+    "\"Redacta un reclamo:",
+    "me cobraron S/ 89",
+    "dos veces. Pido la",
+    "devolución\""
+   ],
+   "say": "Abre ChatGPT gratis y escribe: redacta un reclamo para el Libro de Reclamaciones, me cobraron ochenta y nueve soles dos veces y pido la devolución.",
+   "type": "step"
+  },
+  {
+   "n": 2,
+   "title": [
+    "El",
+    "resultado"
+   ],
+   "lines": [
+    "Hechos: fecha y monto",
+    "Pedido: S/ 89 de vuelta",
+    "Pruebas: tu voucher",
+    "Tono firme y educado"
+   ],
+   "say": "El resultado: los hechos con fecha y monto, tu pedido claro, la devolución de ochenta y nueve soles, y las pruebas a adjuntar.",
+   "type": "step"
+  },
+  {
+   "badge": "PLAZO",
+   "title": [
+    "Te deben",
+    "responder"
+   ],
+   "items": [
+    "En 15 días hábiles",
+    "También tiendas online",
+    "Guarda tu código"
+   ],
+   "say": "Ojo con el plazo: la empresa debe responderte en quince días hábiles, también si es una tienda online. Guarda el código de tu reclamo.",
+   "type": "list"
+  },
+  {
+   "badge": "OJO",
+   "title": [
+    "Revisa",
+    "antes de enviar"
+   ],
+   "items": [
+    "Corrige fecha y monto",
+    "Nunca pongas claves",
+    "Sin respuesta: Indecopi"
+   ],
+   "say": "Antes de enviar, revisa la fecha y el monto, y nunca pongas claves ni datos de tu tarjeta. Si no te responden, acude a Indecopi.",
+   "type": "list"
+  },
+  {
+   "title": [
+    "Comenta",
+    "RECLAMO"
+   ],
+   "say": "Comenta RECLAMO y te paso el prompt. ¿Alguna vez te cobraron doble?",
+   "type": "cta"
+  }
+ ]
+}
