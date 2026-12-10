@@ -1,0 +1,90 @@
+{
+ "id": "reel_109",
+ "titulo": "Cena de Navidad para 10 con S/ 200",
+ "descripcion": "Un prompt en Gemini gratis: menú, lista de compras y S/ 20 por persona para la cena de Navidad. ¿Qué no puede faltar en tu cena? Guárdalo para después 🍗",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#navidad",
+  "#cenanavideña",
+  "#peru"
+ ],
+ "scenes": [
+  {
+   "title": [
+    "Cena para 10",
+    "con S/ 200"
+   ],
+   "pill": "S/ 20 por persona",
+   "say": "Cena de Navidad para diez personas con doscientos soles. La IA te arma el menú, la lista de compras y cuánto pone cada uno.",
+   "type": "hook"
+  },
+  {
+   "n": 1,
+   "title": [
+    "El",
+    "prompt"
+   ],
+   "lines": [
+    "\"Cena navideña para",
+    "10 con S/ 200: menú,",
+    "lista de compras y",
+    "cuánto pone cada uno\""
+   ],
+   "say": "Abre Gemini gratis y escribe: cena navideña para diez personas con doscientos soles. Dame el menú, la lista de compras y cuánto pone cada uno.",
+   "type": "step"
+  },
+  {
+   "n": 2,
+   "title": [
+    "El",
+    "resultado"
+   ],
+   "lines": [
+    "Pollos al horno: S/ 90",
+    "Puré y ensalada: S/ 40",
+    "Panetón y chocolate: S/ 50",
+    "Extras: S/ 20",
+    "Total: S/ 200"
+   ],
+   "say": "El resultado: pollos al horno, noventa soles. Puré y ensalada, cuarenta. Panetón y chocolate caliente, cincuenta. Y veinte para extras. Total, doscientos soles.",
+   "type": "step"
+  },
+  {
+   "badge": "TRUCO",
+   "title": [
+    "Cada uno",
+    "pone S/ 20"
+   ],
+   "items": [
+    "Mensaje para el grupo",
+    "Quién lleva qué",
+    "Lista por puesto"
+   ],
+   "say": "Truco: pídele el mensaje para el grupo de WhatsApp. Cada uno pone veinte soles y sabe qué le toca llevar.",
+   "type": "list"
+  },
+  {
+   "badge": "OJO",
+   "title": [
+    "Ajusta",
+    "los precios"
+   ],
+   "items": [
+    "Compara en tu mercado",
+    "Dile si hay niños",
+    "Plan B sin horno"
+   ],
+   "say": "Ojo: los precios son una guía, compáralos en tu mercado. Y dile si hay niños o si no tienes horno, y te arma otro menú.",
+   "type": "list"
+  },
+  {
+   "title": [
+    "Comenta",
+    "CENA"
+   ],
+   "say": "Comenta CENA y te paso el prompt. ¿Qué no puede faltar en tu cena?",
+   "type": "cta"
+  }
+ ]
+}
