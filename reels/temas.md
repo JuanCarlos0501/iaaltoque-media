@@ -20,7 +20,7 @@ Antes de usar un tema, verifícalo en la web (que siga gratis y disponible en La
 - [ ] **La cena de Navidad para 10 personas con 200 soles** (caso real): menú + lista de compras por puesto del mercado + cuánto pone cada uno. (Cena de fin de año: 268.)
 - [ ] **Traduce en vivo con tus audífonos a la familia que vive afuera** (pasos): traducción en vivo de Google Traductor. (194 en YouTube.)
 - [ ] **WhatsApp: 3 trucos con IA que casi nadie usa** (lista): transcribir audios, Meta AI en el grupo, stickers con IA. (Meta AI: 149 en YouTube; stickers: 259 en TikTok.)
-- [ ] **¿Cuál hace mejor tu tarjeta navideña gratis: ChatGPT o Gemini?** (comparativa con las dos imágenes lado a lado).
+- [x] ✅ reel 108 **¿Cuál hace mejor tu tarjeta navideña gratis: ChatGPT o Gemini?** (comparativa con las dos imágenes lado a lado).
 
 ## Fin de año, del 26 al 31
 - [ ] **Tus metas 2027 en un plan que sí cumples** (pasos): la IA convierte 3 metas en un plan semanal con recordatorios (tareas programadas gratis de ChatGPT, verificar límite).
