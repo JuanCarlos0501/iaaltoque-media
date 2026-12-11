@@ -1,0 +1,11 @@
+Necesitas nueve y medio en el final para aprobar. Eso me dijo la IA en diez segundos, con mis notas del curso.
+
+Abre Gemini gratis y escribe: mis notas son doce, nueve y catorce, y valen treinta, treinta y veinte por ciento. El final vale veinte. ¿Cuánto necesito para sacar once?
+
+El resultado: ya llevas nueve coma uno puntos. Te faltan uno coma nueve, y como el final vale veinte por ciento, necesitas nueve y medio.
+
+Truco: pregúntale también para trece. Te dice que necesitas diecinueve y medio, y para catorce, que ya no alcanza. Así sabes en qué curso poner más horas.
+
+Ojo: copia los pesos exactos del sílabo y pídele la operación para revisar que no se equivoque.
+
+Comenta NOTA y te paso el prompt. ¿Cuánto necesitas tú en el final?

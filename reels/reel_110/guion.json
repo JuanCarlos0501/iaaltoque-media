@@ -1,0 +1,90 @@
+{
+ "id": "reel_110",
+ "titulo": "¿Cuánto necesitas para aprobar? La IA te lo dice",
+ "descripcion": "Tus notas y sus pesos en Gemini gratis: te dice que necesitas 9,5 en el final para sacar 11. ¿Cuánto necesitas tú en el final? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#examenfinal",
+  "#estudiarconia",
+  "#peru"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Necesitas 9,5",
+    "para aprobar"
+   ],
+   "pill": "Tu nota en 10 segundos",
+   "say": "Necesitas nueve y medio en el final para aprobar. Eso me dijo la IA en diez segundos, con mis notas del curso."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El",
+    "prompt"
+   ],
+   "lines": [
+    "\"Mis notas: 12, 9 y 14,",
+    "valen 30%, 30% y 20%.",
+    "El final vale 20%.",
+    "¿Cuánto necesito",
+    "para sacar 11?\""
+   ],
+   "say": "Abre Gemini gratis y escribe: mis notas son doce, nueve y catorce, y valen treinta, treinta y veinte por ciento. El final vale veinte. ¿Cuánto necesito para sacar once?"
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "El",
+    "resultado"
+   ],
+   "lines": [
+    "Ya llevas: 9,1 puntos",
+    "Te faltan: 1,9 puntos",
+    "Final: 1,9 ÷ 0,2",
+    "Necesitas: 9,5"
+   ],
+   "say": "El resultado: ya llevas nueve coma uno puntos. Te faltan uno coma nueve, y como el final vale veinte por ciento, necesitas nueve y medio."
+  },
+  {
+   "type": "list",
+   "badge": "TRUCO",
+   "title": [
+    "¿Y para",
+    "sacar 13?"
+   ],
+   "items": [
+    "Para 13: necesitas 19,5",
+    "Para 14: ya no alcanza",
+    "Sabes dónde estudiar"
+   ],
+   "say": "Truco: pregúntale también para trece. Te dice que necesitas diecinueve y medio, y para catorce, que ya no alcanza. Así sabes en qué curso poner más horas."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Revisa",
+    "los pesos"
+   ],
+   "items": [
+    "Copia el sílabo",
+    "Pide la operación",
+    "Compara con tu profe"
+   ],
+   "say": "Ojo: copia los pesos exactos del sílabo y pídele la operación para revisar que no se equivoque."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "NOTA"
+   ],
+   "say": "Comenta NOTA y te paso el prompt. ¿Cuánto necesitas tú en el final?"
+  }
+ ]
+}
