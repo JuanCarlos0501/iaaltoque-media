@@ -1,0 +1,88 @@
+{
+ "id": "reel_111",
+ "titulo": "¿ChatGPT o Gemini para tu regalo de S/ 50?",
+ "descripcion": "Mismo prompt, regalo para mamá con S/ 50. ChatGPT te pregunta y busca productos; Gemini te da ideas al toque. Los dos gratis. ¿Tú cuál usarías? Guárdalo para después 🎁",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#regalosdenavidad",
+  "#peru"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿ChatGPT o Gemini",
+    "para tu regalo?"
+   ],
+   "pill": "Tope: S/ 50",
+   "say": "Regalo para mamá con cincuenta soles: mismo prompt en ChatGPT y en Gemini, y uno me hizo preguntas antes de responder."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Regalo para mi mamá,",
+    "le encanta cocinar,",
+    "máximo S/ 50. Dame",
+    "3 ideas en una tabla\""
+   ],
+   "say": "El prompt: regalo para mi mamá, le encanta cocinar, máximo cincuenta soles. Dame tres ideas en una tabla. Igual en los dos, gratis."
+  },
+  {
+   "type": "list",
+   "badge": "CHATGPT",
+   "title": [
+    "ChatGPT:",
+    "te pregunta"
+   ],
+   "items": [
+    "Investigación de compras",
+    "Te pregunta sus gustos",
+    "Guía con productos"
+   ],
+   "say": "ChatGPT: elige Investigación de compras en el botón más. Primero te hace preguntas, como qué le gusta cocinar, y arma una guía con productos para comparar."
+  },
+  {
+   "type": "list",
+   "badge": "GEMINI",
+   "title": [
+    "Gemini:",
+    "al toque"
+   ],
+   "items": [
+    "Tabla con 3 ideas",
+    "Delantal con su nombre",
+    "Especias y recetario"
+   ],
+   "say": "Gemini: te responde al toque con la tabla. Por ejemplo, un delantal con su nombre, especias o un recetario, todo dentro de los cincuenta soles."
+  },
+  {
+   "type": "list",
+   "badge": "VEREDICTO",
+   "title": [
+    "¿Cuál",
+    "te conviene?"
+   ],
+   "items": [
+    "Buscar productos: ChatGPT",
+    "Ideas rápidas: Gemini",
+    "Revisa el precio real"
+   ],
+   "say": "Veredicto: ChatGPT si quieres que te busque productos por ti. Gemini si quieres ideas rápidas. Y revisa el precio real en la tienda."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "REGALO"
+   ],
+   "say": "Comenta REGALO y te paso el prompt. ¿Tú cuál usarías?"
+  }
+ ]
+}
