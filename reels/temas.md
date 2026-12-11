@@ -11,8 +11,8 @@ Antes de usar un tema, verifícalo en la web (que siga gratis y disponible en La
 - [x] ✅ reel 99 **¿Cuál te explica mejor para tu examen final: ChatGPT, Gemini o Claude?** (comparativa a 3): el mismo ejercicio en las tres versiones gratis, con el resultado en pantalla.
 - [ ] **Saca una foto a tu ejercicio y entiéndelo paso a paso** (pasos): Google Lens / Circle to Search en modo tarea. (Lens: 221 en YouTube, 410 en TikTok.)
 - [x] ✅ reel 92 **El prompt para que la IA te tome examen oral** (pasos): modo de voz gratis de ChatGPT o Gemini Live como profesor que pregunta y corrige.
-- [ ] **Regalo de última hora con 50 soles: la IA elige por ti** (caso real con números): gustos + tope → 5 ideas reales. (Amigo secreto: 360 vistas.)
-- [ ] **3 frases para pedirle mejor a la IA (y que te responda como experto)** (lista, segunda parte del reel 61, que sacó 172 en YouTube y 173 en TikTok).
+- [x] ✅ reel 111 (hecho como comparativa ChatGPT vs Gemini) **Regalo de última hora con 50 soles: la IA elige por ti** (caso real con números): gustos + tope → 5 ideas reales. (Amigo secreto: 360 vistas.)
+- [x] ✅ reel 112 **3 frases para pedirle mejor a la IA (y que te responda como experto)** (lista, segunda parte del reel 61, que sacó 172 en YouTube y 173 en TikTok).
 
 ## Diciembre, semana del 14 al 24: Navidad
 - [x] ✅ reel 97 **Tu foto familiar convertida en postal navideña en 30 segundos** (pasos): edición de imagen gratis de Gemini o ChatGPT, con el antes y después en el gancho.
