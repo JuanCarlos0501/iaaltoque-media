@@ -1,0 +1,88 @@
+{
+ "id": "reel_114",
+ "titulo": "¿ChatGPT o Gemini para revisar tu contrato?",
+ "descripcion": "Mismo contrato de alquiler y mismo prompt: las dos IA gratis encontraron la penalidad de S/ 1 600. ¿Cuál usarías tú? Guárdalo para después 📄",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#contrato",
+  "#trucosia"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿ChatGPT o Gemini",
+    "para tu contrato?"
+   ],
+   "pill": "Multa oculta: S/ 1 600",
+   "say": "Mi contrato de alquiler escondía una multa de mil seiscientos soles. ChatGPT y Gemini la encontraron."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Lee este contrato y",
+    "marca en una tabla",
+    "lo que me perjudica,",
+    "con el monto en soles\""
+   ],
+   "say": "Subí el mismo PDF a las dos, gratis, con este prompt: lee este contrato y marca en una tabla lo que me perjudica, con el monto en soles."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Lo que",
+    "encontraron"
+   ],
+   "items": [
+    "Salir antes: S/ 1 600",
+    "Garantía sin devolución",
+    "Sube 10% al año: S/ 880"
+   ],
+   "say": "Las dos encontraron esto: si sales antes, pagas dos meses, mil seiscientos soles. La garantía dice que no se devuelve. Y el alquiler de ochocientos sube a ochocientos ochenta al año."
+  },
+  {
+   "type": "list",
+   "badge": "DIFERENCIA",
+   "title": [
+    "ChatGPT",
+    "vs Gemini"
+   ],
+   "items": [
+    "ChatGPT: más preguntas",
+    "Gemini: exporta a Docs",
+    "Gratis con límite diario"
+   ],
+   "say": "La diferencia: en ChatGPT sigues preguntando cláusula por cláusula. Gemini exporta la tabla a Google Docs para mandarla al dueño."
+  },
+  {
+   "type": "list",
+   "badge": "VEREDICTO",
+   "title": [
+    "¿Cuál",
+    "te conviene?"
+   ],
+   "items": [
+    "Entender: ChatGPT",
+    "Mandar por escrito: Gemini",
+    "No reemplaza a un abogado"
+   ],
+   "say": "Veredicto: ChatGPT para entenderlo, Gemini para mandarlo por escrito. Y si hay mucho dinero en juego, consulta a un abogado."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "CONTRATO"
+   ],
+   "say": "Comenta CONTRATO y te paso el prompt. ¿Tú cuál usarías?"
+  }
+ ]
+}

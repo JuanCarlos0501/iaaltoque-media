@@ -1,0 +1,11 @@
+Mi contrato de alquiler escondía una multa de mil seiscientos soles. ChatGPT y Gemini la encontraron.
+
+Subí el mismo PDF a las dos, gratis, con este prompt: lee este contrato y marca en una tabla lo que me perjudica, con el monto en soles.
+
+Las dos encontraron esto: si sales antes, pagas dos meses, mil seiscientos soles. La garantía dice que no se devuelve. Y el alquiler de ochocientos sube a ochocientos ochenta al año.
+
+La diferencia: en ChatGPT sigues preguntando cláusula por cláusula. Gemini exporta la tabla a Google Docs para mandarla al dueño.
+
+Veredicto: ChatGPT para entenderlo, Gemini para mandarlo por escrito. Y si hay mucho dinero en juego, consulta a un abogado.
+
+Comenta CONTRATO y te paso el prompt. ¿Tú cuál usarías?
