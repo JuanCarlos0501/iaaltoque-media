@@ -1,0 +1,89 @@
+{
+ "id": "reel_113",
+ "titulo": "Tu gráfico de ventas sin saber Excel",
+ "descripcion": "Subes tu Excel de ventas a ChatGPT gratis y en segundos tienes el gráfico, el total y tu mejor mes. ¿Lo usarías en tu negocio? Guárdalo para después 📊",
+ "hashtags": [
+  "#iaaltoque",
+  "#excel",
+  "#chatgpt",
+  "#trucosia",
+  "#negocio"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tu gráfico de ventas",
+    "sin saber Excel"
+   ],
+   "pill": "Listo en 10 segundos",
+   "say": "Seis meses de ventas convertidos en un gráfico, con el total y tu mejor mes, sin saber Excel. Lo hice con ChatGPT gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Sube tu",
+    "Excel"
+   ],
+   "lines": [
+    "Botón + → Agregar archivo",
+    "ventas.xlsx",
+    "Ene a Jun, en soles"
+   ],
+   "say": "Paso uno: en ChatGPT toca el botón más y sube tu archivo de Excel. El mío tiene las ventas de enero a junio, en soles."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pega este",
+    "prompt"
+   ],
+   "lines": [
+    "\"Haz un gráfico de",
+    "barras por mes, dime",
+    "el total, el promedio",
+    "y mi mejor mes\""
+   ],
+   "say": "Paso dos, el prompt: haz un gráfico de barras por mes, dime el total, el promedio y mi mejor mes."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Lo que",
+    "te responde"
+   ],
+   "items": [
+    "Total: S/ 9 180",
+    "Promedio: S/ 1 530",
+    "Mejor mes: mayo S/ 2 100",
+    "Peor mes: marzo S/ 980"
+   ],
+   "say": "El resultado: total, nueve mil ciento ochenta soles. Promedio, mil quinientos treinta al mes. Mejor mes, mayo, con dos mil cien. Y el peor, marzo, con novecientos ochenta."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Antes de",
+    "compartirlo"
+   ],
+   "items": [
+    "Descarga el gráfico",
+    "Revisa los números",
+    "Gratis con límite diario"
+   ],
+   "say": "Descarga el gráfico para tu presentación y revisa los números con tu archivo. En el plan gratis hay un límite de archivos al día."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "VENTAS"
+   ],
+   "say": "Comenta VENTAS y te paso el prompt completo. ¿Lo usarías en tu negocio?"
+  }
+ ]
+}

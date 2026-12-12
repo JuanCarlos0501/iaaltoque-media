@@ -1,0 +1,11 @@
+Seis meses de ventas convertidos en un gráfico, con el total y tu mejor mes, sin saber Excel. Lo hice con ChatGPT gratis.
+
+Paso uno: en ChatGPT toca el botón más y sube tu archivo de Excel. El mío tiene las ventas de enero a junio, en soles.
+
+Paso dos, el prompt: haz un gráfico de barras por mes, dime el total, el promedio y mi mejor mes.
+
+El resultado: total, nueve mil ciento ochenta soles. Promedio, mil quinientos treinta al mes. Mejor mes, mayo, con dos mil cien. Y el peor, marzo, con novecientos ochenta.
+
+Descarga el gráfico para tu presentación y revisa los números con tu archivo. En el plan gratis hay un límite de archivos al día.
+
+Comenta VENTAS y te paso el prompt completo. ¿Lo usarías en tu negocio?
