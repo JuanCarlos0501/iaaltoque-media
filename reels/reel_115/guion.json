@@ -1,0 +1,88 @@
+{
+ "id": "reel_115",
+ "titulo": "Tus apuntes a limpio sin volver a escribir",
+ "descripcion": "Una foto de tu cuaderno y Gemini gratis te devuelve tus apuntes a limpio, con títulos y 5 preguntas de examen. ¿Lo probarías para tus finales? Guárdalo para después ✍️",
+ "hashtags": [
+  "#iaaltoque",
+  "#estudiarconia",
+  "#gemini",
+  "#apuntes",
+  "#examenes"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tus apuntes a limpio",
+    "sin volver a escribir"
+   ],
+   "pill": "3 hojas en 1 minuto",
+   "say": "Tres hojas de cuaderno escritas a mano, pasadas a limpio con títulos y preguntas de examen en un minuto. Sin volver a escribir nada."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Foto a",
+    "cada hoja"
+   ],
+   "lines": [
+    "Abre Gemini gratis",
+    "Botón + → Cámara",
+    "Una foto por hoja"
+   ],
+   "say": "Paso uno: abre Gemini gratis, toca el botón más y saca una foto a cada hoja, con buena luz."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pega este",
+    "prompt"
+   ],
+   "lines": [
+    "\"Pasa mis apuntes a",
+    "limpio con títulos.",
+    "Lo que no se lea,",
+    "márcalo con [?]\""
+   ],
+   "say": "Paso dos, el prompt: pasa mis apuntes a limpio con títulos. Lo que no se lea, márcalo con signo de pregunta. Así no inventa nada."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Lo que",
+    "te devuelve"
+   ],
+   "items": [
+    "4 títulos ordenados",
+    "Resumen en 5 líneas",
+    "5 preguntas de examen"
+   ],
+   "say": "El resultado: mis tres hojas en cuatro títulos ordenados, un resumen de cinco líneas y, si se lo pides, cinco preguntas de examen."
+  },
+  {
+   "type": "list",
+   "badge": "TIP",
+   "title": [
+    "Guárdalo en",
+    "Google Docs"
+   ],
+   "items": [
+    "Compartir y exportar",
+    "Exportar a Docs",
+    "Revisa las [?]"
+   ],
+   "say": "Para guardarlo, toca compartir y exportar, y luego exportar a Docs. Revisa las partes marcadas con tu cuaderno al lado."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "APUNTES"
+   ],
+   "say": "Comenta APUNTES y te paso el prompt. ¿Lo probarías para tus finales?"
+  }
+ ]
+}

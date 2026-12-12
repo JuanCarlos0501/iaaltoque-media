@@ -1,0 +1,11 @@
+Tres hojas de cuaderno escritas a mano, pasadas a limpio con títulos y preguntas de examen en un minuto. Sin volver a escribir nada.
+
+Paso uno: abre Gemini gratis, toca el botón más y saca una foto a cada hoja, con buena luz.
+
+Paso dos, el prompt: pasa mis apuntes a limpio con títulos. Lo que no se lea, márcalo con signo de pregunta. Así no inventa nada.
+
+El resultado: mis tres hojas en cuatro títulos ordenados, un resumen de cinco líneas y, si se lo pides, cinco preguntas de examen.
+
+Para guardarlo, toca compartir y exportar, y luego exportar a Docs. Revisa las partes marcadas con tu cuaderno al lado.
+
+Comenta APUNTES y te paso el prompt. ¿Lo probarías para tus finales?
