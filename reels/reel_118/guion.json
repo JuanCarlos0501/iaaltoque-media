@@ -1,0 +1,20 @@
+{
+ "id": "reel_118",
+ "titulo": "¿Por qué subió tu recibo de luz? La IA te dice",
+ "descripcion": "Una foto del recibo y Gemini gratis te dice cuánto consumiste, por qué subió (de S/ 98 a S/ 131) y cómo ahorrar. ¿Cuánto pagas tú de luz? Guárdalo para después 💡",
+ "hashtags": ["#iaaltoque", "#gemini", "#recibodeluz", "#ahorro", "#trucosia"],
+ "scenes": [
+  {"type": "hook", "title": ["¿Por qué subió", "tu recibo de luz?"], "pill": "S/ 98 → S/ 131",
+   "say": "Mi recibo de luz subió de noventa y ocho a ciento treinta y un soles. Le mostré una foto a la IA y en diez segundos me dijo por qué."},
+  {"type": "step", "n": 1, "title": ["Foto a", "tu recibo"], "lines": ["Abre Gemini gratis", "Botón + → Cámara", "Foto con buena luz"],
+   "say": "Paso uno: abre Gemini gratis, toca el botón más y sácale una foto a tu recibo, con buena luz."},
+  {"type": "step", "n": 2, "title": ["Pega este", "prompt"], "lines": ["\"Explícame este recibo:", "cuánto consumí, por qué", "subió y 3 formas", "de ahorrar\""],
+   "say": "Paso dos, el prompt: explícame este recibo: cuánto consumí, por qué subió y tres formas de ahorrar."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Lo que", "te responde"], "items": ["190 kWh, antes 140", "50 kWh más = S/ 33", "Ves tu historial"],
+   "say": "El resultado: consumí ciento noventa kilovatios hora, cincuenta más que el mes pasado. Eso son treinta y tres soles extra. Y lo compara con el gráfico de tus últimos meses."},
+  {"type": "list", "badge": "AHORRO", "title": ["3 formas", "de ahorrar"], "items": ["Duchas más cortas", "Desenchufa lo que no usas", "Plancha todo junto"],
+   "say": "Y tres formas de ahorrar: duchas más cortas si usas terma, desenchufar lo que no usas y planchar toda la ropa de una vez. Revisa los números con tu recibo."},
+  {"type": "cta", "title": ["Comenta", "RECIBO"],
+   "say": "Comenta RECIBO y te paso el prompt. ¿Cuánto pagas tú de luz?"}
+ ]
+}

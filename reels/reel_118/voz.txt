@@ -1,0 +1,11 @@
+Mi recibo de luz subió de noventa y ocho a ciento treinta y un soles. Le mostré una foto a la IA y en diez segundos me dijo por qué.
+
+Paso uno: abre Gemini gratis, toca el botón más y sácale una foto a tu recibo, con buena luz.
+
+Paso dos, el prompt: explícame este recibo: cuánto consumí, por qué subió y tres formas de ahorrar.
+
+El resultado: consumí ciento noventa kilovatios hora, cincuenta más que el mes pasado. Eso son treinta y tres soles extra. Y lo compara con el gráfico de tus últimos meses.
+
+Y tres formas de ahorrar: duchas más cortas si usas terma, desenchufar lo que no usas y planchar toda la ropa de una vez. Revisa los números con tu recibo.
+
+Comenta RECIBO y te paso el prompt. ¿Cuánto pagas tú de luz?

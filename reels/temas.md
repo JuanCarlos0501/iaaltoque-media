@@ -31,7 +31,7 @@ Antes de usar un tema, verifícalo en la web (que siga gratis y disponible en La
 - [ ] **Prepárate para el examen de admisión con un tutor gratis** (pasos): aprendizaje guiado de Gemini / modo estudio de ChatGPT con preguntas tipo admisión. (Aprendizaje guiado: 196 en YouTube, 304 en TikTok.)
 - [ ] **Inglés en vacaciones: 10 minutos al día hablando con la IA** (pasos).
 - [ ] **Tu CV para tu primer trabajo de verano en 5 minutos** (pasos). (CV: 104 en YouTube, 179 en TikTok.)
-- [ ] **Practica tu entrevista de trabajo con la voz de la IA** (caso real con la pregunta difícil y la respuesta mejorada).
+- [x] ✅ reel 116 **Practica tu entrevista de trabajo con la voz de la IA** (caso real con la pregunta difícil y la respuesta mejorada).
 - [ ] **¿Cuál IA gratis te conviene en 2027?** (comparativa resumen: para estudiar, para imágenes, para el celular).
 
 ---
