@@ -1,0 +1,88 @@
+{
+ "id": "reel_117",
+ "titulo": "¿Gemini o NotebookLM para estudiar un video?",
+ "descripcion": "Misma clase de YouTube de 1 hora y mismo prompt: 5 ideas clave y 5 preguntas de examen con Gemini y NotebookLM gratis. ¿Cuál usarías tú? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#notebooklm",
+  "#gemini",
+  "#estudiarconia",
+  "#examenes"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿Gemini o NotebookLM",
+    "para tu clase en video?"
+   ],
+   "pill": "1 hora de clase → 5 min",
+   "say": "Una clase de YouTube de una hora, convertida en resumen y preguntas de examen en cinco minutos. ¿Gemini o NotebookLM?"
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Resume esta clase",
+    "en 5 ideas clave y",
+    "hazme 5 preguntas",
+    "de examen\""
+   ],
+   "say": "El mismo enlace del video y el mismo prompt: resume esta clase en cinco ideas clave y hazme cinco preguntas de examen."
+  },
+  {
+   "type": "list",
+   "badge": "GEMINI",
+   "title": [
+    "Gemini",
+    "al toque"
+   ],
+   "items": [
+    "Pegas el enlace",
+    "5 ideas y 5 preguntas",
+    "Ideal para 1 video"
+   ],
+   "say": "Gemini gratis: pegas el enlace en el chat y en segundos te da las cinco ideas y las cinco preguntas. Ideal para un video suelto."
+  },
+  {
+   "type": "list",
+   "badge": "NOTEBOOKLM",
+   "title": [
+    "NotebookLM",
+    "para todo el curso"
+   ],
+   "items": [
+    "Video + apuntes + PDF",
+    "Cita la parte exacta",
+    "Fichas y cuestionario"
+   ],
+   "say": "NotebookLM: agregas el video junto a tus apuntes y tus PDF, hasta cincuenta fuentes gratis. Cada respuesta cita la parte exacta, y te arma fichas y un cuestionario."
+  },
+  {
+   "type": "list",
+   "badge": "VEREDICTO",
+   "title": [
+    "¿Cuál",
+    "te conviene?"
+   ],
+   "items": [
+    "1 video: Gemini",
+    "Todo el curso: NotebookLM",
+    "Video con subtítulos"
+   ],
+   "say": "Mi veredicto: para un video rápido, Gemini. Para todo el curso, NotebookLM. Ojo: NotebookLM lee los subtítulos, así que el video debe tenerlos."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "CLASE"
+   ],
+   "say": "Comenta CLASE y te paso el prompt. ¿Cuál usarías tú para estudiar?"
+  }
+ ]
+}

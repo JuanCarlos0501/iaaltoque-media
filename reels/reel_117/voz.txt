@@ -1,0 +1,11 @@
+Una clase de YouTube de una hora, convertida en resumen y preguntas de examen en cinco minutos. ¿Gemini o NotebookLM?
+
+El mismo enlace del video y el mismo prompt: resume esta clase en cinco ideas clave y hazme cinco preguntas de examen.
+
+Gemini gratis: pegas el enlace en el chat y en segundos te da las cinco ideas y las cinco preguntas. Ideal para un video suelto.
+
+NotebookLM: agregas el video junto a tus apuntes y tus PDF, hasta cincuenta fuentes gratis. Cada respuesta cita la parte exacta, y te arma fichas y un cuestionario.
+
+Mi veredicto: para un video rápido, Gemini. Para todo el curso, NotebookLM. Ojo: NotebookLM lee los subtítulos, así que el video debe tenerlos.
+
+Comenta CLASE y te paso el prompt. ¿Cuál usarías tú para estudiar?
