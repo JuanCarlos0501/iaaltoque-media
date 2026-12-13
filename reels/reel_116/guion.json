@@ -1,0 +1,88 @@
+{
+ "id": "reel_116",
+ "titulo": "Practica tu entrevista de trabajo con IA gratis",
+ "descripcion": "Con el modo de voz de ChatGPT gratis practicas tu entrevista y te pone nota: pasé de 13 a 17 sobre 20. ¿Qué pregunta de entrevista te da más miedo? Guárdalo para después 💼",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#entrevistadetrabajo",
+  "#empleo",
+  "#trucosia"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Practica tu entrevista",
+    "con IA gratis"
+   ],
+   "pill": "Mi nota: 13 → 17/20",
+   "say": "Le respondí a la IA la pregunta más difícil de una entrevista de trabajo y me puso trece sobre veinte. Con su ayuda, subí a diecisiete."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Abre el",
+    "modo de voz"
+   ],
+   "lines": [
+    "Abre ChatGPT gratis",
+    "Toca el botón de voz",
+    "Habla en español"
+   ],
+   "say": "Paso uno: abre ChatGPT gratis y toca el botón de voz, al lado del micrófono."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Dile este",
+    "prompt"
+   ],
+   "lines": [
+    "\"Eres reclutador de",
+    "una tienda. Hazme 5",
+    "preguntas, una por una,",
+    "y ponme nota sobre 20\""
+   ],
+   "say": "Paso dos, dile: eres reclutador de una tienda. Hazme cinco preguntas, una por una, y ponme nota sobre veinte en cada respuesta."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "La pregunta",
+    "difícil"
+   ],
+   "items": [
+    "¿Por qué contratarte?",
+    "Soy responsable: 13/20",
+    "Con un dato: 17/20"
+   ],
+   "say": "El resultado: me preguntó por qué debería contratarme. Dije que soy responsable: trece. Me sugirió dar un dato, como atendí cuarenta clientes al día sin quejas, y subí a diecisiete."
+  },
+  {
+   "type": "list",
+   "badge": "TIP",
+   "title": [
+    "Repite y",
+    "mejora"
+   ],
+   "items": [
+    "Pide la respuesta ideal",
+    "Practica 10 minutos",
+    "Voz gratis con límite"
+   ],
+   "say": "Tip: pídele la respuesta ideal y repite hasta sentirte seguro. En el plan gratis, la voz tiene un límite diario."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "ENTREVISTA"
+   ],
+   "say": "Comenta ENTREVISTA y te paso el prompt. ¿Qué pregunta de entrevista te da más miedo?"
+  }
+ ]
+}
