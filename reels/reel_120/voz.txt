@@ -1,0 +1,11 @@
+Le pedí a ChatGPT y a Gemini el mismo examen de práctica de diez preguntas. En una saqué ocho sobre diez, y la otra me enseñó por qué fallé.
+
+El mismo prompt en las dos, gratis: hazme un examen de diez preguntas sobre la célula y dame mi nota al final.
+
+Gemini te arma un examen interactivo: marcas la alternativa, pides una pista si te trabas y al final te da tu nota, ocho sobre diez, y qué temas repasar.
+
+ChatGPT, con el modo Estudiar y aprender, te pregunta una por una como un profe, te da pistas y te explica cada error antes de seguir.
+
+Mi veredicto: para practicar rápido y ver tu nota, Gemini. Para entender en qué fallaste, ChatGPT. Y las dos son gratis.
+
+Comenta EXAMEN y te paso el prompt. ¿Cuál usas tú para estudiar?

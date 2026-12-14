@@ -1,0 +1,20 @@
+{
+ "id": "reel_120",
+ "titulo": "¿ChatGPT o Gemini para tu examen de práctica?",
+ "descripcion": "Mismo prompt, examen de 10 preguntas: Gemini te da nota y qué repasar, ChatGPT te explica cada error. Las dos gratis. ¿Cuál usas tú para estudiar? Guárdalo para después 📚",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#gemini", "#estudiarconia", "#examenes"],
+ "scenes": [
+  {"type": "hook", "title": ["¿ChatGPT o Gemini", "para tu examen de práctica?"], "pill": "10 preguntas · nota 8/10",
+   "say": "Le pedí a ChatGPT y a Gemini el mismo examen de práctica de diez preguntas. En una saqué ocho sobre diez, y la otra me enseñó por qué fallé."},
+  {"type": "step", "n": 1, "title": ["El mismo", "prompt"], "lines": ["\"Hazme un examen de", "10 preguntas sobre", "la célula y dame", "mi nota al final\""],
+   "say": "El mismo prompt en las dos, gratis: hazme un examen de diez preguntas sobre la célula y dame mi nota al final."},
+  {"type": "list", "badge": "GEMINI", "title": ["Gemini", "con botones"], "items": ["Marcas A, B, C o D", "Pistas si te trabas", "Nota 8/10 y qué repasar"],
+   "say": "Gemini te arma un examen interactivo: marcas la alternativa, pides una pista si te trabas y al final te da tu nota, ocho sobre diez, y qué temas repasar."},
+  {"type": "list", "badge": "CHATGPT", "title": ["ChatGPT", "como profe"], "items": ["Modo Estudiar y aprender", "1 pregunta a la vez", "Te explica cada error"],
+   "say": "ChatGPT, con el modo Estudiar y aprender, te pregunta una por una como un profe, te da pistas y te explica cada error antes de seguir."},
+  {"type": "list", "badge": "VEREDICTO", "title": ["¿Cuál", "usar?"], "items": ["Practicar rápido: Gemini", "Entender errores: ChatGPT", "Las dos gratis"],
+   "say": "Mi veredicto: para practicar rápido y ver tu nota, Gemini. Para entender en qué fallaste, ChatGPT. Y las dos son gratis."},
+  {"type": "cta", "title": ["Comenta", "EXAMEN"],
+   "say": "Comenta EXAMEN y te paso el prompt. ¿Cuál usas tú para estudiar?"}
+ ]
+}
