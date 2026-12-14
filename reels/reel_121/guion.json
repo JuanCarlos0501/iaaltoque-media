@@ -1,0 +1,87 @@
+{
+ "id": "reel_121",
+ "titulo": "Tu año en un video gratis con Google Fotos",
+ "descripcion": "Google Fotos arma solo el video de tu 2026: tus mejores momentos, cuántas selfies y con quién sales más. Gratis. ¿Cuántas selfies te tomaste tú? Guárdalo para después 📸",
+ "hashtags": [
+  "#iaaltoque",
+  "#googlefotos",
+  "#recap2026",
+  "#trucoscelular",
+  "#trucosia"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tu año en un video",
+    "sin editar nada"
+   ],
+   "pill": "1 240 fotos · 96 selfies",
+   "say": "Google Fotos armó solo el video de mi año: mil doscientas cuarenta fotos y noventa y seis selfies. Así encuentras el tuyo gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Busca tu",
+    "Recap 2026"
+   ],
+   "lines": [
+    "Actualiza Google Fotos",
+    "Pestaña Fotos",
+    "Arriba, en Recuerdos"
+   ],
+   "say": "Paso uno: actualiza Google Fotos. Arriba, en los recuerdos, aparece Recap 2026. Llega poco a poco desde el siete de diciembre."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Lo que",
+    "te muestra"
+   ],
+   "items": [
+    "Tus mejores momentos",
+    "Cuántas selfies: 96",
+    "Con quién más sales"
+   ],
+   "say": "El resultado: tus mejores momentos del año, cuántas selfies te tomaste y con quién sales más en las fotos. Con Gemini activo en Fotos, suma frases con humor."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Edítalo",
+    "a tu gusto"
+   ],
+   "lines": [
+    "Cambia o quita fotos",
+    "Oculta a una persona",
+    "Elige la música"
+   ],
+   "say": "Paso dos: edítalo a tu gusto. Cambia o quita fotos, oculta a alguien y elige la música. Luego lo guardas o lo mandas al grupo de la familia."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "¿No te",
+    "aparece?"
+   ],
+   "items": [
+    "Copia de seguridad: activa",
+    "Agrupar caras: activo",
+    "Suficientes fotos del año"
+   ],
+   "say": "¿No te aparece? Activa la copia de seguridad y agrupar caras con tu propio rostro, y ten suficientes fotos del año."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "RECAP"
+   ],
+   "say": "Comenta RECAP y te paso los pasos. ¿Cuántas selfies te tomaste este año?"
+  }
+ ]
+}
