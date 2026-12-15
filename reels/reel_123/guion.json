@@ -1,0 +1,103 @@
+{
+ "id": "reel_123",
+ "titulo": "¿ChatGPT o Gemini para tu presupuesto 2027?",
+ "descripcion": "Mismo sueldo de S/ 2 000 y mismo prompt: las dos arman tu presupuesto con S/ 300 de ahorro al mes. Gemini lo manda a Hojas de cálculo, ChatGPT lo ajusta contigo. ¿Cuál usarías tú? Guárdalo para después 💰",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#presupuesto",
+  "#ahorro"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿ChatGPT o Gemini",
+    "para tu presupuesto?"
+   ],
+   "pill": "S/ 2 000 al mes · S/ 300 de ahorro",
+   "say": "Mismo sueldo de dos mil soles en ChatGPT y en Gemini. Las dos me hicieron ahorrar trescientos al mes, pero solo una me dejó la hoja lista."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Gano S/ 2 000 al mes.",
+    "Arma mi presupuesto",
+    "2027 en una tabla.",
+    "Quiero ahorrar S/ 300\""
+   ],
+   "say": "Mismo prompt, gratis: gano dos mil soles, arma mi presupuesto 2027 en una tabla y quiero ahorrar trescientos."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tu tabla",
+    "en segundos"
+   ],
+   "items": [
+    "Casa y comida: S/ 1 100",
+    "Pasajes y luz: S/ 350",
+    "Otros gastos: S/ 250",
+    "Ahorro: S/ 300 al mes"
+   ],
+   "say": "Te dan una tabla así: mil cien para casa y comida, trescientos cincuenta para pasajes y luz, doscientos cincuenta para otros y trescientos de ahorro."
+  },
+  {
+   "type": "list",
+   "badge": "GEMINI",
+   "title": [
+    "Gemini",
+    "a tu hoja"
+   ],
+   "items": [
+    "Exportar a Hojas",
+    "Queda en tu Drive",
+    "La editas en el celular"
+   ],
+   "say": "Gemini exporta la tabla a Hojas de cálculo con un toque: queda en tu Drive y la editas en el celular."
+  },
+  {
+   "type": "list",
+   "badge": "CHATGPT",
+   "title": [
+    "ChatGPT",
+    "para ajustar"
+   ],
+   "items": [
+    "Le cuentas un cambio",
+    "Recalcula al toque",
+    "Te da las fórmulas"
+   ],
+   "say": "ChatGPT es mejor para ajustar: le dices que subió el alquiler, recalcula y te da fórmulas para Excel."
+  },
+  {
+   "type": "list",
+   "badge": "VEREDICTO",
+   "title": [
+    "¿Cuál",
+    "usar?"
+   ],
+   "items": [
+    "Hoja lista: Gemini",
+    "Ajustar: ChatGPT",
+    "Las dos gratis"
+   ],
+   "say": "Mi veredicto: hoja lista, Gemini. Ajustar y fórmulas, ChatGPT. Y las dos son gratis."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "AHORRO"
+   ],
+   "say": "Comenta AHORRO y te paso el prompt. ¿Cuál usarías tú?"
+  }
+ ]
+}
