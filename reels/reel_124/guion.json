@@ -1,0 +1,91 @@
+{
+ "id": "reel_124",
+ "titulo": "Calcula tu gratificación con IA gratis",
+ "descripcion": "Sueldo de S/ 1 800 desde setiembre: la IA calcula tu gratificación en segundos, S/ 1 308 con el bono de 9%. Gratis con Gemini. ¿Ya te pagaron la tuya? Guárdalo para después 💸",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#gratificacion",
+  "#peru",
+  "#trabajo"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿Te pagaron bien",
+    "tu gratificación?"
+   ],
+   "pill": "S/ 1 800 de sueldo → S/ 1 308",
+   "say": "Entré en setiembre, gano mil ochocientos soles y la IA me dijo cuánto me toca de gratificación: mil trescientos ocho."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Copia este",
+    "prompt"
+   ],
+   "lines": [
+    "\"Gano S/ 1 800, entré",
+    "el 1 de setiembre",
+    "y tengo EsSalud.",
+    "¿Cuánto es mi grati?\""
+   ],
+   "say": "Abre Gemini gratis y escribe: gano mil ochocientos soles, entré el uno de setiembre y tengo EsSalud. ¿Cuánto es mi gratificación?"
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tu cálculo",
+    "paso a paso"
+   ],
+   "items": [
+    "4 meses: set a dic",
+    "1 800 ÷ 6 × 4 = 1 200",
+    "Bono 9%: S/ 108",
+    "Total: S/ 1 308"
+   ],
+   "say": "Cuentan cuatro meses, de setiembre a diciembre. Mil ochocientos entre seis, por cuatro: mil doscientos. Más el bono de nueve por ciento, ciento ocho. Total: mil trescientos ocho."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Revisa",
+    "tu caso"
+   ],
+   "items": [
+    "Entraste el día 3:",
+    "ese mes no cuenta",
+    "Con EPS: bono 6,75%",
+    "Compara con tu boleta"
+   ],
+   "say": "Ojo: si entraste un día tres, ese mes ya no cuenta. Con EPS, el bono es seis coma setenta y cinco por ciento. Compáralo con tu boleta."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "¿No te",
+    "pagaron?"
+   ],
+   "lines": [
+    "Pídele un mensaje",
+    "formal para tu jefe",
+    "con el cálculo.",
+    "Si no responde: Sunafil"
+   ],
+   "say": "¿No te pagaron? Pídele a Gemini un mensaje formal para tu jefe con el cálculo. Y si no responden, acude a la Sunafil."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "GRATI"
+   ],
+   "say": "Comenta GRATI y te paso el prompt. ¿Ya te pagaron la tuya?"
+  }
+ ]
+}
