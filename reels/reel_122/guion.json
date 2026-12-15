@@ -1,0 +1,20 @@
+{
+ "id": "reel_122",
+ "titulo": "Memoriza cualquier lista con IA gratis",
+ "descripcion": "Una frase de la IA y te aprendes los 8 planetas en orden en 10 segundos, gratis con ChatGPT. Sirve para cualquier examen. ¿Qué tema te cuesta memorizar? Guárdalo para después 🧠",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#estudiarconia", "#examenes", "#trucosdeestudio"],
+ "scenes": [
+  {"type": "hook", "title": ["Memoriza 8 planetas", "en 10 segundos"], "pill": "1 frase · gratis",
+   "say": "Me aprendí los ocho planetas en orden en diez segundos con una sola frase. Y me la inventó la IA, gratis."},
+  {"type": "step", "n": 1, "title": ["Copia este", "prompt"], "lines": ["\"Dame una frase", "fácil para recordar", "los 8 planetas", "en orden\""],
+   "say": "Abre ChatGPT gratis y escribe: dame una frase fácil para recordar los ocho planetas en orden."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Mi Vieja Tía Marta", "Jamás Supo Usar Nada"], "items": ["Mi = Mercurio", "Vieja = Venus", "Tía = Tierra", "... Nada = Neptuno"],
+   "say": "Te da una frase como esta: Mi Vieja Tía Marta Jamás Supo Usar Nada. Cada inicial es un planeta: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno."},
+  {"type": "list", "badge": "SIRVE PARA", "title": ["Cualquier", "examen"], "items": ["Partes de la célula", "Fechas de historia", "Huesos del cuerpo"],
+   "say": "Sirve para cualquier examen: las partes de la célula, las fechas de historia o los huesos del cuerpo. Si no te gusta la frase, pídele tres opciones más graciosas."},
+  {"type": "step", "n": 2, "title": ["Practica", "con un quiz"], "lines": ["\"Hazme un quiz de", "5 preguntas\"", "Repasa 3 veces hoy", "y 1 vez mañana"],
+   "say": "Luego dile: hazme un quiz de cinco preguntas. Repasa la frase tres veces hoy y una vez mañana, y ya no se te olvida."},
+  {"type": "cta", "title": ["Comenta", "MEMORIA"],
+   "say": "Comenta MEMORIA y te paso el prompt. ¿Qué tema te cuesta memorizar?"}
+ ]
+}

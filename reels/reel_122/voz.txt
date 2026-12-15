@@ -1,0 +1,11 @@
+Me aprendí los ocho planetas en orden en diez segundos con una sola frase. Y me la inventó la IA, gratis.
+
+Abre ChatGPT gratis y escribe: dame una frase fácil para recordar los ocho planetas en orden.
+
+Te da una frase como esta: Mi Vieja Tía Marta Jamás Supo Usar Nada. Cada inicial es un planeta: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno.
+
+Sirve para cualquier examen: las partes de la célula, las fechas de historia o los huesos del cuerpo. Si no te gusta la frase, pídele tres opciones más graciosas.
+
+Luego dile: hazme un quiz de cinco preguntas. Repasa la frase tres veces hoy y una vez mañana, y ya no se te olvida.
+
+Comenta MEMORIA y te paso el prompt. ¿Qué tema te cuesta memorizar?
