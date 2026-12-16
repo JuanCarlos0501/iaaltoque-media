@@ -1,0 +1,106 @@
+{
+ "id": "reel_127",
+ "titulo": "Horario de turnos sin saber Excel",
+ "descripcion": "5 trabajadores, 2 turnos de 8 horas y 1 día de descanso: ChatGPT gratis arma el horario de la semana en segundos y lo pasa a Excel. ¿Cuántos son en tu trabajo? Guárdalo para después 🗓️",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#excel",
+  "#trabajo",
+  "#negocio"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Horario de turnos",
+    "sin saber Excel"
+   ],
+   "pill": "5 personas · 48 h cada una",
+   "say": "Cinco trabajadores, dos turnos y nadie repite descanso. La IA armó el horario de la semana en diez segundos."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Copia este",
+    "prompt"
+   ],
+   "lines": [
+    "\"5 trabajadores, abrimos",
+    "de 7 am a 10 pm, 2 turnos",
+    "de 8 horas, 2 por turno",
+    "y 1 día de descanso.",
+    "Hazlo en una tabla\""
+   ],
+   "say": "En ChatGPT gratis escribe: cinco trabajadores, abrimos de siete a diez de la noche, dos turnos de ocho horas, dos por turno y un día de descanso. En una tabla."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tu semana",
+    "lista"
+   ],
+   "items": [
+    "Mañana: 7 am a 3 pm",
+    "Tarde: 2 pm a 10 pm",
+    "2 personas por turno",
+    "Cada uno: 6 días, 48 h"
+   ],
+   "say": "Resultado: mañana de siete a tres, tarde de dos a diez, y cada uno con seis días y cuarenta y ocho horas."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pídele",
+    "un cambio"
+   ],
+   "lines": [
+    "\"Luis no puede",
+    "el sábado\"",
+    "Lo mueve al domingo",
+    "y reordena la semana"
+   ],
+   "say": "¿Un cambio? Escribe: Luis no puede el sábado. Lo pasa al domingo y reordena la semana."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "title": [
+    "Pásalo",
+    "a Excel"
+   ],
+   "lines": [
+    "\"Dame el archivo",
+    "de Excel con colores",
+    "por turno\"",
+    "Lo descargas y lo imprimes"
+   ],
+   "say": "Luego pide el archivo de Excel con colores por turno. Lo descargas e imprimes."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Revisa",
+    "las horas"
+   ],
+   "items": [
+    "Máximo legal: 48 h",
+    "a la semana en Perú",
+    "Revisa antes de pegar"
+   ],
+   "say": "Ojo: en Perú el máximo es cuarenta y ocho horas a la semana."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "TURNOS"
+   ],
+   "say": "Comenta TURNOS y te paso el prompt. ¿Cuántos son en tu trabajo?"
+  }
+ ]
+}

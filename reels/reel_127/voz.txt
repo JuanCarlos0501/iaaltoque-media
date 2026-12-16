@@ -1,0 +1,13 @@
+Cinco trabajadores, dos turnos y nadie repite descanso. La IA armó el horario de la semana en diez segundos.
+
+En ChatGPT gratis escribe: cinco trabajadores, abrimos de siete a diez de la noche, dos turnos de ocho horas, dos por turno y un día de descanso. En una tabla.
+
+Resultado: mañana de siete a tres, tarde de dos a diez, y cada uno con seis días y cuarenta y ocho horas.
+
+¿Un cambio? Escribe: Luis no puede el sábado. Lo pasa al domingo y reordena la semana.
+
+Luego pide el archivo de Excel con colores por turno. Lo descargas e imprimes.
+
+Ojo: en Perú el máximo es cuarenta y ocho horas a la semana.
+
+Comenta TURNOS y te paso el prompt. ¿Cuántos son en tu trabajo?
