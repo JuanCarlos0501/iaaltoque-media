@@ -1,0 +1,13 @@
+Me tomé un simulacro de admisión gratis y la IA me dio mi nota: siete de diez, y qué repasar.
+
+En Gemini gratis escribe: hazme un simulacro de diez preguntas tipo admisión, de Matemática y Lectura, una por una, y al final mi nota.
+
+Pregunta: si tres cuadernos cuestan doce soles, ¿cuánto cuestan siete? Marcas la b, veintiocho soles.
+
+Tu nota: siete de diez. Cuatro en Matemática, tres en Lectura. Repasa porcentajes y sinónimos.
+
+Activa Aprendizaje guiado y pide: explícame la pregunta seis paso a paso. Te guía con preguntas hasta que lo entiendes.
+
+Ojo: la IA puede fallar. Compara con exámenes pasados de tu universidad.
+
+Comenta ADMISIÓN y te paso el prompt. ¿A qué universidad postulas?

@@ -1,0 +1,106 @@
+{
+ "id": "reel_125",
+ "titulo": "Tu simulacro de admisión gratis con IA",
+ "descripcion": "Un simulacro de 10 preguntas tipo admisión con nota y explicación de cada error, gratis con Gemini. ¿A qué universidad postulas? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#admision",
+  "#estudiar",
+  "#examen"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Simulacro de admisión",
+    "gratis con IA"
+   ],
+   "pill": "10 preguntas · nota 7/10",
+   "say": "Me tomé un simulacro de admisión gratis y la IA me dio mi nota: siete de diez, y qué repasar."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Copia este",
+    "prompt"
+   ],
+   "lines": [
+    "\"Hazme un simulacro de",
+    "10 preguntas tipo admisión:",
+    "Matemática y Lectura,",
+    "4 alternativas, una por una",
+    "y al final mi nota\""
+   ],
+   "say": "En Gemini gratis escribe: hazme un simulacro de diez preguntas tipo admisión, de Matemática y Lectura, una por una, y al final mi nota."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Así te",
+    "pregunta"
+   ],
+   "items": [
+    "3 cuadernos: S/ 12",
+    "¿Cuánto cuestan 7?",
+    "a) 21  b) 28  c) 30  d) 35",
+    "Correcta: b) S/ 28"
+   ],
+   "say": "Pregunta: si tres cuadernos cuestan doce soles, ¿cuánto cuestan siete? Marcas la b, veintiocho soles."
+  },
+  {
+   "type": "list",
+   "badge": "TU NOTA",
+   "title": [
+    "Nota",
+    "7 de 10"
+   ],
+   "items": [
+    "Matemática: 4 de 5",
+    "Lectura: 3 de 5",
+    "Repasa: porcentajes",
+    "y sinónimos"
+   ],
+   "say": "Tu nota: siete de diez. Cuatro en Matemática, tres en Lectura. Repasa porcentajes y sinónimos."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Entiende",
+    "tus errores"
+   ],
+   "lines": [
+    "Activa Aprendizaje guiado",
+    "y escribe: \"explícame",
+    "la pregunta 6 paso a paso\"",
+    "Te guía con preguntas"
+   ],
+   "say": "Activa Aprendizaje guiado y pide: explícame la pregunta seis paso a paso. Te guía con preguntas hasta que lo entiendes."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Practica",
+    "con lo real"
+   ],
+   "items": [
+    "La IA puede fallar",
+    "Usa exámenes pasados",
+    "Un simulacro al día"
+   ],
+   "say": "Ojo: la IA puede fallar. Compara con exámenes pasados de tu universidad."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "ADMISIÓN"
+   ],
+   "say": "Comenta ADMISIÓN y te paso el prompt. ¿A qué universidad postulas?"
+  }
+ ]
+}
