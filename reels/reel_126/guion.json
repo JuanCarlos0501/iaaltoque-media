@@ -1,0 +1,103 @@
+{
+ "id": "reel_126",
+ "titulo": "¿ChatGPT o Gemini para fórmulas de Excel?",
+ "descripcion": "Mismo prompt en las dos: la fórmula SUMAR.SI que suma las ventas de Ana, S/ 4 350. ChatGPT revisa tu archivo, Gemini te manda la tabla a Hojas. ¿Cuál usas tú? Guárdalo para después 📊",
+ "hashtags": [
+  "#iaaltoque",
+  "#excel",
+  "#chatgpt",
+  "#gemini",
+  "#trabajo"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿ChatGPT o Gemini",
+    "para tus fórmulas?"
+   ],
+   "pill": "Ventas de Ana: S/ 4 350",
+   "say": "Misma fórmula de Excel en ChatGPT y en Gemini. Las dos sumaron las ventas de Ana: cuatro mil trescientos cincuenta soles. Pero una sirvió más."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"En A está el vendedor",
+    "y en C el monto, filas",
+    "2 a 51. Dame la fórmula",
+    "del total de Ana\""
+   ],
+   "say": "Mismo prompt: en la columna A está el vendedor y en la C el monto. Dame la fórmula del total de Ana."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "La misma",
+    "fórmula"
+   ],
+   "items": [
+    "=SUMAR.SI(A2:A51;",
+    "\"Ana\";C2:C51)",
+    "Total de Ana: S/ 4 350",
+    "Cambia Ana por otro"
+   ],
+   "say": "Las dos dan sumar punto si: rango A, Ana, rango C. Cambias Ana por otro nombre y listo."
+  },
+  {
+   "type": "list",
+   "badge": "CHATGPT",
+   "title": [
+    "ChatGPT",
+    "revisa tu archivo"
+   ],
+   "items": [
+    "Subes tu Excel",
+    "Prueba la fórmula",
+    "Gratis: 3 archivos al día"
+   ],
+   "say": "ChatGPT gana si subes tu Excel: prueba la fórmula con tus datos. Gratis, tres archivos al día."
+  },
+  {
+   "type": "list",
+   "badge": "GEMINI",
+   "title": [
+    "Gemini",
+    "a tu hoja"
+   ],
+   "items": [
+    "Explica cada parte",
+    "Tabla de ejemplo",
+    "Exportar a Hojas"
+   ],
+   "say": "Gemini explica cada parte con una tabla de ejemplo y la exporta a Hojas de cálculo."
+  },
+  {
+   "type": "list",
+   "badge": "VEREDICTO",
+   "title": [
+    "¿Cuál",
+    "usar?"
+   ],
+   "items": [
+    "Tu archivo: ChatGPT",
+    "Aprender: Gemini",
+    "Las dos gratis"
+   ],
+   "say": "Veredicto: revisar tu archivo, ChatGPT. Aprender, Gemini. Las dos gratis."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "EXCEL"
+   ],
+   "say": "Comenta EXCEL y te paso el prompt. ¿Cuál usas tú?"
+  }
+ ]
+}

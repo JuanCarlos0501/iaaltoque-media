@@ -1,0 +1,13 @@
+Misma fórmula de Excel en ChatGPT y en Gemini. Las dos sumaron las ventas de Ana: cuatro mil trescientos cincuenta soles. Pero una sirvió más.
+
+Mismo prompt: en la columna A está el vendedor y en la C el monto. Dame la fórmula del total de Ana.
+
+Las dos dan sumar punto si: rango A, Ana, rango C. Cambias Ana por otro nombre y listo.
+
+ChatGPT gana si subes tu Excel: prueba la fórmula con tus datos. Gratis, tres archivos al día.
+
+Gemini explica cada parte con una tabla de ejemplo y la exporta a Hojas de cálculo.
+
+Veredicto: revisar tu archivo, ChatGPT. Aprender, Gemini. Las dos gratis.
+
+Comenta EXCEL y te paso el prompt. ¿Cuál usas tú?
