@@ -1,0 +1,90 @@
+{
+ "id": "reel_128",
+ "titulo": "Tu profe de mates en la cámara, gratis",
+ "descripcion": "Apunta la cámara a tu ejercicio y Gemini Live te lo explica en voz, paso a paso: 3x + 7 = 22, x = 5. Gratis en Android y iPhone. ¿Qué curso te cuesta más? Guárdalo para después 📐",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#matematicas",
+  "#estudiar",
+  "#tareas"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tu profe de mates",
+    "en la cámara, gratis"
+   ],
+   "pill": "3x + 7 = 22  →  x = 5",
+   "say": "Apunté la cámara a mi tarea de mates y la IA me la explicó en voz, paso a paso. Gratis y en tu celular."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Abre",
+    "Gemini Live"
+   ],
+   "lines": [
+    "App de Gemini gratis",
+    "Toca el ícono de Live",
+    "Activa la cámara",
+    "Android y iPhone"
+   ],
+   "say": "Abre la app de Gemini, toca el ícono de Live y activa la cámara. Es gratis en Android y en iPhone."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Apunta y",
+    "di esto"
+   ],
+   "lines": [
+    "\"Explícame paso a paso",
+    "este ejercicio, sin darme",
+    "la respuesta al toque.",
+    "Pregúntame en cada paso\""
+   ],
+   "say": "Apunta a tu ejercicio y dile: explícame paso a paso, sin darme la respuesta al toque. Pregúntame en cada paso."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Te guía",
+    "paso a paso"
+   ],
+   "items": [
+    "3x + 7 = 22",
+    "Resta 7: 3x = 15",
+    "Divide entre 3: x = 5",
+    "Comprueba: 15 + 7 = 22"
+   ],
+   "say": "Con tres equis más siete igual a veintidós, te pide restar siete: tres equis igual a quince. Luego dividir entre tres: equis igual a cinco. Y lo comprueban juntos."
+  },
+  {
+   "type": "list",
+   "badge": "TRUCOS",
+   "title": [
+    "Sácale",
+    "más jugo"
+   ],
+   "items": [
+    "\"Más lento, no entendí\"",
+    "\"Dame otro parecido\"",
+    "Sirve para física"
+   ],
+   "say": "Si no entiendes, dile: más lento. Al final pídele otro ejercicio parecido para practicar. También sirve para física y química."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "MATES"
+   ],
+   "say": "Comenta MATES y te paso el prompt. ¿Qué curso te cuesta más?"
+  }
+ ]
+}
