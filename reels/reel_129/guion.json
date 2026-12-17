@@ -1,0 +1,102 @@
+{
+ "id": "reel_129",
+ "titulo": "¿ChatGPT o Gemini para practicar inglés?",
+ "descripcion": "10 minutos hablando en inglés con la voz de ChatGPT y de Gemini: las dos corrigieron mis 3 errores. ChatGPT para conversar, Gemini para vocabulario con la cámara. ¿Cuál usarías? Guárdalo para después 🗣️",
+ "hashtags": [
+  "#iaaltoque",
+  "#ingles",
+  "#chatgpt",
+  "#gemini",
+  "#estudiar"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿ChatGPT o Gemini",
+    "para practicar inglés?"
+   ],
+   "pill": "10 min · 3 errores corregidos",
+   "say": "Hablé inglés diez minutos con ChatGPT y con Gemini, en voz. Las dos me corrigieron tres errores. Pero una me sirvió más."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Sé mi profe de inglés.",
+    "Hablemos 10 minutos",
+    "de mi día y al final",
+    "corrige mis errores\""
+   ],
+   "say": "Mismo prompt en el modo de voz: sé mi profe de inglés, hablemos diez minutos de mi día y al final corrige mis errores."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tus 3",
+    "errores"
+   ],
+   "items": [
+    "I go yesterday → I went",
+    "She don't → She doesn't",
+    "I have 25 → I am 25"
+   ],
+   "say": "Las dos me dieron lo mismo: I go yesterday se dice I went. She don't, se dice she doesn't. Y la edad: I am twenty five, no I have."
+  },
+  {
+   "type": "list",
+   "badge": "CHATGPT",
+   "title": [
+    "ChatGPT",
+    "conversa mejor"
+   ],
+   "items": [
+    "Voz muy natural",
+    "Luego lees todo en el chat",
+    "Gratis con límite diario"
+   ],
+   "say": "ChatGPT gana en conversación: voz muy natural y luego lees todo en el chat. Gratis, con límite diario."
+  },
+  {
+   "type": "list",
+   "badge": "GEMINI",
+   "title": [
+    "Gemini",
+    "con cámara"
+   ],
+   "items": [
+    "Gratis en Android y iPhone",
+    "Apuntas a tu cocina",
+    "\"What is this?\""
+   ],
+   "say": "Gemini Live también es gratis, y con la cámara aprendes palabras: apuntas a tu cocina y preguntas what is this."
+  },
+  {
+   "type": "list",
+   "badge": "VEREDICTO",
+   "title": [
+    "¿Cuál",
+    "usar?"
+   ],
+   "items": [
+    "Conversar: ChatGPT",
+    "Vocabulario: Gemini",
+    "Las dos gratis"
+   ],
+   "say": "Veredicto: para conversar, ChatGPT. Para vocabulario con la cámara, Gemini. Las dos gratis."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "INGLÉS"
+   ],
+   "say": "Comenta INGLÉS y te paso el prompt. ¿Cuál usarías tú?"
+  }
+ ]
+}
