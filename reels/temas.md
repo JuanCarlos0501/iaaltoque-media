@@ -9,7 +9,7 @@ Antes de usar un tema, verifícalo en la web (que siga gratis y disponible en La
 ## Diciembre, semana del 6 al 13: exámenes finales y regalos
 - [ ] **Estudia un libro entero en 1 hora: fichas y examen de práctica gratis** (pasos): NotebookLM/Gemini Notebook con tu PDF → fichas + cuestionario. (Las fichas sacaron 849 vistas, el mejor tema del canal.) Cierre: "Comenta FICHAS".
 - [x] ✅ reel 99 **¿Cuál te explica mejor para tu examen final: ChatGPT, Gemini o Claude?** (comparativa a 3): el mismo ejercicio en las tres versiones gratis, con el resultado en pantalla.
-- [ ] **Saca una foto a tu ejercicio y entiéndelo paso a paso** (pasos): Google Lens / Circle to Search en modo tarea. (Lens: 221 en YouTube, 410 en TikTok.)
+- [x] ✅ reel 128 (hecho con Gemini Live y cámara) **Saca una foto a tu ejercicio y entiéndelo paso a paso** (pasos): Google Lens / Circle to Search en modo tarea. (Lens: 221 en YouTube, 410 en TikTok.)
 - [x] ✅ reel 92 **El prompt para que la IA te tome examen oral** (pasos): modo de voz gratis de ChatGPT o Gemini Live como profesor que pregunta y corrige.
 - [x] ✅ reel 111 (hecho como comparativa ChatGPT vs Gemini) **Regalo de última hora con 50 soles: la IA elige por ti** (caso real con números): gustos + tope → 5 ideas reales. (Amigo secreto: 360 vistas.)
 - [x] ✅ reel 112 **3 frases para pedirle mejor a la IA (y que te responda como experto)** (lista, segunda parte del reel 61, que sacó 172 en YouTube y 173 en TikTok).
@@ -23,13 +23,13 @@ Antes de usar un tema, verifícalo en la web (que siga gratis y disponible en La
 - [x] ✅ reel 108 **¿Cuál hace mejor tu tarjeta navideña gratis: ChatGPT o Gemini?** (comparativa con las dos imágenes lado a lado).
 
 ## Fin de año, del 26 al 31
-- [ ] **Tus metas 2027 en un plan que sí cumples** (pasos): la IA convierte 3 metas en un plan semanal con recordatorios (tareas programadas gratis de ChatGPT, verificar límite).
+- [x] ✅ reel 130 **Tus metas 2027 en un plan que sí cumples** (pasos): la IA convierte 3 metas en un plan semanal con recordatorios (tareas programadas gratis de ChatGPT, verificar límite).
 - [ ] **Tu presupuesto 2027 en una hoja con fórmulas, sin saber Excel** (pasos). (Excel: 420 en TikTok.)
 - [ ] **Ordena las 3.000 fotos del año en 1 minuto** (pasos): búsqueda con IA en Google Fotos ("cumpleaños 2026", "playa").
 
 ## Enero: verano, admisión y trabajo
 - [x] ✅ reel 125 **Prepárate para el examen de admisión con un tutor gratis** (pasos): aprendizaje guiado de Gemini / modo estudio de ChatGPT con preguntas tipo admisión. (Aprendizaje guiado: 196 en YouTube, 304 en TikTok.)
-- [ ] **Inglés en vacaciones: 10 minutos al día hablando con la IA** (pasos).
+- [x] ✅ reel 129 (hecho como comparativa ChatGPT vs Gemini) **Inglés en vacaciones: 10 minutos al día hablando con la IA** (pasos).
 - [ ] **Tu CV para tu primer trabajo de verano en 5 minutos** (pasos). (CV: 104 en YouTube, 179 en TikTok.)
 - [x] ✅ reel 116 **Practica tu entrevista de trabajo con la voz de la IA** (caso real con la pregunta difícil y la respuesta mejorada).
 - [ ] **¿Cuál IA gratis te conviene en 2027?** (comparativa resumen: para estudiar, para imágenes, para el celular).

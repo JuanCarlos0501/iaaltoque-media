@@ -1,0 +1,91 @@
+{
+ "id": "reel_130",
+ "titulo": "Tus metas 2027 en un plan que sí cumples",
+ "descripcion": "Ahorrar S/ 1 200, leer 12 libros y hacer ejercicio: ChatGPT gratis lo vuelve un plan por semana, S/ 25 de ahorro y 10 páginas al día. ¿Cuál es tu meta para 2027? Guárdalo para después 🎯",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#metas2027",
+  "#ahorro",
+  "#productividad"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tus metas 2027",
+    "en un plan que sí cumples"
+   ],
+   "pill": "S/ 1 200 al año = S/ 25 por semana",
+   "say": "Ahorrar mil doscientos soles en 2027 suena difícil. La IA lo convirtió en veinticinco soles a la semana. Y así con cada meta."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Copia este",
+    "prompt"
+   ],
+   "lines": [
+    "\"Mis metas 2027: ahorrar",
+    "S/ 1 200, leer 12 libros",
+    "y hacer ejercicio.",
+    "Hazme un plan por",
+    "semana en una tabla\""
+   ],
+   "say": "En ChatGPT gratis escribe: mis metas 2027 son ahorrar mil doscientos soles, leer doce libros y hacer ejercicio. Hazme un plan por semana en una tabla."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tu plan",
+    "por semana"
+   ],
+   "items": [
+    "Ahorro: S/ 25 por semana",
+    "Leer: 10 páginas al día",
+    "Caminar: 30 min, 3 días",
+    "Lunes: revisas avance"
+   ],
+   "say": "Resultado: ahorrar veinticinco soles por semana, cien al mes. Leer diez páginas al día, un libro al mes. Y caminar treinta minutos, tres días a la semana."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pídele",
+    "un ajuste"
+   ],
+   "lines": [
+    "\"Cobro el 15 y el 30.",
+    "Ajusta el ahorro",
+    "a esas fechas\"",
+    "→ S/ 50 cada quincena"
+   ],
+   "say": "¿Cobras quincenal? Dile: cobro el quince y el treinta, ajusta el ahorro. Te deja cincuenta soles cada quincena."
+  },
+  {
+   "type": "list",
+   "badge": "TRUCO",
+   "title": [
+    "Que no",
+    "se te olvide"
+   ],
+   "items": [
+    "Pide la tabla en Excel",
+    "Guárdala en tu celular",
+    "Revísala cada lunes"
+   ],
+   "say": "Al final pídele la tabla en Excel, guárdala en el celular y revísala cada lunes, cinco minutos."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "METAS"
+   ],
+   "say": "Comenta METAS y te paso el prompt. ¿Cuál es tu meta para 2027?"
+  }
+ ]
+}

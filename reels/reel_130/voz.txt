@@ -1,0 +1,11 @@
+Ahorrar mil doscientos soles en 2027 suena difícil. La IA lo convirtió en veinticinco soles a la semana. Y así con cada meta.
+
+En ChatGPT gratis escribe: mis metas 2027 son ahorrar mil doscientos soles, leer doce libros y hacer ejercicio. Hazme un plan por semana en una tabla.
+
+Resultado: ahorrar veinticinco soles por semana, cien al mes. Leer diez páginas al día, un libro al mes. Y caminar treinta minutos, tres días a la semana.
+
+¿Cobras quincenal? Dile: cobro el quince y el treinta, ajusta el ahorro. Te deja cincuenta soles cada quincena.
+
+Al final pídele la tabla en Excel, guárdala en el celular y revísala cada lunes, cinco minutos.
+
+Comenta METAS y te paso el prompt. ¿Cuál es tu meta para 2027?
