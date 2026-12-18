@@ -1,0 +1,91 @@
+{
+ "id": "reel_131",
+ "titulo": "¿Cuánto necesitas en el final? La IA te lo dice",
+ "descripcion": "Parcial 11 y prácticas 9: Gemini gratis sacó la cuenta y necesito 12 en el final para aprobar. ¿Cuánto necesitas tú en tu final? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#estudiar",
+  "#examenfinal",
+  "#universidad"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿Cuánto necesitas",
+    "en el final?"
+   ],
+   "pill": "Parcial 11 + Prácticas 9 → 12",
+   "say": "Once en el parcial, nueve en prácticas. ¿Cuánto necesito en el final para aprobar? La IA me lo dijo en segundos: doce."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Copia este",
+    "prompt"
+   ],
+   "lines": [
+    "\"Parcial 11 (30%),",
+    "prácticas 9 (30%),",
+    "el final vale 40%.",
+    "¿Cuánto necesito",
+    "para sacar 10.5?\""
+   ],
+   "say": "En Gemini gratis pon tus notas con su peso: parcial once y prácticas nueve, treinta por ciento cada una. El final vale cuarenta. ¿Cuánto necesito para diez punto cinco?"
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "La cuenta",
+    "paso a paso"
+   ],
+   "items": [
+    "11 × 0.3 = 3.3",
+    "9 × 0.3 = 2.7",
+    "Ya llevas 6.0",
+    "4.5 ÷ 0.4 = 11.25",
+    "Necesitas 12 en el final"
+   ],
+   "say": "Resultado: once por cero punto tres, tres punto tres. Nueve por cero punto tres, dos punto siete. Ya llevas seis. Te faltan cuatro y medio, entre cero punto cuatro: once veinticinco. O sea, doce."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pregúntale",
+    "más"
+   ],
+   "lines": [
+    "\"¿Y para terminar",
+    "con 13?\"",
+    "→ 17.5: necesitas 18"
+   ],
+   "say": "¿Y para terminar con trece? Necesitas diecisiete y medio, o sea dieciocho."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Antes de",
+    "confiarte"
+   ],
+   "items": [
+    "Pesos: revisa tu sílabo",
+    "10.5 suele subir a 11",
+    "Prueba con tus notas"
+   ],
+   "say": "Ojo: revisa los pesos en tu sílabo. En muchas universidades el diez punto cinco sube a once."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "NOTA"
+   ],
+   "say": "Comenta NOTA y te paso el prompt. ¿Cuánto necesitas tú en el final?"
+  }
+ ]
+}
