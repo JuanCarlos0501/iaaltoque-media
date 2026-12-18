@@ -1,0 +1,91 @@
+{
+ "id": "reel_133",
+ "titulo": "Responde a un cliente molesto en 10 segundos",
+ "descripcion": "Pedido de S/ 80 con 3 días de retraso: ChatGPT gratis escribió la respuesta en 3 líneas con una solución justa. ¿Cómo respondes tú a un cliente molesto? Guárdalo para después 🛍️",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#emprendimiento",
+  "#atencionalcliente",
+  "#trabajo"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Responde a un cliente",
+    "molesto en 10 segundos"
+   ],
+   "pill": "Queja → respuesta en 3 líneas",
+   "say": "Un cliente me escribió furioso: su pedido de ochenta soles llegó tres días tarde. La IA me dio la respuesta perfecta en diez segundos, y terminó agradeciendo."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Copia este",
+    "prompt"
+   ],
+   "lines": [
+    "\"Mi cliente se queja:",
+    "su pedido de S/ 80",
+    "llegó 3 días tarde.",
+    "Respóndele amable,",
+    "en 3 líneas\""
+   ],
+   "say": "En ChatGPT gratis escribe: mi cliente se queja, su pedido de ochenta soles llegó tres días tarde. Respóndele amable, en tres líneas, y ofrécele algo justo."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "La",
+    "respuesta"
+   ],
+   "items": [
+    "\"Tienes razón, lo siento\"",
+    "Devuelvo envío: S/ 10",
+    "10% en tu próxima compra",
+    "\"¿Te parece bien?\""
+   ],
+   "say": "Resultado: tienes razón y lo siento. Te devuelvo los diez soles del envío y te doy diez por ciento en tu próxima compra. ¿Te parece bien?"
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pídele",
+    "opciones"
+   ],
+   "lines": [
+    "\"Dame 3 opciones:",
+    "reembolso, cambio",
+    "o descuento\"",
+    "→ el cliente elige"
+   ],
+   "say": "Si no sabes qué ofrecer, pídele tres opciones: reembolso, cambio o descuento. Que el cliente elija."
+  },
+  {
+   "type": "list",
+   "badge": "TRUCO",
+   "title": [
+    "Para que",
+    "no se enoje más"
+   ],
+   "items": [
+    "No discutas en el chat",
+    "Ofrece algo concreto",
+    "Si sigue, pasa a llamada"
+   ],
+   "say": "Y tres reglas: no discutas en el chat, ofrece algo concreto y, si sigue molesto, pasa a una llamada."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "CLIENTE"
+   ],
+   "say": "Comenta CLIENTE y te paso el prompt. ¿Cómo respondes tú a un cliente molesto?"
+  }
+ ]
+}
