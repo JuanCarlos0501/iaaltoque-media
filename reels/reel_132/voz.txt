@@ -1,0 +1,13 @@
+Pasé mi CV al inglés con ChatGPT y con Gemini, gratis. Las dos respetaron mis números, pero solo una me dio el archivo listo.
+
+Sube tu CV en PDF y escribe: traduce mi CV al inglés para un trabajo en Estados Unidos, con verbos de acción y sin cambiar mis números.
+
+Las dos dieron casi lo mismo: atendí sesenta clientes al día, served sixty plus clients daily. Subí las ventas veinte por ciento, increased sales by twenty percent.
+
+ChatGPT pule mejor: te explica cada cambio y ajustas el tono ahí mismo. Gratis, con límite de archivos al día.
+
+Gemini te da el archivo: lo exportas a Google Docs y de ahí lo bajas en Word.
+
+Veredicto: para pulir frases, ChatGPT. Para tener el archivo listo, Gemini.
+
+Comenta CV y te paso el prompt. ¿Cuál usarías tú?

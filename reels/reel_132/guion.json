@@ -1,0 +1,104 @@
+{
+ "id": "reel_132",
+ "titulo": "¿ChatGPT o Gemini para pasar tu CV al inglés?",
+ "descripcion": "Mismo CV y mismo prompt: las dos lo pasaron al inglés sin cambiar mis números. ChatGPT para pulir frases, Gemini para el archivo en Docs. ¿Cuál usarías tú? Guárdalo para después 💼",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#cv",
+  "#trabajo"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿ChatGPT o Gemini",
+    "para tu CV en inglés?"
+   ],
+   "pill": "Mismo CV · mismo prompt",
+   "say": "Pasé mi CV al inglés con ChatGPT y con Gemini, gratis. Las dos respetaron mis números, pero solo una me dio el archivo listo."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Traduce mi CV al",
+    "inglés para un trabajo",
+    "en EE. UU., con verbos",
+    "de acción y sin",
+    "cambiar mis números\""
+   ],
+   "say": "Sube tu CV en PDF y escribe: traduce mi CV al inglés para un trabajo en Estados Unidos, con verbos de acción y sin cambiar mis números."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Así",
+    "quedó"
+   ],
+   "items": [
+    "Atendí 60 clientes al día",
+    "→ Served 60+ clients daily",
+    "Subí las ventas 20%",
+    "→ Increased sales by 20%"
+   ],
+   "say": "Las dos dieron casi lo mismo: atendí sesenta clientes al día, served sixty plus clients daily. Subí las ventas veinte por ciento, increased sales by twenty percent."
+  },
+  {
+   "type": "list",
+   "badge": "CHATGPT",
+   "title": [
+    "ChatGPT",
+    "lo pule"
+   ],
+   "items": [
+    "Te explica cada cambio",
+    "Ajustas el tono en el chat",
+    "Límite de archivos al día"
+   ],
+   "say": "ChatGPT pule mejor: te explica cada cambio y ajustas el tono ahí mismo. Gratis, con límite de archivos al día."
+  },
+  {
+   "type": "list",
+   "badge": "GEMINI",
+   "title": [
+    "Gemini",
+    "te da el archivo"
+   ],
+   "items": [
+    "Exporta a Google Docs",
+    "Desde Docs bajas el Word",
+    "Gratis con tu cuenta"
+   ],
+   "say": "Gemini te da el archivo: lo exportas a Google Docs y de ahí lo bajas en Word."
+  },
+  {
+   "type": "list",
+   "badge": "VEREDICTO",
+   "title": [
+    "¿Cuál",
+    "usar?"
+   ],
+   "items": [
+    "Pulir frases: ChatGPT",
+    "Archivo listo: Gemini",
+    "Las dos gratis"
+   ],
+   "say": "Veredicto: para pulir frases, ChatGPT. Para tener el archivo listo, Gemini."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "CV"
+   ],
+   "say": "Comenta CV y te paso el prompt. ¿Cuál usarías tú?"
+  }
+ ]
+}
