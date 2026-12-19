@@ -1,0 +1,24 @@
+{
+ "id": "reel_134",
+ "titulo": "Tu monografía sin bloquearte: índice en 1 minuto",
+ "descripcion": "Tema, páginas y un prompt en ChatGPT gratis: índice de 10 páginas con cuántas va cada parte y preguntas guía. ¿Qué tema te tocó a ti? Guárdalo para después 📚",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#estudiar", "#monografia", "#universidad"],
+ "scenes": [
+  {"type": "hook", "title": ["Tu monografía", "sin bloquearte"], "pill": "Índice de 10 páginas en 1 min",
+   "say": "Me dejaron una monografía de diez páginas y no sabía ni por dónde empezar. En un minuto la IA me armó el índice, con cuántas páginas va cada parte."},
+  {"type": "step", "n": 1, "title": ["Copia este", "prompt"],
+   "lines": ["\"Tema: basura en", "el río Rímac. Índice", "para 10 páginas, con", "páginas por parte\""],
+   "say": "En ChatGPT gratis escribe: tema, la basura en el río Rímac. Arma el índice de una monografía de diez páginas, con cuántas páginas va cada parte."},
+  {"type": "list", "badge": "RESULTADO", "title": ["El", "índice"],
+   "items": ["Introducción: 1 pág.", "Cap. 1 Causas: 2,5 pág.", "Cap. 2 Efectos: 2,5 pág.", "Cap. 3 Soluciones: 2,5", "Conclusiones: 1,5 pág."],
+   "say": "Resultado: introducción, una página. Causas, efectos y soluciones, dos y media cada una. Conclusiones, una y media. Total: diez páginas."},
+  {"type": "step", "n": 2, "title": ["Pídele", "preguntas guía"],
+   "lines": ["\"Dame 3 preguntas", "por capítulo para", "saber qué escribir\"", "→ 9 preguntas"],
+   "say": "Luego pídele tres preguntas por capítulo para saber qué escribir. Son nueve preguntas, y cada respuesta es un párrafo."},
+  {"type": "list", "badge": "OJO", "title": ["Para que", "no te jalen"],
+   "items": ["Tú escribes, no la IA", "Busca cada fuente tú", "La IA puede inventar citas"],
+   "say": "Ojo: escribe tú, no la IA. Y busca cada fuente tú mismo, porque la IA puede inventar citas."},
+  {"type": "cta", "title": ["Comenta", "INDICE"],
+   "say": "Comenta ÍNDICE y te paso el prompt. ¿Qué tema te tocó a ti?"}
+ ]
+}

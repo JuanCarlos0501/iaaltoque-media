@@ -1,0 +1,11 @@
+Me dejaron una monografía de diez páginas y no sabía ni por dónde empezar. En un minuto la IA me armó el índice, con cuántas páginas va cada parte.
+
+En ChatGPT gratis escribe: tema, la basura en el río Rímac. Arma el índice de una monografía de diez páginas, con cuántas páginas va cada parte.
+
+Resultado: introducción, una página. Causas, efectos y soluciones, dos y media cada una. Conclusiones, una y media. Total: diez páginas.
+
+Luego pídele tres preguntas por capítulo para saber qué escribir. Son nueve preguntas, y cada respuesta es un párrafo.
+
+Ojo: escribe tú, no la IA. Y busca cada fuente tú mismo, porque la IA puede inventar citas.
+
+Comenta ÍNDICE y te paso el prompt. ¿Qué tema te tocó a ti?
