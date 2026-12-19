@@ -1,0 +1,24 @@
+{
+ "id": "reel_136",
+ "titulo": "Saludo de Navidad para tus clientes en 10 segundos",
+ "descripcion": "Un prompt en Gemini gratis: saludo navideño de 3 líneas con 10% de descuento y la imagen para tu estado. ¿Ya saludaste a tus clientes? Guárdalo para después 🎄",
+ "hashtags": ["#iaaltoque", "#gemini", "#emprendimiento", "#navidad", "#whatsapp"],
+ "scenes": [
+  {"type": "hook", "title": ["Saludo de Navidad", "para tus clientes"], "pill": "50 clientes · 10 segundos",
+   "say": "Tengo cincuenta clientes en mi bodega y no sabía qué escribirles por Navidad. En diez segundos la IA me dio el saludo y la imagen para mi estado."},
+  {"type": "step", "n": 1, "title": ["Copia este", "prompt"],
+   "lines": ["\"Saludo de Navidad", "para clientes de", "mi bodega, 3 líneas,", "10% hasta el 31\""],
+   "say": "En Gemini gratis escribe: saludo de Navidad para los clientes de mi bodega, en tres líneas, con diez por ciento de descuento hasta el treinta y uno."},
+  {"type": "list", "badge": "RESULTADO", "title": ["El", "saludo"],
+   "items": ["\"Gracias por este 2026\"", "10% en toda tu compra", "Válido hasta el 31/12", "\"¡Feliz Navidad, vecino!\""],
+   "say": "Resultado: gracias por acompañarnos este dos mil veintiséis. Diez por ciento en toda tu compra hasta el treinta y uno. ¡Feliz Navidad, vecino!"},
+  {"type": "step", "n": 2, "title": ["Pídele", "la imagen"],
+   "lines": ["\"Hazme la imagen", "para mi estado con", "el texto 10% hasta", "el 31\""],
+   "say": "Luego pídele: hazme la imagen para mi estado con el texto diez por ciento hasta el treinta y uno. Sale gratis."},
+  {"type": "list", "badge": "TRUCO", "title": ["Envíalo", "sin ser spam"],
+   "items": ["Lista de difusión", "Hasta 256 contactos", "Te deben tener agendado"],
+   "say": "Envíalo con una lista de difusión de WhatsApp: hasta doscientos cincuenta y seis contactos; solo les llega si te tienen agendado."},
+  {"type": "cta", "title": ["Comenta", "NAVIDAD"],
+   "say": "Comenta NAVIDAD y te paso el prompt. ¿Ya saludaste a tus clientes?"}
+ ]
+}
