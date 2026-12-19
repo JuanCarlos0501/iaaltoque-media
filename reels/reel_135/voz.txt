@@ -1,0 +1,13 @@
+Le pedí a ChatGPT y a Gemini el correo para pedir tres días libres a fin de año. Las dos lo hicieron, pero no igual.
+
+Escribe: correo a mi jefe pidiendo tres días libres, del veintinueve al treinta y uno de diciembre. Ana ve mis pendientes. Máximo ochenta palabras.
+
+Las dos dieron un correo de unas setenta y seis palabras: asunto claro, las fechas, quién ve tus pendientes y un cierre amable.
+
+ChatGPT ajusta mejor el tono: le dices más formal o más cercano y te da dos versiones.
+
+Gemini lo guarda: compartir y exportar, exportar a Docs, y queda en tu Drive. Las dos son gratis.
+
+Veredicto: para el tono, ChatGPT. Para guardarlo en Docs, Gemini. Y envíalo con dos semanas de anticipación.
+
+Comenta CORREO y te paso el prompt. ¿Cuál usarías tú?

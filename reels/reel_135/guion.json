@@ -1,0 +1,27 @@
+{
+ "id": "reel_135",
+ "titulo": "¿ChatGPT o Gemini para pedir vacaciones?",
+ "descripcion": "Mismo prompt: las dos escribieron el correo para pedir 3 días libres en 80 palabras. ChatGPT para el tono, Gemini para pasarlo a Docs. ¿Cuál usarías tú? Guárdalo para después ✉️",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#gemini", "#trabajo", "#correo"],
+ "scenes": [
+  {"type": "hook", "title": ["¿ChatGPT o Gemini", "para pedir vacaciones?"], "pill": "Mismo prompt · 80 palabras",
+   "say": "Le pedí a ChatGPT y a Gemini el correo para pedir tres días libres a fin de año. Las dos lo hicieron, pero no igual."},
+  {"type": "step", "n": 1, "title": ["El mismo", "prompt"],
+   "lines": ["\"Correo a mi jefe:", "3 días libres, del", "29 al 31 de diciembre.", "Ana ve mis pendientes.", "Máximo 80 palabras\""],
+   "say": "Escribe: correo a mi jefe pidiendo tres días libres, del veintinueve al treinta y uno de diciembre. Ana ve mis pendientes. Máximo ochenta palabras."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Así", "quedó"],
+   "items": ["Asunto: 3 días libres", "29 al 31 de diciembre", "Pendientes: los ve Ana", "Correo de 76 palabras"],
+   "say": "Las dos dieron un correo de unas setenta y seis palabras: asunto claro, las fechas, quién ve tus pendientes y un cierre amable."},
+  {"type": "list", "badge": "CHATGPT", "title": ["ChatGPT", "ajusta el tono"],
+   "items": ["\"Más formal\" o \"más cercano\"", "Te da 2 versiones", "Gratis con tu cuenta"],
+   "say": "ChatGPT ajusta mejor el tono: le dices más formal o más cercano y te da dos versiones."},
+  {"type": "list", "badge": "GEMINI", "title": ["Gemini", "lo pasa a Docs"],
+   "items": ["Compartir y exportar", "→ Exportar a Docs", "Gratis con tu Gmail"],
+   "say": "Gemini lo guarda: compartir y exportar, exportar a Docs, y queda en tu Drive. Las dos son gratis."},
+  {"type": "list", "badge": "VEREDICTO", "title": ["¿Cuál", "usar?"],
+   "items": ["Tono perfecto: ChatGPT", "Guardarlo en Docs: Gemini", "Envíalo 2 semanas antes"],
+   "say": "Veredicto: para el tono, ChatGPT. Para guardarlo en Docs, Gemini. Y envíalo con dos semanas de anticipación."},
+  {"type": "cta", "title": ["Comenta", "CORREO"],
+   "say": "Comenta CORREO y te paso el prompt. ¿Cuál usarías tú?"}
+ ]
+}
