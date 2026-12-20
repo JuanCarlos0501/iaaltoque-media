@@ -1,0 +1,11 @@
+Tenía que estudiar mitosis y meiosis y no las diferenciaba. En diez segundos la IA me hizo el cuadro comparativo completo.
+
+En ChatGPT gratis escribe: cuadro comparativo entre mitosis y meiosis, en una tabla de cinco filas, con frases cortas.
+
+Resultado: la mitosis da dos células hijas, la meiosis cuatro. Una división contra dos. Cuarenta y seis cromosomas contra veintitrés. Idénticas contra distintas. Una sirve para crecer y reparar; la otra forma óvulos y espermatozoides.
+
+Luego pídele: hazme cinco preguntas con esta tabla, una por una. Así lo repasas en dos minutos.
+
+Sirve para cualquier tema: virus contra bacteria o Imperio inca contra Virreinato. Siempre revísalo con tu libro.
+
+Comenta TABLA y te paso el prompt. ¿Qué tema te toca a ti?

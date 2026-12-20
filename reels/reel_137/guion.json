@@ -1,0 +1,24 @@
+{
+ "id": "reel_137",
+ "titulo": "Cuadro comparativo para tu examen en 10 segundos",
+ "descripcion": "Un prompt en ChatGPT gratis: mitosis vs meiosis en una tabla de 5 filas lista para repasar. ¿Qué tema te toca en tu examen? Guárdalo para después 📚",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#estudiar", "#examen", "#biologia"],
+ "scenes": [
+  {"type": "hook", "title": ["Cuadro comparativo", "en 10 segundos"], "pill": "Mitosis vs meiosis · 5 filas",
+   "say": "Tenía que estudiar mitosis y meiosis y no las diferenciaba. En diez segundos la IA me hizo el cuadro comparativo completo."},
+  {"type": "step", "n": 1, "title": ["Copia este", "prompt"],
+   "lines": ["\"Cuadro comparativo:", "mitosis vs meiosis", "en una tabla de", "5 filas, frases cortas\""],
+   "say": "En ChatGPT gratis escribe: cuadro comparativo entre mitosis y meiosis, en una tabla de cinco filas, con frases cortas."},
+  {"type": "list", "badge": "RESULTADO", "title": ["La", "tabla"],
+   "items": ["Células hijas: 2 vs 4", "Divisiones: 1 vs 2", "Cromosomas: 46 vs 23", "Idénticas vs distintas", "Crecer vs óvulos"],
+   "say": "Resultado: la mitosis da dos células hijas, la meiosis cuatro. Una división contra dos. Cuarenta y seis cromosomas contra veintitrés. Idénticas contra distintas. Una sirve para crecer y reparar; la otra forma óvulos y espermatozoides."},
+  {"type": "step", "n": 2, "title": ["Ahora", "repásalo"],
+   "lines": ["\"Hazme 5 preguntas", "con esta tabla,", "una por una\""],
+   "say": "Luego pídele: hazme cinco preguntas con esta tabla, una por una. Así lo repasas en dos minutos."},
+  {"type": "list", "badge": "TRUCO", "title": ["Sirve para", "todo"],
+   "items": ["Virus vs bacteria", "Inca vs Virreinato", "Revisa con tu libro"],
+   "say": "Sirve para cualquier tema: virus contra bacteria o Imperio inca contra Virreinato. Siempre revísalo con tu libro."},
+  {"type": "cta", "title": ["Comenta", "TABLA"],
+   "say": "Comenta TABLA y te paso el prompt. ¿Qué tema te toca a ti?"}
+ ]
+}
