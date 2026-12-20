@@ -1,0 +1,27 @@
+{
+ "id": "reel_138",
+ "titulo": "¿ChatGPT o Gemini para el acta de tu reunión?",
+ "descripcion": "Mismo prompt: notas sueltas convertidas en acta con 3 acuerdos, responsable y fecha. ChatGPT para pulirla, Gemini para pasarla a Docs. ¿Cuál usarías tú? Guárdalo para después 📝",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#gemini", "#trabajo", "#oficina"],
+ "scenes": [
+  {"type": "hook", "title": ["¿ChatGPT o Gemini", "para tu acta?"], "pill": "Mismo prompt · 3 acuerdos",
+   "say": "Le pasé a ChatGPT y a Gemini mis notas sueltas de la reunión. Las dos me dieron el acta en segundos, pero no igual."},
+  {"type": "step", "n": 1, "title": ["El mismo", "prompt"],
+   "lines": ["\"Convierte mis notas", "en un acta: acuerdos,", "responsable y fecha", "en una tabla\""],
+   "say": "Pega tus notas y escribe: convierte mis notas en un acta, con acuerdos, responsable y fecha, en una tabla."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Así", "quedó"],
+   "items": ["Inventario: Luis, 22/12", "Horario: Ana, 23/12", "Pedido S/ 1 500: Rosa", "3 acuerdos, 1 tabla"],
+   "say": "Las dos dieron la tabla: Luis hace el inventario el veintidós, Ana el horario el veintitrés y Rosa el pedido de mil quinientos soles."},
+  {"type": "list", "badge": "CHATGPT", "title": ["ChatGPT", "la pule"],
+   "items": ["\"Más formal\" o \"más corta\"", "Te escribe el correo", "Gratis con tu cuenta"],
+   "say": "ChatGPT la pule mejor: le dices más formal o más corta y te escribe el correo para el equipo."},
+  {"type": "list", "badge": "GEMINI", "title": ["Gemini", "la guarda"],
+   "items": ["Exportar a Documentos", "Tabla a Hojas de cálculo", "Gratis con tu Gmail"],
+   "say": "Gemini la guarda: exportar a Documentos, o la tabla a Hojas de cálculo, y queda en tu Drive. Las dos son gratis."},
+  {"type": "list", "badge": "VEREDICTO", "title": ["¿Cuál", "usar?"],
+   "items": ["Pulir y enviar: ChatGPT", "Guardar en Drive: Gemini", "Revisa nombres y fechas"],
+   "say": "Veredicto: para pulirla y enviarla, ChatGPT. Para guardarla en Drive, Gemini. Y revisa nombres y fechas antes de enviar."},
+  {"type": "cta", "title": ["Comenta", "ACTA"],
+   "say": "Comenta ACTA y te paso el prompt. ¿Cuál usarías tú?"}
+ ]
+}

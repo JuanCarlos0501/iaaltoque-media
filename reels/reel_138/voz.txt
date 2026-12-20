@@ -1,0 +1,13 @@
+Le pasé a ChatGPT y a Gemini mis notas sueltas de la reunión. Las dos me dieron el acta en segundos, pero no igual.
+
+Pega tus notas y escribe: convierte mis notas en un acta, con acuerdos, responsable y fecha, en una tabla.
+
+Las dos dieron la tabla: Luis hace el inventario el veintidós, Ana el horario el veintitrés y Rosa el pedido de mil quinientos soles.
+
+ChatGPT la pule mejor: le dices más formal o más corta y te escribe el correo para el equipo.
+
+Gemini la guarda: exportar a Documentos, o la tabla a Hojas de cálculo, y queda en tu Drive. Las dos son gratis.
+
+Veredicto: para pulirla y enviarla, ChatGPT. Para guardarla en Drive, Gemini. Y revisa nombres y fechas antes de enviar.
+
+Comenta ACTA y te paso el prompt. ¿Cuál usarías tú?
