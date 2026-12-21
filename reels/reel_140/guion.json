@@ -1,0 +1,89 @@
+{
+ "id": "reel_140",
+ "titulo": "Ejercicios para tu hijo gratis con IA",
+ "descripcion": "Un prompt en ChatGPT gratis y tienes 10 problemas de fracciones con respuestas para imprimir. 15 minutos al día en vacaciones. ¿Qué curso le cuesta más a tu hijo? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#vacacionesutiles",
+  "#estudiar",
+  "#mates"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Ejercicios para tu hijo",
+    "en 10 segundos"
+   ],
+   "pill": "10 problemas · con respuestas",
+   "say": "Diez problemas de fracciones para tu hijo, con las respuestas al final. Los hizo la IA gratis en diez segundos."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Copia este",
+    "prompt"
+   ],
+   "lines": [
+    "\"10 problemas de",
+    "fracciones para 4.º",
+    "grado, de fácil a difícil,",
+    "respuestas al final\""
+   ],
+   "say": "En ChatGPT gratis escribe: diez problemas de fracciones para cuarto grado, de fáciles a difíciles, con las respuestas al final."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Así sale",
+    "la hoja"
+   ],
+   "items": [
+    "1/2 + 1/4 = 3/4",
+    "2/3 + 1/3 = 1",
+    "3/4 − 1/2 = 1/4",
+    "3/5 de 20 = 12"
+   ],
+   "say": "Resultado: un medio más un cuarto, tres cuartos. Dos tercios más un tercio, uno. Y tres quintos de veinte caramelos, doce. Las respuestas van al final para que tú corrijas."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "¿No entiende",
+    "uno?"
+   ],
+   "lines": [
+    "\"Explícale el 3/5",
+    "de 20 con una pizza,",
+    "como a un niño de 9\""
+   ],
+   "say": "¿No entiende uno? Pídele: explícalo con una pizza, como a un niño de nueve años."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "15 minutos",
+    "al día"
+   ],
+   "items": [
+    "Imprime 1 hoja diaria",
+    "8/10 bien: más difícil",
+    "Revisa tú las respuestas"
+   ],
+   "say": "Imprime una hoja al día, quince minutos. Si acierta ocho de diez, pide más difícil. Y revisa tú las respuestas: la IA también se equivoca."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "HOJA"
+   ],
+   "say": "Comenta HOJA y te paso el prompt. ¿Qué curso le cuesta más a tu hijo?"
+  }
+ ]
+}
