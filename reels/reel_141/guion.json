@@ -1,0 +1,90 @@
+{
+ "id": "reel_141",
+ "titulo": "¿ChatGPT o Gemini para tu discurso de promoción?",
+ "descripcion": "Mismo prompt en ChatGPT y Gemini gratis: discurso de promoción de 1 minuto con anécdota del salón. Uno te lo lee en voz alta, el otro lo pasa a Docs. ¿Tú cuál usarías? Guárdalo para después 🎓",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#promocion2026",
+  "#colegio"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿ChatGPT o Gemini",
+    "para tu discurso?"
+   ],
+   "pill": "Promoción 2026 · 1 minuto",
+   "say": "Discurso de promoción de un minuto, listo en diez segundos. Le pedí lo mismo a ChatGPT y a Gemini. Mira la diferencia."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Discurso de 1 minuto",
+    "para la promoción 2026,",
+    "130 palabras, con una",
+    "anécdota del salón\""
+   ],
+   "say": "El mismo prompt en las dos: discurso de un minuto para la promoción dos mil veintiséis, ciento treinta palabras, con una anécdota del salón."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Las dos",
+    "lo logran"
+   ],
+   "items": [
+    "130 palabras = 1 minuto",
+    "Gracias a profes y papás",
+    "Anécdota + frase final",
+    "Pon tu anécdota real"
+   ],
+   "say": "Las dos dan unas ciento treinta palabras, un minuto hablando. Agradecen a profes y papás, cuentan la anécdota y cierran con una frase. Tú pon la anécdota real de tu salón."
+  },
+  {
+   "type": "list",
+   "badge": "DIFERENCIA",
+   "title": [
+    "Lo que cambia",
+    "en cada una"
+   ],
+   "items": [
+    "ChatGPT: te lo lee",
+    "Mídelo con el reloj",
+    "Gemini: lo pasa a Docs",
+    "Listo para imprimir"
+   ],
+   "say": "La diferencia: ChatGPT te lo lee en voz alta y lo mides con el reloj. Gemini lo exporta a Documentos de Google para imprimirlo. Las dos son gratis."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "¿Muy",
+    "serio?"
+   ],
+   "lines": [
+    "\"Hazlo más emotivo",
+    "y sin palabras",
+    "difíciles\""
+   ],
+   "say": "Si suena muy serio, pide: hazlo más emotivo y sin palabras difíciles."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "PROMO"
+   ],
+   "say": "Comenta PROMO y te paso el prompt. ¿Tú cuál usarías, ChatGPT o Gemini?"
+  }
+ ]
+}
