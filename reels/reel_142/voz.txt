@@ -1,0 +1,11 @@
+Tu jefe te mandó un audio de cinco minutos. Lo leíste en diez segundos y ya sabes qué te pide.
+
+En WhatsApp entra a Ajustes, Chats, y activa Transcripciones de mensajes de voz en español. Descarga el idioma con wifi, pesa unos ciento treinta y ocho megas.
+
+Mantén pulsado el audio, toca Transcribir y copia el texto.
+
+Pégalo en Gemini gratis con este prompt: resume este audio en tres puntos y dime qué me piden y para cuándo.
+
+Resultado: reunión el viernes a las nueve, lleva las boletas de noviembre y confirma hoy antes de las seis. Ojo: solo transcribe los audios que recibes.
+
+Comenta AUDIO y te paso el prompt. ¿Quién te manda los audios más largos?

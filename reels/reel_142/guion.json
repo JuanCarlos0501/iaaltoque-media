@@ -1,0 +1,88 @@
+{
+ "id": "reel_142",
+ "titulo": "Lee un audio de WhatsApp en 10 segundos",
+ "descripcion": "WhatsApp pasa el audio a texto y Gemini gratis te dice en 3 puntos qué te piden y para cuándo. Sin escuchar 5 minutos. ¿Quién te manda los audios más largos? Guárdalo para después 🎧",
+ "hashtags": [
+  "#iaaltoque",
+  "#whatsapp",
+  "#gemini",
+  "#trucos",
+  "#celular"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Lee un audio de 5 min",
+    "en 10 segundos"
+   ],
+   "pill": "WhatsApp + Gemini gratis",
+   "say": "Tu jefe te mandó un audio de cinco minutos. Lo leíste en diez segundos y ya sabes qué te pide."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Activa la",
+    "transcripción"
+   ],
+   "lines": [
+    "Ajustes · Chats",
+    "Transcripciones de",
+    "mensajes de voz",
+    "Idioma: español"
+   ],
+   "say": "En WhatsApp entra a Ajustes, Chats, y activa Transcripciones de mensajes de voz en español. Descarga el idioma con wifi, pesa unos ciento treinta y ocho megas."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Mantén pulsado",
+    "el audio"
+   ],
+   "lines": [
+    "Toca Transcribir",
+    "y copia el texto"
+   ],
+   "say": "Mantén pulsado el audio, toca Transcribir y copia el texto."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "title": [
+    "Pégalo con",
+    "este prompt"
+   ],
+   "lines": [
+    "\"Resume este audio",
+    "en 3 puntos y dime",
+    "qué me piden",
+    "y para cuándo\""
+   ],
+   "say": "Pégalo en Gemini gratis con este prompt: resume este audio en tres puntos y dime qué me piden y para cuándo."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Lo que",
+    "te piden"
+   ],
+   "items": [
+    "Reunión: viernes 9 a. m.",
+    "Lleva boletas de noviembre",
+    "Confirma hoy antes de 6"
+   ],
+   "say": "Resultado: reunión el viernes a las nueve, lleva las boletas de noviembre y confirma hoy antes de las seis. Ojo: solo transcribe los audios que recibes."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "AUDIO"
+   ],
+   "say": "Comenta AUDIO y te paso el prompt. ¿Quién te manda los audios más largos?"
+  }
+ ]
+}
