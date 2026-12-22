@@ -1,0 +1,24 @@
+{
+ "id": "reel_143",
+ "titulo": "Corrige tu ortografía con ChatGPT gratis",
+ "descripcion": "Pegas tu texto en ChatGPT gratis y en 10 segundos te marca 5 errores y te explica cada regla. Sirve para tareas, correos y tu CV. ¿Cuál error se te escapa más? Guárdalo para después ✍️",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#ortografia", "#estudiar", "#trabajo"],
+ "scenes": [
+  {"type": "hook", "title": ["5 errores corregidos", "en 10 segundos"], "pill": "ChatGPT gratis",
+   "say": "Tu tarea tenía cinco faltas de ortografía. En diez segundos estaban corregidas y sabías por qué."},
+  {"type": "step", "n": 1, "title": ["Pega tu", "texto"],
+   "lines": ["Tarea, correo o CV", "en ChatGPT gratis", "con el texto completo"],
+   "say": "Abre ChatGPT gratis y pega tu texto: la tarea, el correo al jefe o tu CV."},
+  {"type": "step", "n": 2, "title": ["Usa este", "prompt"],
+   "lines": ["\"Corrige ortografía", "y tildes, haz una", "lista de cada cambio", "y explica la regla\""],
+   "say": "Escribe este prompt: corrige ortografía y tildes, haz una lista de cada cambio y explica la regla."},
+  {"type": "list", "badge": "RESULTADO", "title": ["5 errores", "y su regla"],
+   "items": ["haber qué → a ver qué", "hemos echo → hecho", "mas tarde → más tarde", "tu sabes → tú sabes", "porque? → ¿por qué?"],
+   "say": "Resultado: haber qué pasa a a ver qué, echo con hache, más con tilde, tú con tilde, y por qué separado con sus dos signos. Cinco errores, cinco reglas."},
+  {"type": "list", "badge": "OJO", "title": ["Revisa", "antes de enviar"],
+   "items": ["Lee la lista de cambios", "¿Dudas? Mira la RAE", "No cambies tu estilo"],
+   "say": "Ojo: la IA también se equivoca. Lee la lista y, si dudas, búscalo en la RAE. Pídele que no cambie tu estilo, solo los errores."},
+  {"type": "cta", "title": ["Comenta", "TILDE"],
+   "say": "Comenta TILDE y te paso el prompt. ¿Cuál error se te escapa más?"}
+ ]
+}
