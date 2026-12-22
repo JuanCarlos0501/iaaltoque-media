@@ -1,0 +1,21 @@
+{
+ "id": "reel_145",
+ "titulo": "30% + 20% no es 50%: calcula con Gemini gratis",
+ "descripcion": "Gemini gratis te saca el descuento real de una oferta navideña paso a paso: 30% + 20% es 44%, no 50%. Compara tiendas antes de pagar. ¿Te ha pasado en una tienda? Guárdalo para después 🛍️",
+ "hashtags": ["#iaaltoque", "#gemini", "#navidad", "#ahorro", "#matematicas"],
+ "scenes": [
+  {"type": "hook", "title": ["30% + 20%", "no es 50% de descuento"], "pill": "Gemini gratis",
+   "say": "Treinta más veinte por ciento de descuento no es cincuenta. Gemini te lo calcula en diez segundos antes de pagar."},
+  {"type": "step", "n": 1, "title": ["Escribe", "este prompt"],
+   "lines": ["\"Casaca de S/ 200 con", "30% y luego 20% más.", "¿Cuánto pago y cuál es", "el descuento real?\""],
+   "say": "En Gemini gratis escribe: casaca de doscientos soles con treinta por ciento y luego veinte más. ¿Cuánto pago y cuál es el descuento real? Explícalo paso a paso."},
+  {"type": "list", "badge": "RESULTADO", "title": ["El descuento", "real"],
+   "items": ["200 − 30% = S/ 140", "140 − 20% = S/ 112", "Ahorras S/ 88", "Descuento real: 44%"],
+   "say": "Resultado: doscientos menos treinta por ciento son ciento cuarenta. Ciento cuarenta menos veinte son ciento doce. Ahorras ochenta y ocho: el descuento real es cuarenta y cuatro, no cincuenta."},
+  {"type": "step", "n": 2, "title": ["Compara", "dos tiendas"],
+   "lines": ["Tienda A: 30% + 20%", "= S/ 112", "Tienda B: 45% directo", "= S/ 110 (más barato)"],
+   "say": "Ahora pídele que compare: la otra tienda da cuarenta y cinco por ciento directo. Pagas ciento diez. Te ahorras dos soles más."},
+  {"type": "cta", "title": ["Comenta", "OFERTA"],
+   "say": "Comenta OFERTA y te paso el prompt. ¿Te ha pasado en una tienda?"}
+ ]
+}
