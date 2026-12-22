@@ -1,0 +1,11 @@
+La foto de tu cuaderno de ventas convertida en Excel, con el total ya sumado. Le pedí lo mismo a ChatGPT y a Gemini.
+
+Misma foto en las dos, con este prompt: pasa esta foto a una tabla con día y venta, suma el total y dime el mejor día.
+
+Las dos leen los siete días y suman dos mil novecientos veinte soles. El mejor día, el sábado con seiscientos doce. Promedio, cuatrocientos diecisiete al día.
+
+La diferencia: ChatGPT te da el archivo de Excel para descargar, pero el plan gratis tiene límite de archivos al día. Gemini lo exporta a Hojas de cálculo y queda en tu Drive.
+
+Ojo: foto con buena luz y revisa los números. Si la letra no es clara, puede leer un uno como siete.
+
+Comenta EXCEL y te paso el prompt. ¿Tú cuál usarías, ChatGPT o Gemini?

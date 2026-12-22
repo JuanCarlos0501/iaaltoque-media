@@ -1,0 +1,24 @@
+{
+ "id": "reel_144",
+ "titulo": "¿ChatGPT o Gemini para pasar una foto a Excel?",
+ "descripcion": "Foto del cuaderno de ventas en ChatGPT y Gemini gratis: las dos arman la tabla con total S/ 2 920. Uno te da el Excel, el otro lo manda a Hojas de cálculo. ¿Tú cuál usarías? Guárdalo para después 📊",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#gemini", "#excel", "#negocio"],
+ "scenes": [
+  {"type": "hook", "title": ["Tu cuaderno de ventas", "en Excel, con total"], "pill": "ChatGPT vs Gemini gratis",
+   "say": "La foto de tu cuaderno de ventas convertida en Excel, con el total ya sumado. Le pedí lo mismo a ChatGPT y a Gemini."},
+  {"type": "step", "n": 1, "title": ["La misma foto,", "el mismo prompt"],
+   "lines": ["\"Pasa esta foto a una", "tabla: día y venta.", "Suma el total y dime", "el mejor día\""],
+   "say": "Misma foto en las dos, con este prompt: pasa esta foto a una tabla con día y venta, suma el total y dime el mejor día."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Las dos", "lo logran"],
+   "items": ["7 días en una tabla", "Total: S/ 2 920", "Mejor día: sábado S/ 612", "Promedio: S/ 417 al día"],
+   "say": "Las dos leen los siete días y suman dos mil novecientos veinte soles. El mejor día, el sábado con seiscientos doce. Promedio, cuatrocientos diecisiete al día."},
+  {"type": "list", "badge": "DIFERENCIA", "title": ["Lo que cambia", "en cada una"],
+   "items": ["ChatGPT: archivo Excel", "Límite de fotos al día", "Gemini: a Hojas de cálculo", "Se guarda en tu Drive"],
+   "say": "La diferencia: ChatGPT te da el archivo de Excel para descargar, pero el plan gratis tiene límite de archivos al día. Gemini lo exporta a Hojas de cálculo y queda en tu Drive."},
+  {"type": "list", "badge": "OJO", "title": ["Revisa", "los números"],
+   "items": ["Foto con buena luz", "Un 1 puede leerse 7", "Compara el total"],
+   "say": "Ojo: foto con buena luz y revisa los números. Si la letra no es clara, puede leer un uno como siete."},
+  {"type": "cta", "title": ["Comenta", "EXCEL"],
+   "say": "Comenta EXCEL y te paso el prompt. ¿Tú cuál usarías, ChatGPT o Gemini?"}
+ ]
+}
