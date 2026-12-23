@@ -1,0 +1,11 @@
+Cada yegua quiere su pasto. Con esa frase memorizas las ocho regiones naturales del Perú en orden. Te la crea la IA gratis.
+
+En Gemini gratis escribe: crea una frase para memorizar las ocho regiones naturales del Perú, en orden, con la primera letra de cada una.
+
+Resultado: cada yegua quiere su pasto, jamás rechaza ofertas. Chala, yunga, quechua, suni, puna, janca, rupa rupa y omagua. Ocho palabras, ocho regiones.
+
+Luego pídele una tabla con la altura de cada una. La chala va de cero a quinientos metros. La quechua, de dos mil trescientos a tres mil quinientos.
+
+El truco final: dile que te diga una altura y tú adivinas la región. Cinco preguntas, una por una.
+
+Comenta REGIONES y te paso el prompt. ¿Qué tema te cuesta memorizar?

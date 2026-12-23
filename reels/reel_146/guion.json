@@ -1,0 +1,90 @@
+{
+ "id": "reel_146",
+ "titulo": "Memoriza las 8 regiones del Perú con IA gratis",
+ "descripcion": "Gemini gratis te crea una frase para memorizar las 8 regiones naturales en orden y luego te toma examen. Sirve para cualquier lista. ¿Qué tema te cuesta memorizar? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#estudiar",
+  "#peru",
+  "#examen"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "8 regiones del Perú",
+    "en 1 frase"
+   ],
+   "pill": "Gemini gratis",
+   "say": "Cada yegua quiere su pasto. Con esa frase memorizas las ocho regiones naturales del Perú en orden. Te la crea la IA gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "este prompt"
+   ],
+   "lines": [
+    "\"Crea una frase para",
+    "memorizar las 8 regiones",
+    "naturales del Perú,",
+    "en orden de altura\""
+   ],
+   "say": "En Gemini gratis escribe: crea una frase para memorizar las ocho regiones naturales del Perú, en orden, con la primera letra de cada una."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tu frase",
+    "para el examen"
+   ],
+   "items": [
+    "Cada Yegua Quiere Su",
+    "Pasto, Jamás Rechaza",
+    "Ofertas",
+    "= 8 regiones en orden"
+   ],
+   "say": "Resultado: cada yegua quiere su pasto, jamás rechaza ofertas. Chala, yunga, quechua, suni, puna, janca, rupa rupa y omagua. Ocho palabras, ocho regiones."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pídele",
+    "las alturas"
+   ],
+   "lines": [
+    "Chala: 0 a 500 m",
+    "Quechua: 2 300 a 3 500 m",
+    "Puna: 4 000 a 4 800 m",
+    "Omagua: 80 a 400 m"
+   ],
+   "say": "Luego pídele una tabla con la altura de cada una. La chala va de cero a quinientos metros. La quechua, de dos mil trescientos a tres mil quinientos."
+  },
+  {
+   "type": "list",
+   "badge": "EXAMEN",
+   "title": [
+    "Que te tome",
+    "examen"
+   ],
+   "items": [
+    "\"Dime una altura",
+    "y yo adivino\"",
+    "5 preguntas, una a una"
+   ],
+   "say": "El truco final: dile que te diga una altura y tú adivinas la región. Cinco preguntas, una por una."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "REGIONES"
+   ],
+   "say": "Comenta REGIONES y te paso el prompt. ¿Qué tema te cuesta memorizar?"
+  }
+ ]
+}
