@@ -1,0 +1,90 @@
+{
+ "id": "reel_148",
+ "titulo": "¿Cuánto pagas de verdad en cuotas? Calcúlalo gratis",
+ "descripcion": "ChatGPT gratis te dice cuánto pagas de más en cuotas: un televisor de S/ 1 200 en 12 cuotas de S/ 118 te cuesta S/ 1 416, S/ 216 de extra. ¿Compras en cuotas o al contado? Guárdalo para después 💳",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#finanzas",
+  "#ahorro",
+  "#peru"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "12 cuotas de S/ 118",
+    "= S/ 216 de más"
+   ],
+   "pill": "ChatGPT gratis",
+   "say": "Ese televisor de mil doscientos soles en doce cuotas te cuesta doscientos dieciséis soles de más. ChatGPT te lo calcula gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "este prompt"
+   ],
+   "lines": [
+    "\"TV de S/ 1 200 al contado",
+    "o 12 cuotas de S/ 118.",
+    "¿Cuánto pago en total",
+    "y cuánto es el extra?\""
+   ],
+   "say": "En ChatGPT escribe: televisor de mil doscientos al contado o doce cuotas de ciento dieciocho. ¿Cuánto pago en total y cuánto es el extra?"
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Lo que pagas",
+    "de verdad"
+   ],
+   "items": [
+    "12 × S/ 118 = S/ 1 416",
+    "1 416 − 1 200 = S/ 216",
+    "Pagas 18% más",
+    "Tu TV cuesta S/ 1 416"
+   ],
+   "say": "Resultado: doce por ciento dieciocho son mil cuatrocientos dieciséis. Menos mil doscientos, pagas doscientos dieciséis de más. Dieciocho por ciento extra."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pídele",
+    "un plan"
+   ],
+   "lines": [
+    "Ahorra S/ 100 al mes",
+    "En 12 meses: S/ 1 200",
+    "Lo compras al contado",
+    "y te quedan S/ 216"
+   ],
+   "say": "Ahora pídele un plan: si ahorras cien soles al mes, en doce meses lo compras al contado y te quedas con los doscientos dieciséis."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Antes de",
+    "firmar"
+   ],
+   "items": [
+    "Pregunta la TCEA",
+    "¿Hay cuotas sin intereses?",
+    "Revisa comisiones"
+   ],
+   "say": "Ojo: antes de firmar pregunta la TCEA, el costo real del crédito, y si hay cuotas sin intereses."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "CUOTAS"
+   ],
+   "say": "Comenta CUOTAS y te paso el prompt. ¿Tú compras en cuotas o al contado?"
+  }
+ ]
+}
