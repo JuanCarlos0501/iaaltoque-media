@@ -1,0 +1,11 @@
+Cinco boletas y el IGV separado en diez segundos. Le pedí lo mismo a ChatGPT y a Gemini.
+
+Mismo prompt en las dos: estas son cinco boletas con IGV. Saca el valor de venta y el IGV de dieciocho por ciento de cada una, en una tabla.
+
+Las dos dividen entre uno punto dieciocho. Ciento dieciocho son cien más dieciocho de IGV. Total: cuatrocientos sesenta con veinte, y setenta con veinte son de IGV.
+
+La diferencia: ChatGPT te da el archivo de Excel, con límite de archivos al día en el plan gratis. Gemini lo exporta a Hojas de cálculo, en tu Drive.
+
+Ojo: el IGV general es dieciocho por ciento, pero restaurantes y hoteles MYPE pagan diez punto cinco. Confírmalo en SUNAT.
+
+Comenta IGV y te paso el prompt. ¿Tú cuál usarías, ChatGPT o Gemini?

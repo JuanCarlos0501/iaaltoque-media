@@ -1,0 +1,90 @@
+{
+ "id": "reel_147",
+ "titulo": "¿ChatGPT o Gemini para sacar el IGV de tus boletas?",
+ "descripcion": "Mismas 5 boletas en ChatGPT y Gemini gratis: las dos separan el IGV de 18%: S/ 460.20 = S/ 390 + S/ 70.20 de IGV. ¿Tú cuál usarías para tu negocio? Guárdalo para después 🧾",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#igv",
+  "#negocio"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "El IGV de 5 boletas",
+    "en 10 segundos"
+   ],
+   "pill": "ChatGPT vs Gemini gratis",
+   "say": "Cinco boletas y el IGV separado en diez segundos. Le pedí lo mismo a ChatGPT y a Gemini."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Boletas con IGV: 118,",
+    "59, 236, 35.40 y 11.80.",
+    "Saca el valor de venta",
+    "y el IGV de 18%\""
+   ],
+   "say": "Mismo prompt en las dos: estas son cinco boletas con IGV. Saca el valor de venta y el IGV de dieciocho por ciento de cada una, en una tabla."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Las dos",
+    "lo logran"
+   ],
+   "items": [
+    "118 ÷ 1.18 = 100 + IGV 18",
+    "236 ÷ 1.18 = 200 + IGV 36",
+    "Total: S/ 460.20",
+    "Base S/ 390 + IGV S/ 70.20"
+   ],
+   "say": "Las dos dividen entre uno punto dieciocho. Ciento dieciocho son cien más dieciocho de IGV. Total: cuatrocientos sesenta con veinte, y setenta con veinte son de IGV."
+  },
+  {
+   "type": "list",
+   "badge": "DIFERENCIA",
+   "title": [
+    "Lo que cambia",
+    "en cada una"
+   ],
+   "items": [
+    "ChatGPT: archivo Excel",
+    "Límite de archivos al día",
+    "Gemini: a Hojas de cálculo",
+    "Se guarda en tu Drive"
+   ],
+   "say": "La diferencia: ChatGPT te da el archivo de Excel, con límite de archivos al día en el plan gratis. Gemini lo exporta a Hojas de cálculo, en tu Drive."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Revisa",
+    "la tasa"
+   ],
+   "items": [
+    "IGV general: 18%",
+    "Restaurantes MYPE: 10.5%",
+    "Confírmalo en SUNAT"
+   ],
+   "say": "Ojo: el IGV general es dieciocho por ciento, pero restaurantes y hoteles MYPE pagan diez punto cinco. Confírmalo en SUNAT."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "IGV"
+   ],
+   "say": "Comenta IGV y te paso el prompt. ¿Tú cuál usarías, ChatGPT o Gemini?"
+  }
+ ]
+}
