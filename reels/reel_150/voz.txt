@@ -1,0 +1,11 @@
+Treinta páginas de PDF convertidas en cinco ideas clave y diez preguntas de examen. ¿Quién lo hace mejor, ChatGPT o Gemini?
+
+Sube el mismo PDF a las dos y escribe: resume este PDF en cinco ideas clave, con la página de cada una, y hazme diez preguntas.
+
+Con un PDF de la Independencia, las dos dan cinco ideas con su página: mil ochocientos veintiuno, página cuatro; Ayacucho, página veintisiete. Más diez preguntas.
+
+La diferencia: ChatGPT gratis te deja subir tres archivos al día. Gemini gratis lee unas cincuenta páginas; con más, el resumen puede quedar incompleto.
+
+Ojo: revisa la página que te cita, pídele que solo use el PDF y si es muy largo, súbelo por partes.
+
+Comenta RESUMEN y te paso el prompt. ¿Tú con cuál estudias, ChatGPT o Gemini?

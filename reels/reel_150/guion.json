@@ -1,0 +1,90 @@
+{
+ "id": "reel_150",
+ "titulo": "¿ChatGPT o Gemini para resumir tu PDF?",
+ "descripcion": "Mismo PDF de 30 páginas y mismo prompt: las dos IA gratis te dan 5 ideas clave con su página y 10 preguntas de examen. ¿Tú con cuál estudias, ChatGPT o Gemini? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#estudiar",
+  "#pdf"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "30 páginas de PDF",
+    "= 5 ideas clave"
+   ],
+   "pill": "ChatGPT vs Gemini",
+   "say": "Treinta páginas de PDF convertidas en cinco ideas clave y diez preguntas de examen. ¿Quién lo hace mejor, ChatGPT o Gemini?"
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Mismo PDF,",
+    "mismo prompt"
+   ],
+   "lines": [
+    "\"Resume este PDF en",
+    "5 ideas clave, con la",
+    "página de cada una, y",
+    "hazme 10 preguntas\""
+   ],
+   "say": "Sube el mismo PDF a las dos y escribe: resume este PDF en cinco ideas clave, con la página de cada una, y hazme diez preguntas."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Las dos",
+    "te dan"
+   ],
+   "items": [
+    "1821 proclamación · p. 4",
+    "1824 Junín · p. 21",
+    "1824 Ayacucho · p. 27",
+    "10 preguntas de examen"
+   ],
+   "say": "Con un PDF de la Independencia, las dos dan cinco ideas con su página: mil ochocientos veintiuno, página cuatro; Ayacucho, página veintisiete. Más diez preguntas."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "La",
+    "diferencia"
+   ],
+   "lines": [
+    "ChatGPT: 3 archivos",
+    "al día en el plan gratis",
+    "Gemini: unas 50 páginas",
+    "en el plan gratis"
+   ],
+   "say": "La diferencia: ChatGPT gratis te deja subir tres archivos al día. Gemini gratis lee unas cincuenta páginas; con más, el resumen puede quedar incompleto."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Antes de",
+    "estudiar"
+   ],
+   "items": [
+    "Revisa la página citada",
+    "Pide: solo usa el PDF",
+    "PDF largo: por partes"
+   ],
+   "say": "Ojo: revisa la página que te cita, pídele que solo use el PDF y si es muy largo, súbelo por partes."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "RESUMEN"
+   ],
+   "say": "Comenta RESUMEN y te paso el prompt. ¿Tú con cuál estudias, ChatGPT o Gemini?"
+  }
+ ]
+}
