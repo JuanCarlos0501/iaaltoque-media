@@ -1,0 +1,90 @@
+{
+ "id": "reel_149",
+ "titulo": "Regla de tres en 10 segundos con ChatGPT gratis",
+ "descripcion": "ChatGPT gratis te explica la regla de tres paso a paso: si 3 kg cuestan S/ 33, 5 kg cuestan S/ 55; y 4 obreros en 12 días = 6 obreros en 8 días. ¿Cuál te cuesta más, directa o inversa? Guárdalo para después 📐",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#matematicas",
+  "#estudiar",
+  "#peru"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "3 kg = S/ 33",
+    "5 kg = S/ 55"
+   ],
+   "pill": "ChatGPT gratis",
+   "say": "Si tres kilos de pollo cuestan treinta y tres soles, cinco kilos cuestan cincuenta y cinco. ChatGPT te enseña la regla de tres gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "este prompt"
+   ],
+   "lines": [
+    "\"3 kg de pollo cuestan",
+    "S/ 33. ¿Cuánto cuestan",
+    "5 kg? Explícame la",
+    "regla de tres paso a paso\""
+   ],
+   "say": "En ChatGPT escribe: tres kilos de pollo cuestan treinta y tres soles. ¿Cuánto cuestan cinco? Explícame la regla de tres paso a paso."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Regla de tres",
+    "directa"
+   ],
+   "items": [
+    "3 kg → S/ 33",
+    "5 kg → x",
+    "x = 5 × 33 ÷ 3",
+    "x = 165 ÷ 3 = S/ 55"
+   ],
+   "say": "Resultado: cinco por treinta y tres son ciento sesenta y cinco. Entre tres, cincuenta y cinco soles. Y te explica cada paso."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Ahora",
+    "la inversa"
+   ],
+   "lines": [
+    "\"4 obreros: 12 días.",
+    "¿Y con 6 obreros?\"",
+    "4 × 12 = 48",
+    "48 ÷ 6 = 8 días"
+   ],
+   "say": "Ahora la inversa: cuatro obreros pintan una casa en doce días. ¿Y seis? Más obreros, menos días: cuatro por doce, cuarenta y ocho, entre seis, ocho días."
+  },
+  {
+   "type": "list",
+   "badge": "TRUCO",
+   "title": [
+    "Para que",
+    "se te quede"
+   ],
+   "items": [
+    "Pídele 5 ejercicios",
+    "Resuélvelos tú primero",
+    "Que te corrija uno a uno"
+   ],
+   "say": "Truco: pídele cinco ejercicios, resuélvelos tú primero y que te corrija uno por uno."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "REGLA"
+   ],
+   "say": "Comenta REGLA y te paso el prompt. ¿Cuál te cuesta más, la directa o la inversa?"
+  }
+ ]
+}

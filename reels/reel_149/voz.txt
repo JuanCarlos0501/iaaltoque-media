@@ -1,0 +1,11 @@
+Si tres kilos de pollo cuestan treinta y tres soles, cinco kilos cuestan cincuenta y cinco. ChatGPT te enseña la regla de tres gratis.
+
+En ChatGPT escribe: tres kilos de pollo cuestan treinta y tres soles. ¿Cuánto cuestan cinco? Explícame la regla de tres paso a paso.
+
+Resultado: cinco por treinta y tres son ciento sesenta y cinco. Entre tres, cincuenta y cinco soles. Y te explica cada paso.
+
+Ahora la inversa: cuatro obreros pintan una casa en doce días. ¿Y seis? Más obreros, menos días: cuatro por doce, cuarenta y ocho, entre seis, ocho días.
+
+Truco: pídele cinco ejercicios, resuélvelos tú primero y que te corrija uno por uno.
+
+Comenta REGLA y te paso el prompt. ¿Cuál te cuesta más, la directa o la inversa?
