@@ -1,0 +1,90 @@
+{
+ "id": "reel_151",
+ "titulo": "¿Ese regalo está más barato? Búscalo con una foto",
+ "descripcion": "Con Google Lens gratis le tomas una foto a un regalo y ves el mismo producto en otras tiendas con su precio. En el ejemplo: de S/ 129 a S/ 99, ahorras S/ 30. ¿Tú comparas precios antes de comprar? Guárdalo para después 🎁",
+ "hashtags": [
+  "#iaaltoque",
+  "#googlelens",
+  "#navidad",
+  "#ahorro",
+  "#peru"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Foto al regalo",
+    "= S/ 30 de ahorro"
+   ],
+   "pill": "Google Lens gratis",
+   "say": "Le tomas una foto a ese regalo y en segundos ves dónde venden lo mismo y a qué precio. Compras de último minuto con Google Lens, gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Abre",
+    "Google Lens"
+   ],
+   "lines": [
+    "App de Google: toca",
+    "el ícono de la cámara",
+    "Apunta al producto",
+    "y toca buscar"
+   ],
+   "say": "Abre la app de Google y toca el ícono de la cámara. Apunta al producto, o sube la foto de la tienda, y toca buscar."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Agrega",
+    "tu pregunta"
+   ],
+   "lines": [
+    "\"precio en soles\"",
+    "o \"más barato en Perú\"",
+    "Te muestra el mismo",
+    "producto en otras tiendas"
+   ],
+   "say": "Toca agregar a la búsqueda y escribe: precio en soles, o más barato en Perú. Te muestra el mismo producto en otras tiendas."
+  },
+  {
+   "type": "list",
+   "badge": "EJEMPLO",
+   "title": [
+    "Mismos audífonos,",
+    "3 precios"
+   ],
+   "items": [
+    "Tienda 1: S/ 129",
+    "Tienda 2: S/ 109",
+    "Tienda 3: S/ 99",
+    "Ahorras S/ 30"
+   ],
+   "say": "Por ejemplo, los mismos audífonos: ciento veintinueve en una tienda, ciento nueve en otra y noventa y nueve en la tercera. Ahorras treinta soles."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Antes de",
+    "pagar"
+   ],
+   "items": [
+    "Confirma el precio",
+    "Solo tiendas conocidas",
+    "Muy barato = sospecha"
+   ],
+   "say": "Ojo: el precio cambia, confírmalo en la tienda. Compra en tiendas conocidas, y si está demasiado barato, sospecha."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "PRECIO"
+   ],
+   "say": "Comenta PRECIO y te paso más trucos para ahorrar. ¿Tú comparas precios antes de comprar?"
+  }
+ ]
+}
