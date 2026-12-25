@@ -1,0 +1,89 @@
+{
+ "id": "reel_153",
+ "titulo": "¿ChatGPT o Gemini para tus ecuaciones?",
+ "descripcion": "Misma ecuación y mismo prompt en ChatGPT y Gemini gratis: las dos llegan a x = 5 con la comprobación. Para aprender, activa su modo de estudio. ¿Con cuál haces tu tarea? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#matematicas",
+  "#chatgpt",
+  "#gemini",
+  "#estudiar"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "3x + 7 = 22",
+    "x = 5 en 10 segundos"
+   ],
+   "pill": "ChatGPT vs Gemini",
+   "say": "Tres equis más siete igual a veintidós. Equis igual a cinco, paso a paso. ¿Quién te lo enseña mejor, ChatGPT o Gemini?"
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Resuelve 3x + 7 = 22",
+    "paso a paso, como a",
+    "un alumno de secundaria,",
+    "y dame 3 parecidos\""
+   ],
+   "say": "En las dos gratis escribe: resuelve tres equis más siete igual a veintidós paso a paso, como a un alumno de secundaria, y dame tres parecidos."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Las dos",
+    "te dan"
+   ],
+   "items": [
+    "3x = 22 − 7 = 15",
+    "x = 15 ÷ 3 = 5",
+    "Comprueba: 3·5 + 7 = 22",
+    "3 ejercicios parecidos"
+   ],
+   "say": "Las dos llegan igual: pasas el siete restando, tres equis igual a quince. Divides entre tres: equis igual a cinco. Y lo comprueban."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "La",
+    "diferencia"
+   ],
+   "lines": [
+    "ChatGPT: Estudiar y",
+    "aprender, te pregunta",
+    "Gemini: Aprendizaje",
+    "guiado, con imágenes"
+   ],
+   "say": "La diferencia es su modo de estudio, gratis. En ChatGPT, Estudiar y aprender te pregunta para que llegues tú. En Gemini, Aprendizaje guiado suma imágenes y videos."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Para",
+    "aprender"
+   ],
+   "items": [
+    "Primero inténtalo tú",
+    "No copies: entiende"
+   ],
+   "say": "Ojo: inténtalo primero tú y no copies. El examen lo das tú."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "MATE"
+   ],
+   "say": "Comenta MATE y te paso el prompt. ¿Con cuál haces la tarea?"
+  }
+ ]
+}
