@@ -1,0 +1,91 @@
+{
+ "id": "reel_152",
+ "titulo": "Ahorra S/ 2 756 en 2027 sin saber Excel",
+ "descripcion": "Con un prompt en ChatGPT gratis armas el reto de 52 semanas: S/ 2 la primera, S/ 104 la última y S/ 2 756 al final de 2027. ¿Tú te animas a ahorrar en 2027? Guárdalo para después 💰",
+ "hashtags": [
+  "#iaaltoque",
+  "#ahorro",
+  "#excel",
+  "#chatgpt",
+  "#peru"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "S/ 2 a la semana",
+    "= S/ 2 756 en 2027"
+   ],
+   "pill": "ChatGPT gratis",
+   "say": "Guardas dos soles y terminas el 2027 con dos mil setecientos cincuenta y seis. Es el reto de las 52 semanas, y la IA te arma la tabla."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Copia",
+    "este prompt"
+   ],
+   "lines": [
+    "\"Arma mi reto de 52",
+    "semanas: empiezo con S/ 2",
+    "y subo S/ 2 cada semana.",
+    "Tabla con semana,",
+    "depósito y acumulado\""
+   ],
+   "say": "En ChatGPT gratis escribe: arma mi reto de cincuenta y dos semanas, empiezo con dos soles y subo dos cada semana. Tabla con semana, depósito y acumulado."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tu tabla",
+    "del 2027"
+   ],
+   "items": [
+    "Semana 1: S/ 2",
+    "Semana 10: llevas S/ 110",
+    "Semana 26: llevas S/ 702",
+    "Semana 52: S/ 104",
+    "Total: S/ 2 756"
+   ],
+   "say": "En la semana diez ya llevas ciento diez soles. A mitad de año, setecientos dos. La última guardas ciento cuatro: total, dos mil setecientos cincuenta y seis."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pásala",
+    "a Excel"
+   ],
+   "lines": [
+    "Depósito: =A2*2",
+    "Acumulado: =SUMA($B$2:B2)",
+    "Copia la tabla y pega",
+    "en Excel o Hojas"
+   ],
+   "say": "Pídele las fórmulas: depósito, la semana por dos; acumulado, la suma hasta esa fila. Pégala en Excel o en Hojas de cálculo."
+  },
+  {
+   "type": "list",
+   "badge": "TRUCO",
+   "title": [
+    "Si diciembre",
+    "te asusta"
+   ],
+   "items": [
+    "Hazlo al revés:",
+    "de S/ 104 a S/ 2"
+   ],
+   "say": "Truco: las semanas más caras caen en Navidad. Hazlo al revés, de ciento cuatro a dos."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "AHORRO"
+   ],
+   "say": "Comenta AHORRO y te paso el prompt. ¿Te animas en 2027?"
+  }
+ ]
+}

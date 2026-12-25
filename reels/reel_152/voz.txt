@@ -1,0 +1,11 @@
+Guardas dos soles y terminas el 2027 con dos mil setecientos cincuenta y seis. Es el reto de las 52 semanas, y la IA te arma la tabla.
+
+En ChatGPT gratis escribe: arma mi reto de cincuenta y dos semanas, empiezo con dos soles y subo dos cada semana. Tabla con semana, depósito y acumulado.
+
+En la semana diez ya llevas ciento diez soles. A mitad de año, setecientos dos. La última guardas ciento cuatro: total, dos mil setecientos cincuenta y seis.
+
+Pídele las fórmulas: depósito, la semana por dos; acumulado, la suma hasta esa fila. Pégala en Excel o en Hojas de cálculo.
+
+Truco: las semanas más caras caen en Navidad. Hazlo al revés, de ciento cuatro a dos.
+
+Comenta AHORRO y te paso el prompt. ¿Te animas en 2027?
