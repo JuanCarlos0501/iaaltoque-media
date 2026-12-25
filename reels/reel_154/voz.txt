@@ -1,0 +1,11 @@
+Tu cliente te pide precio y en diez segundos le mandas una cotización en PDF, con IGV y total. Gratis, con Gemini.
+
+Escribe en Gemini: cotización de dos tortas a ciento veinte, cincuenta bocaditos a uno cincuenta y delivery a quince, sin IGV. Con subtotal, IGV y total.
+
+Te da la tabla: subtotal, trescientos treinta. IGV, cincuenta y nueve cuarenta. Total, trescientos ochenta y nueve con cuarenta.
+
+Luego pide: agrega mi nombre, validez de siete días y pásala a PDF. Te da el archivo y lo mandas por WhatsApp.
+
+Ojo: revisa cada suma. Si estás en el RUS, no cobras IGV aparte: confírmalo con tu contador.
+
+Comenta COTIZA y te paso el prompt. ¿Cómo haces tus cotizaciones?

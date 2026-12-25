@@ -1,0 +1,91 @@
+{
+ "id": "reel_154",
+ "titulo": "Tu cotización en 10 segundos con Gemini gratis",
+ "descripcion": "Con un prompt en Gemini gratis armas una cotización con subtotal, IGV y total, y la bajas en PDF. En el ejemplo: S/ 330 + IGV S/ 59.40 = S/ 389.40. ¿Tú cómo haces tus cotizaciones? Guárdalo para después 🧾",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#emprendedor",
+  "#trabajo",
+  "#peru"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Cotización lista",
+    "total S/ 389.40"
+   ],
+   "pill": "Gemini gratis",
+   "say": "Tu cliente te pide precio y en diez segundos le mandas una cotización en PDF, con IGV y total. Gratis, con Gemini."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Copia",
+    "este prompt"
+   ],
+   "lines": [
+    "\"Cotización: 2 tortas",
+    "a S/ 120, 50 bocaditos",
+    "a S/ 1.50, delivery S/ 15.",
+    "Precios sin IGV.",
+    "Subtotal, IGV y total\""
+   ],
+   "say": "Escribe en Gemini: cotización de dos tortas a ciento veinte, cincuenta bocaditos a uno cincuenta y delivery a quince, sin IGV. Con subtotal, IGV y total."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tu",
+    "cotización"
+   ],
+   "items": [
+    "Tortas + bocaditos: S/ 315",
+    "Subtotal: S/ 330",
+    "IGV 18%: S/ 59.40",
+    "Total: S/ 389.40"
+   ],
+   "say": "Te da la tabla: subtotal, trescientos treinta. IGV, cincuenta y nueve cuarenta. Total, trescientos ochenta y nueve con cuarenta."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pásala",
+    "a PDF"
+   ],
+   "lines": [
+    "\"Agrega mi nombre,",
+    "validez de 7 días",
+    "y pásala a PDF\"",
+    "Envíala por WhatsApp"
+   ],
+   "say": "Luego pide: agrega mi nombre, validez de siete días y pásala a PDF. Te da el archivo y lo mandas por WhatsApp."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Antes de",
+    "enviar"
+   ],
+   "items": [
+    "Revisa cada suma",
+    "¿Estás en el RUS?",
+    "Confirma con tu contador"
+   ],
+   "say": "Ojo: revisa cada suma. Si estás en el RUS, no cobras IGV aparte: confírmalo con tu contador."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "COTIZA"
+   ],
+   "say": "Comenta COTIZA y te paso el prompt. ¿Cómo haces tus cotizaciones?"
+  }
+ ]
+}
