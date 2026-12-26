@@ -1,0 +1,24 @@
+{
+ "id": "reel_157",
+ "titulo": "Rodea tu tarea en la pantalla y te la explica",
+ "descripcion": "Con Rodea para buscar de Google, gratis en Android, rodeas un ejercicio y te lo explica paso a paso: el 15% de 240 es 36. En iPhone, desde la app de Google o Chrome. ¿Tu celular ya lo tiene? Guárdalo para después ✍️",
+ "hashtags": ["#iaaltoque", "#google", "#estudiar", "#android", "#trucos"],
+ "scenes": [
+  {"type": "hook", "title": ["Rodeas el ejercicio", "y te lo explica"], "pill": "Gratis en Android",
+   "say": "Tienes un ejercicio en el PDF de tu clase, lo rodeas con el dedo y Google te lo explica paso a paso. Sin copiar nada."},
+  {"type": "step", "n": 1, "title": ["Mantén", "presionado"],
+   "lines": ["El botón de inicio", "o la barra de abajo", "Se activa", "Rodea para buscar"],
+   "say": "En Android, mantén presionado el botón de inicio o la barra de navegación de abajo. Se activa Rodea para buscar, gratis."},
+  {"type": "step", "n": 2, "title": ["Rodea", "el ejercicio"],
+   "lines": ["\"El 15% de 240\"", "Escribe abajo:", "\"explícamelo", "paso a paso\""],
+   "say": "Rodea el ejercicio: el quince por ciento de doscientos cuarenta. Abajo escribe: explícamelo paso a paso."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Te lo", "explica"],
+   "items": ["15% = 15 ÷ 100 = 0.15", "0.15 × 240 = 36", "Respuesta: 36"],
+   "say": "Te responde: quince por ciento es quince entre cien, cero punto quince. Cero punto quince por doscientos cuarenta, treinta y seis. Respuesta: treinta y seis."},
+  {"type": "list", "badge": "OJO", "title": ["¿Tienes", "iPhone?"],
+   "items": ["App de Google o Chrome", "Toca el ícono de Lens", "Intenta tú primero"],
+   "say": "¿Tienes iPhone? Úsalo desde la app de Google o desde Chrome, con el ícono de Lens. Y ojo: intenta tú primero y revisa el resultado."},
+  {"type": "cta", "title": ["Comenta", "RODEA"],
+   "say": "Comenta RODEA y te paso los pasos. ¿Tu celular ya lo tiene?"}
+ ]
+}
