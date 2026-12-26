@@ -1,0 +1,11 @@
+Tu ficha de lectura del plan lector, lista en diez segundos: autor, año, personajes y tema. Gratis, con ChatGPT.
+
+Escribe en ChatGPT: ficha de lectura de Los ríos profundos, con autor, año, lugar, personajes y tema, en una tabla.
+
+Te da la tabla: autor, José María Arguedas. Año, mil novecientos cincuenta y ocho. Lugar, Abancay. Protagonista, Ernesto, de catorce años. Tema, el mundo andino.
+
+Luego pide: hazme cinco preguntas de comprensión y corrígeme una por una. Así llegas listo al control de lectura.
+
+Ojo: la ficha no reemplaza leer el libro. Revisa los datos con tu edición y escríbela con tus palabras.
+
+Comenta FICHA y te paso el prompt. ¿Qué libro te dejaron para leer?

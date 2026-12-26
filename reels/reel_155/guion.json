@@ -1,0 +1,24 @@
+{
+ "id": "reel_155",
+ "titulo": "Tu ficha de lectura en 10 segundos con IA",
+ "descripcion": "Con un prompt en ChatGPT gratis sacas la ficha de lectura del plan lector: autor, año, lugar, personajes y tema, y luego 5 preguntas de práctica. ¿Qué libro te toca leer? Guárdalo para después 📚",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#estudiar", "#planlector", "#peru"],
+ "scenes": [
+  {"type": "hook", "title": ["Ficha de lectura", "lista en 10 s"], "pill": "ChatGPT gratis",
+   "say": "Tu ficha de lectura del plan lector, lista en diez segundos: autor, año, personajes y tema. Gratis, con ChatGPT."},
+  {"type": "step", "n": 1, "title": ["Copia", "este prompt"],
+   "lines": ["\"Ficha de lectura de", "Los ríos profundos:", "autor, año, lugar,", "personajes y tema.", "En una tabla\""],
+   "say": "Escribe en ChatGPT: ficha de lectura de Los ríos profundos, con autor, año, lugar, personajes y tema, en una tabla."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Tu", "ficha"],
+   "items": ["Autor: J. M. Arguedas", "Año: 1958", "Lugar: Abancay", "Ernesto, 14 años", "Tema: el mundo andino"],
+   "say": "Te da la tabla: autor, José María Arguedas. Año, mil novecientos cincuenta y ocho. Lugar, Abancay. Protagonista, Ernesto, de catorce años. Tema, el mundo andino."},
+  {"type": "step", "n": 2, "title": ["Ahora", "practica"],
+   "lines": ["\"Hazme 5 preguntas", "de comprensión", "y corrígeme", "una por una\""],
+   "say": "Luego pide: hazme cinco preguntas de comprensión y corrígeme una por una. Así llegas listo al control de lectura."},
+  {"type": "list", "badge": "OJO", "title": ["Antes de", "entregar"],
+   "items": ["Lee el libro igual", "Revisa con tu edición", "Escríbela con tus palabras"],
+   "say": "Ojo: la ficha no reemplaza leer el libro. Revisa los datos con tu edición y escríbela con tus palabras."},
+  {"type": "cta", "title": ["Comenta", "FICHA"],
+   "say": "Comenta FICHA y te paso el prompt. ¿Qué libro te dejaron para leer?"}
+ ]
+}
