@@ -1,0 +1,21 @@
+{
+ "id": "reel_156",
+ "titulo": "¿ChatGPT o Gemini para hacer un BUSCARV?",
+ "descripcion": "Mismo prompt en ChatGPT y Gemini gratis: las dos dan =BUSCARV(E2;A:C;3;FALSO) y escribes un código para ver su precio. ¿Tú usas Excel o Google Sheets? Guárdalo para después 📊",
+ "hashtags": ["#iaaltoque", "#excel", "#chatgpt", "#gemini", "#trabajo"],
+ "scenes": [
+  {"type": "hook", "title": ["BUSCARV listo", "sin saber Excel"], "pill": "ChatGPT vs Gemini",
+   "say": "Escribes un código y Excel te da el precio solo. Le pedí el BUSCARV a ChatGPT y a Gemini gratis. ¿Cuál lo hizo mejor?"},
+  {"type": "step", "n": 1, "title": ["El mismo", "prompt"],
+   "lines": ["\"Productos en A,", "precios en C.", "Escribo el código en E2", "y quiero el precio en F2.", "Dame la fórmula\""],
+   "say": "El mismo prompt en las dos: mis productos están en la columna A y los precios en la C. Escribo el código en E2 y quiero el precio en F2. Dame la fórmula."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Las dos", "responden"],
+   "items": ["=BUSCARV(E2;A:C;3;FALSO)", "3 = tercera columna", "FALSO = código exacto", "Código P-07: S/ 45"],
+   "say": "Las dos dan la misma fórmula: BUSCARV de E2, de A a C, columna tres, FALSO. El tres es la tercera columna y FALSO busca el código exacto. Escribo P siete y sale cuarenta y cinco soles."},
+  {"type": "list", "badge": "DIFERENCIA", "title": ["¿Cuál", "conviene?"],
+   "items": ["ChatGPT: te arma el Excel", "Gemini: lo pasa a Hojas", "¿Error? Cambia ; por ,"],
+   "say": "La diferencia: ChatGPT te arma el archivo de Excel y Gemini lo pasa a Hojas de cálculo de Google. Si te sale error, cambia el punto y coma por coma: depende de tu Excel."},
+  {"type": "cta", "title": ["Comenta", "BUSCARV"],
+   "say": "Comenta BUSCARV y te paso el prompt. ¿Tú usas Excel o Google Sheets?"}
+ ]
+}

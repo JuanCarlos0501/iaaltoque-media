@@ -1,0 +1,9 @@
+Escribes un código y Excel te da el precio solo. Le pedí el BUSCARV a ChatGPT y a Gemini gratis. ¿Cuál lo hizo mejor?
+
+El mismo prompt en las dos: mis productos están en la columna A y los precios en la C. Escribo el código en E2 y quiero el precio en F2. Dame la fórmula.
+
+Las dos dan la misma fórmula: BUSCARV de E2, de A a C, columna tres, FALSO. El tres es la tercera columna y FALSO busca el código exacto. Escribo P siete y sale cuarenta y cinco soles.
+
+La diferencia: ChatGPT te arma el archivo de Excel y Gemini lo pasa a Hojas de cálculo de Google. Si te sale error, cambia el punto y coma por coma: depende de tu Excel.
+
+Comenta BUSCARV y te paso el prompt. ¿Tú usas Excel o Google Sheets?
