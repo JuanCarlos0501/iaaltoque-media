@@ -1,0 +1,24 @@
+{
+ "id": "reel_159",
+ "titulo": "¿ChatGPT o Gemini para tu sueldo neto?",
+ "descripcion": "Mismo prompt en ChatGPT y Gemini gratis: sueldo de S/ 2 000 con ONP 13% = S/ 260 de descuento, te llegan S/ 1 740. Compara siempre con tu boleta. ¿Tú estás en ONP o en AFP? Guárdalo para después 💸",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#gemini", "#peru", "#trabajo"],
+ "scenes": [
+  {"type": "hook", "title": ["Ganas S/ 2 000.", "¿Cuánto te llega?"], "pill": "ChatGPT vs Gemini",
+   "say": "Ganas dos mil soles, pero no te llegan dos mil. Le pregunté a ChatGPT y a Gemini cuánto te llega de verdad."},
+  {"type": "step", "n": 1, "title": ["Mismo prompt", "en las dos"],
+   "lines": ["\"Mi sueldo: S/ 2 000,", "estoy en la ONP.", "¿Cuánto me llega", "al mes? Paso a paso\""],
+   "say": "Mismo prompt en las dos, gratis: mi sueldo es de dos mil soles y estoy en la ONP. ¿Cuánto me llega al mes? Paso a paso."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Las dos", "coinciden"],
+   "items": ["ONP 13% = S/ 260", "Te llegan S/ 1 740", "Sin renta: no pasas 7 UIT"],
+   "say": "Las dos coinciden: la ONP descuenta el trece por ciento, doscientos sesenta soles. Te llegan mil setecientos cuarenta. Y no pagas renta, porque al año no pasas las siete UIT."},
+  {"type": "list", "badge": "DIFERENCIA", "title": ["¿Cuál", "conviene?"],
+   "items": ["ChatGPT: te arma el Excel", "Gemini: lo pasa a Hojas", "EsSalud: lo paga tu jefe"],
+   "say": "La diferencia: ChatGPT te arma la tabla en un archivo Excel, y Gemini la pasa a Hojas de cálculo de Google. El EsSalud lo paga tu empleador, no sale de tu sueldo."},
+  {"type": "list", "badge": "OJO", "title": ["¿Estás", "en AFP?"],
+   "items": ["El descuento cambia", "Dile cuál es tu AFP", "Compara con tu boleta"],
+   "say": "Ojo: si estás en una AFP, el descuento cambia según tu AFP, así que díselo. Y compara siempre con tu boleta de pago."},
+  {"type": "cta", "title": ["Comenta", "SUELDO"],
+   "say": "Comenta SUELDO y te paso el prompt. ¿Tú estás en ONP o en AFP?"}
+ ]
+}
