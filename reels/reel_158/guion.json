@@ -1,0 +1,24 @@
+{
+ "id": "reel_158",
+ "titulo": "Calcula 50 edades en Excel sin saber Excel",
+ "descripcion": "Con una fórmula que te da Gemini gratis, Excel calcula la edad de 50 personas en 1 segundo y se actualiza sola cada día. ¿Qué fórmula quieres que te enseñe? Guárdalo para después ✍️",
+ "hashtags": ["#iaaltoque", "#excel", "#gemini", "#trabajo", "#trucos"],
+ "scenes": [
+  {"type": "hook", "title": ["50 edades", "en 1 segundo"], "pill": "Excel + Gemini gratis",
+   "say": "Cincuenta fechas de nacimiento y la edad de cada uno en un segundo. Sin saber fórmulas."},
+  {"type": "step", "n": 1, "title": ["Pídelo", "así"],
+   "lines": ["\"Nacimiento en B.", "Dame la edad", "de hoy en C,", "en años cumplidos\""],
+   "say": "Abre Gemini gratis y escribe: tengo las fechas de nacimiento en la columna B. Dame una fórmula para poner la edad de hoy en la columna C, en años cumplidos."},
+  {"type": "step", "n": 2, "title": ["Te da la", "fórmula"],
+   "lines": ["=SIFECHA(B2;HOY();\"Y\")", "Pégala en C2", "Y = años"],
+   "say": "Te da: igual SIFECHA, B2, HOY, y la letra Y entre comillas, que significa años. Pégala en la celda C2."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Arrástrala", "hasta C51"],
+   "items": ["15/03/1998: 28 años", "02/01/2010: 16 años", "50 edades listas"],
+   "say": "Arrastra la esquina hasta C51. Nacido el quince de marzo de 1998: veintiocho años. El dos de enero de 2010: dieciséis, porque aún no cumple. Cincuenta edades listas."},
+  {"type": "list", "badge": "OJO", "title": ["Si da", "error"],
+   "items": ["Cambia ; por ,", "B con formato de fecha", "Se actualiza sola"],
+   "say": "Ojo: si sale error, cambia el punto y coma por coma, según tu Excel, y revisa que la columna B tenga formato de fecha. Y se actualiza sola cada día."},
+  {"type": "cta", "title": ["Comenta", "EXCEL"],
+   "say": "Comenta EXCEL y te paso el prompt. ¿Qué fórmula quieres que te enseñe?"}
+ ]
+}
