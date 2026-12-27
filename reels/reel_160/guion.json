@@ -1,0 +1,24 @@
+{
+ "id": "reel_160",
+ "titulo": "Tu línea de tiempo de Historia en 10 segundos",
+ "descripcion": "Con ChatGPT gratis armas la línea de tiempo de la Guerra del Pacífico: 1879 Angamos, 1880 Arica, 1881 Lima, 1883 Ancón, y luego te toma examen. ¿De qué tema hago la siguiente? Guárdalo para después 📚",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#estudiar", "#historia", "#peru"],
+ "scenes": [
+  {"type": "hook", "title": ["Tu línea de tiempo", "en 10 segundos"], "pill": "Gratis con ChatGPT",
+   "say": "Tu línea de tiempo de la Guerra del Pacífico en diez segundos, sin copiar de cinco libros."},
+  {"type": "step", "n": 1, "title": ["Escribe", "esto"],
+   "lines": ["\"Línea de tiempo de", "la Guerra del Pacífico,", "5 fechas clave,", "tabla: fecha y hecho\""],
+   "say": "En ChatGPT gratis escribe: hazme una línea de tiempo de la Guerra del Pacífico con cinco fechas clave, en una tabla con fecha y qué pasó."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Tus 5", "fechas"],
+   "items": ["5 abr 1879: empieza", "8 oct 1879: Angamos", "7 jun 1880: Arica", "17 ene 1881: Lima", "20 oct 1883: Ancón"],
+   "say": "Te da: cinco de abril de 1879, empieza la guerra. Ocho de octubre, Angamos, muere Grau. Siete de junio de 1880, Arica, muere Bolognesi. Diecisiete de enero de 1881, ocupan Lima. Y veinte de octubre de 1883, el Tratado de Ancón."},
+  {"type": "step", "n": 2, "title": ["Que te", "tome examen"],
+   "lines": ["\"Dime un hecho", "y yo adivino", "la fecha.", "5 preguntas\""],
+   "say": "Luego escribe: dime un hecho y yo adivino la fecha, cinco preguntas. Y memorizas jugando."},
+  {"type": "list", "badge": "OJO", "title": ["Revisa", "siempre"],
+   "items": ["Compara con tu libro", "Dibújala tú", "Sirve para cualquier tema"],
+   "say": "Ojo: compara las fechas con tu libro o tu profe, y dibuja tú la línea en el cuaderno. Sirve para cualquier tema."},
+  {"type": "cta", "title": ["Comenta", "HISTORIA"],
+   "say": "Comenta HISTORIA y te paso el prompt. ¿De qué tema hago la siguiente?"}
+ ]
+}
