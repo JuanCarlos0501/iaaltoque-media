@@ -1,0 +1,11 @@
+Entiende física sin memorizar fórmulas. Un bus, trescientos kilómetros, y en diez segundos ya lo entiendes.
+
+En Gemini gratis elige Aprendizaje guiado y escribe: explícame la velocidad con un bus que recorre trescientos kilómetros en cinco horas, paso a paso.
+
+Te explica: velocidad es distancia entre tiempo. Trescientos entre cinco, sesenta kilómetros por hora. En dos horas avanza sesenta por dos, ciento veinte kilómetros. ¿Y cuatrocientos veinte? Siete horas.
+
+Luego escribe: dame tres ejercicios parecidos y corrígeme uno por uno. Primero lo intentas tú.
+
+Sirve para fuerza, densidad o lo que te toque. Pide siempre un ejemplo de tu vida y revisa con tu libro.
+
+Comenta FÍSICA y te paso el prompt. ¿Qué tema de física te cuesta más?

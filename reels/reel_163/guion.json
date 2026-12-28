@@ -1,0 +1,24 @@
+{
+ "id": "reel_163",
+ "titulo": "Entiende Física sin memorizar fórmulas",
+ "descripcion": "Con Gemini gratis y Aprendizaje guiado: un bus hace 300 km en 5 h, v = d ÷ t = 60 km/h, y luego te corrige 3 ejercicios. ¿Qué tema de Física te cuesta más? Guárdalo para después 📚",
+ "hashtags": ["#iaaltoque", "#gemini", "#estudiar", "#fisica", "#tareas"],
+ "scenes": [
+  {"type": "hook", "title": ["Física sin", "memorizar fórmulas"], "pill": "Gratis con Gemini",
+   "say": "Entiende física sin memorizar fórmulas. Un bus, trescientos kilómetros, y en diez segundos ya lo entiendes."},
+  {"type": "step", "n": 1, "title": ["Escribe", "esto"],
+   "lines": ["\"Explícame velocidad", "con un bus que hace", "300 km en 5 horas.", "Paso a paso\""],
+   "say": "En Gemini gratis elige Aprendizaje guiado y escribe: explícame la velocidad con un bus que recorre trescientos kilómetros en cinco horas, paso a paso."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Lo entiendes", "así"],
+   "items": ["v = d ÷ t", "300 ÷ 5 = 60 km/h", "En 2 h: 120 km", "420 km ÷ 60 = 7 h"],
+   "say": "Te explica: velocidad es distancia entre tiempo. Trescientos entre cinco, sesenta kilómetros por hora. En dos horas avanza sesenta por dos, ciento veinte kilómetros. ¿Y cuatrocientos veinte? Siete horas."},
+  {"type": "step", "n": 2, "title": ["Que te", "pregunte"],
+   "lines": ["\"Dame 3 ejercicios", "parecidos y", "corrígeme uno", "por uno\""],
+   "say": "Luego escribe: dame tres ejercicios parecidos y corrígeme uno por uno. Primero lo intentas tú."},
+  {"type": "list", "badge": "OJO", "title": ["Sirve para", "todo"],
+   "items": ["Fuerza, densidad, MRUV", "Un ejemplo de tu vida", "Revisa con tu libro"],
+   "say": "Sirve para fuerza, densidad o lo que te toque. Pide siempre un ejemplo de tu vida y revisa con tu libro."},
+  {"type": "cta", "title": ["Comenta", "FÍSICA"],
+   "say": "Comenta FÍSICA y te paso el prompt. ¿Qué tema de física te cuesta más?"}
+ ]
+}
