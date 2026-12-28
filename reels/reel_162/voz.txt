@@ -1,0 +1,11 @@
+Cena de Año Nuevo entre seis, y solo dos pagaron. Le pregunté a ChatGPT y a Gemini quién le paga a quién.
+
+Mismo prompt en las dos, gratis: la cena costó doscientos diez soles y somos seis. Ana pagó cien y yo ciento diez. ¿Quién le paga a quién?
+
+Las dos coinciden: doscientos diez entre seis, treinta y cinco cada uno. Ana recibe sesenta y cinco, tú setenta y cinco, y los otros cuatro ponen treinta y cinco cada uno.
+
+La diferencia: ChatGPT te arma la tabla y el mensaje para el grupo de WhatsApp, y Gemini exporta la tabla a Hojas de cálculo de Google con un toque.
+
+Ojo: revisa que el total cuadre y anota quién ya te yapeó. Sirve también para viajes y regalos en grupo.
+
+Comenta CUENTA y te paso el prompt. ¿Tú eres el que siempre paga primero?

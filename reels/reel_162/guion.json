@@ -1,0 +1,24 @@
+{
+ "id": "reel_162",
+ "titulo": "¿ChatGPT o Gemini para dividir la cuenta?",
+ "descripcion": "Mismo prompt en ChatGPT y Gemini gratis: cena de Año Nuevo de S/ 210 entre 6 = S/ 35 cada uno; Ana recibe S/ 65 y tú S/ 75. ¿Tú eres el que siempre paga primero? Guárdalo para después 🎉",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#gemini", "#añonuevo", "#peru"],
+ "scenes": [
+  {"type": "hook", "title": ["Cena de Año Nuevo:", "¿quién paga a quién?"], "pill": "ChatGPT vs Gemini",
+   "say": "Cena de Año Nuevo entre seis, y solo dos pagaron. Le pregunté a ChatGPT y a Gemini quién le paga a quién."},
+  {"type": "step", "n": 1, "title": ["Mismo prompt", "en las dos"],
+   "lines": ["\"La cena: S/ 210,", "somos 6. Ana pagó", "S/ 100 y yo S/ 110.", "¿Quién paga a quién?\""],
+   "say": "Mismo prompt en las dos, gratis: la cena costó doscientos diez soles y somos seis. Ana pagó cien y yo ciento diez. ¿Quién le paga a quién?"},
+  {"type": "list", "badge": "RESULTADO", "title": ["Las dos", "coinciden"],
+   "items": ["210 ÷ 6 = S/ 35 c/u", "Ana recibe S/ 65", "Tú recibes S/ 75", "Los otros 4: S/ 35"],
+   "say": "Las dos coinciden: doscientos diez entre seis, treinta y cinco cada uno. Ana recibe sesenta y cinco, tú setenta y cinco, y los otros cuatro ponen treinta y cinco cada uno."},
+  {"type": "list", "badge": "DIFERENCIA", "title": ["¿Cuál", "conviene?"],
+   "items": ["ChatGPT: tabla + mensaje", "Gemini: la pasa a Hojas", "Las dos: gratis"],
+   "say": "La diferencia: ChatGPT te arma la tabla y el mensaje para el grupo de WhatsApp, y Gemini exporta la tabla a Hojas de cálculo de Google con un toque."},
+  {"type": "list", "badge": "OJO", "title": ["Revisa", "la suma"],
+   "items": ["Que cuadre el total", "Anota quién ya yapeó", "Sirve para viajes"],
+   "say": "Ojo: revisa que el total cuadre y anota quién ya te yapeó. Sirve también para viajes y regalos en grupo."},
+  {"type": "cta", "title": ["Comenta", "CUENTA"],
+   "say": "Comenta CUENTA y te paso el prompt. ¿Tú eres el que siempre paga primero?"}
+ ]
+}
