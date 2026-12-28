@@ -1,0 +1,21 @@
+{
+ "id": "reel_161",
+ "titulo": "Calcula tus horas extra en 10 segundos",
+ "descripcion": "Con ChatGPT gratis: sueldo de S/ 1 800, la hora vale S/ 7.50 y 2 horas extra al 25% dan S/ 18.75. Desde la tercera hora es 35%. Compara con tu boleta. ¿Cuántas horas extra hiciste este mes? Guárdalo para después 💼",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#trabajo", "#peru", "#horasextra"],
+ "scenes": [
+  {"type": "hook", "title": ["2 horas extra =", "S/ 18.75 más"], "pill": "Gratis con ChatGPT",
+   "say": "¿Te quedaste dos horas más en el trabajo? Mira cuánto te deben pagar, sin calculadora y en diez segundos."},
+  {"type": "step", "n": 1, "title": ["Escribe", "esto"],
+   "lines": ["\"Gano S/ 1 800,", "jornada de 8 horas.", "Hice 2 horas extra.", "¿Cuánto me pagan?\""],
+   "say": "En ChatGPT gratis escribe: gano mil ochocientos soles, mi jornada es de ocho horas e hice dos horas extra. ¿Cuánto me deben pagar? Paso a paso."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Tu pago", "extra"],
+   "items": ["1 800 ÷ 240 = S/ 7.50", "+25% = S/ 9.38 la hora", "2 horas = S/ 18.75"],
+   "say": "Te da: tu hora vale mil ochocientos entre doscientos cuarenta, siete cincuenta. Las dos primeras horas extra llevan veinticinco por ciento más: nueve treinta y ocho cada una. Total, dieciocho soles con setenta y cinco."},
+  {"type": "list", "badge": "OJO", "title": ["Desde la", "tercera hora"],
+   "items": ["3.ª hora: +35%", "= S/ 10.13 la hora", "Compara con tu boleta"],
+   "say": "Ojo: desde la tercera hora el extra sube a treinta y cinco por ciento, diez trece la hora. Compara siempre con tu boleta, y si no te pagan, consulta a la Sunafil."},
+  {"type": "cta", "title": ["Comenta", "EXTRA"],
+   "say": "Comenta EXTRA y te paso el prompt. ¿Cuántas horas extra hiciste este mes?"}
+ ]
+}
