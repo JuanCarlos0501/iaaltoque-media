@@ -1,0 +1,89 @@
+{
+ "id": "reel_164",
+ "titulo": "Pitágoras en 10 segundos con ChatGPT gratis",
+ "descripcion": "Escalera de 5 m a 3 m de la pared: 25 − 9 = 16, raíz de 16 = 4 m. ChatGPT gratis te lo explica paso a paso y te corrige 3 problemas. ¿Qué tema de mate te cuesta más? Guárdalo para después 📐",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#estudiar",
+  "#matematicas",
+  "#tareas"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Pitágoras en",
+    "10 segundos"
+   ],
+   "pill": "Gratis con ChatGPT",
+   "say": "Una escalera de cinco metros, a tres metros de la pared. ¿A qué altura llega? A cuatro metros. En diez segundos entiendes por qué."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "esto"
+   ],
+   "lines": [
+    "\"Una escalera de 5 m",
+    "está a 3 m de la pared.",
+    "¿A qué altura llega?",
+    "Paso a paso\""
+   ],
+   "say": "En ChatGPT gratis escribe: una escalera de cinco metros está a tres metros de la pared, ¿a qué altura llega? Explícamelo paso a paso."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Lo entiendes",
+    "así"
+   ],
+   "items": [
+    "a² + b² = c²",
+    "5² − 3² = 25 − 9 = 16",
+    "Raíz de 16 = 4 m"
+   ],
+   "say": "Te explica: cateto al cuadrado más cateto al cuadrado es igual a la hipotenusa al cuadrado. Cinco al cuadrado, veinticinco, menos tres al cuadrado, nueve: dieciséis. Raíz de dieciséis, cuatro metros."
+  },
+  {
+   "type": "list",
+   "badge": "EN TU CASA",
+   "title": [
+    "Otro",
+    "ejemplo"
+   ],
+   "items": [
+    "Terreno de 6 m por 8 m",
+    "36 + 64 = 100",
+    "Diagonal: 10 m"
+   ],
+   "say": "¿Y la diagonal de un terreno de seis por ocho? Treinta y seis más sesenta y cuatro, cien. Raíz de cien: diez metros."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Que te",
+    "pregunte"
+   ],
+   "lines": [
+    "\"Dame 3 problemas",
+    "parecidos y",
+    "corrígeme uno",
+    "por uno\""
+   ],
+   "say": "Luego escribe: dame tres problemas parecidos y corrígeme uno por uno. Inténtalo tú primero."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "PITÁGORAS"
+   ],
+   "say": "Comenta PITÁGORAS y te paso el prompt. ¿Qué tema de mate te cuesta más?"
+  }
+ ]
+}

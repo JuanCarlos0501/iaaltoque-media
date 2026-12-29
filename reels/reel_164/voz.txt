@@ -1,0 +1,11 @@
+Una escalera de cinco metros, a tres metros de la pared. ¿A qué altura llega? A cuatro metros. En diez segundos entiendes por qué.
+
+En ChatGPT gratis escribe: una escalera de cinco metros está a tres metros de la pared, ¿a qué altura llega? Explícamelo paso a paso.
+
+Te explica: cateto al cuadrado más cateto al cuadrado es igual a la hipotenusa al cuadrado. Cinco al cuadrado, veinticinco, menos tres al cuadrado, nueve: dieciséis. Raíz de dieciséis, cuatro metros.
+
+¿Y la diagonal de un terreno de seis por ocho? Treinta y seis más sesenta y cuatro, cien. Raíz de cien: diez metros.
+
+Luego escribe: dame tres problemas parecidos y corrígeme uno por uno. Inténtalo tú primero.
+
+Comenta PITÁGORAS y te paso el prompt. ¿Qué tema de mate te cuesta más?
