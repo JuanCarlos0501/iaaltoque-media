@@ -1,0 +1,11 @@
+Hidrógeno más oxígeno da agua. ¿Pero cuántos de cada uno? Dos, uno y dos. Así balanceas química sin adivinar.
+
+En Gemini gratis escribe: balancea H dos más O dos, da H dos O, paso a paso, y cuenta los átomos de cada lado.
+
+Te responde: dos H dos más O dos da dos H dos O. A la izquierda, cuatro hidrógenos y dos oxígenos. A la derecha, igual. Está balanceada.
+
+Con el metano: CH cuatro más dos O dos da CO dos más dos H dos O. Un carbono, cuatro hidrógenos y cuatro oxígenos a cada lado.
+
+Luego pide: dame tres ecuaciones para practicar y corrígeme una por una. Cuenta tú los átomos para comprobar.
+
+Comenta QUÍMICA y te paso el prompt. ¿Qué curso vas a reforzar en el verano?

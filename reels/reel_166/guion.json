@@ -1,0 +1,24 @@
+{
+ "id": "reel_166",
+ "titulo": "Balancea ecuaciones químicas con Gemini gratis",
+ "descripcion": "Gemini gratis balancea paso a paso: 2H2 + O2 = 2H2O, 4 H y 2 O de cada lado, y luego te corrige 3 para practicar. ¿Qué curso vas a reforzar en el verano? Guárdalo para después 🧪",
+ "hashtags": ["#iaaltoque", "#gemini", "#estudiar", "#quimica", "#tareas"],
+ "scenes": [
+  {"type": "hook", "title": ["Química sin", "adivinar números"], "pill": "Gratis con Gemini",
+   "say": "Hidrógeno más oxígeno da agua. ¿Pero cuántos de cada uno? Dos, uno y dos. Así balanceas química sin adivinar."},
+  {"type": "step", "n": 1, "title": ["Escribe", "esto"],
+   "lines": ["\"Balancea H2 + O2 da H2O", "paso a paso y cuenta", "los átomos de cada", "lado\""],
+   "say": "En Gemini gratis escribe: balancea H dos más O dos, da H dos O, paso a paso, y cuenta los átomos de cada lado."},
+  {"type": "list", "badge": "RESULTADO", "title": ["Queda", "balanceada"],
+   "items": ["2H2 + O2 = 2H2O", "Izquierda: 4 H y 2 O", "Derecha: 4 H y 2 O"],
+   "say": "Te responde: dos H dos más O dos da dos H dos O. A la izquierda, cuatro hidrógenos y dos oxígenos. A la derecha, igual. Está balanceada."},
+  {"type": "list", "badge": "OTRO", "title": ["Con el", "metano"],
+   "items": ["CH4 + 2O2 = CO2 + 2H2O", "1 C, 4 H y 4 O", "a cada lado"],
+   "say": "Con el metano: CH cuatro más dos O dos da CO dos más dos H dos O. Un carbono, cuatro hidrógenos y cuatro oxígenos a cada lado."},
+  {"type": "step", "n": 2, "title": ["Que te", "pregunte"],
+   "lines": ["\"Dame 3 para practicar", "y corrígeme una", "por una\""],
+   "say": "Luego pide: dame tres ecuaciones para practicar y corrígeme una por una. Cuenta tú los átomos para comprobar."},
+  {"type": "cta", "title": ["Comenta", "QUÍMICA"],
+   "say": "Comenta QUÍMICA y te paso el prompt. ¿Qué curso vas a reforzar en el verano?"}
+ ]
+}
