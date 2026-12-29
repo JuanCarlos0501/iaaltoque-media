@@ -1,0 +1,21 @@
+{
+ "id": "reel_165",
+ "titulo": "¿ChatGPT o Claude para tu Excel de gastos?",
+ "descripcion": "Mismo prompt en las dos versiones gratis: tabla de gastos de enero, total S/ 1 250 con SUMA, comida S/ 380 con SUMAR.SI y en rojo lo que pasa de S/ 200. ¿Tú cuál usas para tus cuentas? Guárdalo para después 📊",
+ "hashtags": ["#iaaltoque", "#excel", "#chatgpt", "#claude", "#trabajo"],
+ "scenes": [
+  {"type": "hook", "title": ["¿ChatGPT o Claude", "para tu Excel?"], "pill": "Las dos gratis",
+   "say": "Tu Excel de gastos de enero, con fórmulas y en rojo lo que se pasa. ¿Lo hace mejor ChatGPT o Claude? Mismo prompt en las dos."},
+  {"type": "step", "n": 1, "title": ["Mismo", "prompt"],
+   "lines": ["\"Crea un Excel de gastos", "de enero: fecha, gasto,", "categoría y monto. Total", "por categoría y en rojo", "si pasa de S/ 200\""],
+   "say": "Escribe en las dos versiones gratis: crea un Excel de gastos de enero con fecha, gasto, categoría y monto, total por categoría, y en rojo lo que pase de doscientos soles."},
+  {"type": "list", "badge": "LAS DOS DAN", "title": ["El", "resultado"],
+   "items": ["=SUMA(D2:D11)", "Total: S/ 1 250", "Comida: S/ 380", "Alquiler S/ 600 en rojo"],
+   "say": "Las dos te arman la tabla con diez gastos. Total con SUMA: mil doscientos cincuenta soles. Comida con SUMAR SI: trescientos ochenta. Y el alquiler de seiscientos sale en rojo."},
+  {"type": "list", "badge": "DIFERENCIA", "title": ["¿Cuál", "conviene?"],
+   "items": ["Claude: .xlsx para bajar", "ChatGPT: igual, con límite", "Revisa que cuadre"],
+   "say": "¿La diferencia? Claude gratis te entrega el archivo listo para descargar. ChatGPT gratis también, pero con un límite de archivos al día. En las dos, revisa que las sumas cuadren."},
+  {"type": "cta", "title": ["Comenta", "EXCEL"],
+   "say": "Comenta EXCEL y te paso el prompt. ¿Tú cuál usas para tus cuentas?"}
+ ]
+}

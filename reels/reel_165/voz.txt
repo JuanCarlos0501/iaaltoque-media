@@ -1,0 +1,9 @@
+Tu Excel de gastos de enero, con fórmulas y en rojo lo que se pasa. ¿Lo hace mejor ChatGPT o Claude? Mismo prompt en las dos.
+
+Escribe en las dos versiones gratis: crea un Excel de gastos de enero con fecha, gasto, categoría y monto, total por categoría, y en rojo lo que pase de doscientos soles.
+
+Las dos te arman la tabla con diez gastos. Total con SUMA: mil doscientos cincuenta soles. Comida con SUMAR SI: trescientos ochenta. Y el alquiler de seiscientos sale en rojo.
+
+¿La diferencia? Claude gratis te entrega el archivo listo para descargar. ChatGPT gratis también, pero con un límite de archivos al día. En las dos, revisa que las sumas cuadren.
+
+Comenta EXCEL y te paso el prompt. ¿Tú cuál usas para tus cuentas?
