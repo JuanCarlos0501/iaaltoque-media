@@ -59,4 +59,4 @@ Si una función es de pago, dilo en la narración y en la descripción ("con el 
 ## ChatGPT (OpenAI)
 - [x] ✅ reel 77 **Haz que la IA piense mejor antes de responderte** (pasos): botón Think en el plan gratis (desde ago 2026), para problemas difíciles.
 - [x] ❌ DESCARTADO: ChatGPT Atlas cerró el 9 ago 2026 (sin versión Windows). **Tu navegador con IA gratis** (lista): ChatGPT Atlas (gratis; macOS seguro, verificar Windows/móvil). El modo agente es de pago.
-- [ ] **¿Cuál hace mejor tu Excel gratis: ChatGPT o Claude?** (comparativa).
+- [x] ✅ reel 165 **¿Cuál hace mejor tu Excel gratis: ChatGPT o Claude?** (comparativa).
