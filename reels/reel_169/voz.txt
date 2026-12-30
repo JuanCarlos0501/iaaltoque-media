@@ -1,0 +1,11 @@
+Equis al cuadrado menos cinco equis más seis, igual a cero. Equis vale tres y vale dos. Así lo resuelves en diez segundos.
+
+En ChatGPT gratis escribe: resuelve equis al cuadrado menos cinco equis más seis igual a cero, con la fórmula general, paso a paso, como a un alumno de secundaria.
+
+Te responde: a es uno, b es menos cinco y c es seis. Be al cuadrado menos cuatro a c: veinticinco menos veinticuatro. Da uno.
+
+Entonces equis es cinco más o menos uno, entre dos. Equis vale tres y vale dos. Comprueba con el tres: nueve menos quince más seis, da cero.
+
+Luego activa Estudiar y aprender y pide: dame tres para practicar y corrígeme una por una. Intenta tú primero.
+
+Comenta FÓRMULA y te paso el prompt. ¿Qué tema de mate te cuesta más?

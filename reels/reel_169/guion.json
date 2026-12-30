@@ -1,0 +1,24 @@
+{
+ "id": "reel_169",
+ "titulo": "Ecuaciones de segundo grado con ChatGPT gratis",
+ "descripcion": "ChatGPT gratis resuelve x² − 5x + 6 = 0 paso a paso: discriminante 1, x = 3 y x = 2, y luego te corrige 3 para practicar. ¿Qué tema de mate te cuesta más? Guárdalo para después ✏️",
+ "hashtags": ["#iaaltoque", "#chatgpt", "#estudiar", "#matematicas", "#tareas"],
+ "scenes": [
+  {"type": "hook", "title": ["x = 3 y x = 2", "en 10 segundos"], "pill": "Gratis con ChatGPT",
+   "say": "Equis al cuadrado menos cinco equis más seis, igual a cero. Equis vale tres y vale dos. Así lo resuelves en diez segundos."},
+  {"type": "step", "n": 1, "title": ["Escribe", "esto"],
+   "lines": ["\"Resuelve x² − 5x + 6 = 0", "con la fórmula general,", "paso a paso, como a un", "alumno de secundaria\""],
+   "say": "En ChatGPT gratis escribe: resuelve equis al cuadrado menos cinco equis más seis igual a cero, con la fórmula general, paso a paso, como a un alumno de secundaria."},
+  {"type": "list", "badge": "RESULTADO", "title": ["El", "discriminante"],
+   "items": ["a = 1, b = −5, c = 6", "b² − 4ac = 25 − 24", "Da 1"],
+   "say": "Te responde: a es uno, b es menos cinco y c es seis. Be al cuadrado menos cuatro a c: veinticinco menos veinticuatro. Da uno."},
+  {"type": "list", "badge": "SOLUCIÓN", "title": ["Las dos", "respuestas"],
+   "items": ["x = (5 ± 1) ÷ 2", "x = 3 y x = 2", "Comprueba: 9 − 15 + 6 = 0"],
+   "say": "Entonces equis es cinco más o menos uno, entre dos. Equis vale tres y vale dos. Comprueba con el tres: nueve menos quince más seis, da cero."},
+  {"type": "step", "n": 2, "title": ["Que te", "pregunte"],
+   "lines": ["\"Dame 3 para practicar", "y corrígeme una", "por una\""],
+   "say": "Luego activa Estudiar y aprender y pide: dame tres para practicar y corrígeme una por una. Intenta tú primero."},
+  {"type": "cta", "title": ["Comenta", "FÓRMULA"],
+   "say": "Comenta FÓRMULA y te paso el prompt. ¿Qué tema de mate te cuesta más?"}
+ ]
+}
