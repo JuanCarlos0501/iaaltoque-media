@@ -1,0 +1,88 @@
+{
+ "id": "reel_168",
+ "titulo": "¿ChatGPT o Gemini para saber si te conviene en cuotas?",
+ "descripcion": "Celular de S/ 1 200 en 12 cuotas de S/ 120: pagas S/ 1 440, S/ 240 más. ChatGPT y Gemini gratis te lo calculan igual. ¿Tú compras al contado o en cuotas? Guárdalo para después 💳",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#finanzas",
+  "#ahorro"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Pagas S/ 240",
+    "de más"
+   ],
+   "pill": "ChatGPT vs Gemini",
+   "say": "Ese celular de mil doscientos soles en cuotas te cuesta doscientos cuarenta más. ¿Quién lo calcula mejor: ChatGPT o Gemini?"
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Celular a S/ 1 200 al",
+    "contado o 12 cuotas de",
+    "S/ 120. ¿Cuánto pago de",
+    "más? Paso a paso\""
+   ],
+   "say": "En las dos versiones gratis escribe: celular a mil doscientos soles al contado o doce cuotas de ciento veinte. ¿Cuánto pago de más? Paso a paso."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Las dos",
+    "dicen"
+   ],
+   "items": [
+    "12 × S/ 120 = S/ 1 440",
+    "1 440 − 1 200 = S/ 240",
+    "Pagas 20% más"
+   ],
+   "say": "Las dos dan lo mismo: doce por ciento veinte, mil cuatrocientos cuarenta. Menos mil doscientos, doscientos cuarenta soles de más. Pagas veinte por ciento más."
+  },
+  {
+   "type": "list",
+   "badge": "OTRA",
+   "title": [
+    "En 6",
+    "cuotas"
+   ],
+   "items": [
+    "6 × S/ 215 = S/ 1 290",
+    "Solo S/ 90 más",
+    "Ahorras S/ 150"
+   ],
+   "say": "Y en seis cuotas de doscientos quince: mil doscientos noventa. Solo noventa más. Te ahorras ciento cincuenta."
+  },
+  {
+   "type": "list",
+   "badge": "DIFERENCIA",
+   "title": [
+    "¿Cuál",
+    "elegir?"
+   ],
+   "items": [
+    "ChatGPT: arma el Excel",
+    "Gemini: lo pasa a Hojas",
+    "Revisa la TCEA del banco"
+   ],
+   "say": "ChatGPT te arma el Excel para comparar, Gemini lo pasa a Hojas de cálculo. Y revisa siempre la TCEA en la hoja resumen del banco."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "CUOTAS"
+   ],
+   "say": "Comenta CUOTAS y te paso el prompt. ¿Tú compras al contado o en cuotas?"
+  }
+ ]
+}
