@@ -1,0 +1,11 @@
+Necesitas trece en el final para aprobar con once. Gemini gratis te lo calcula en diez segundos.
+
+Escribe: saqué diez y doce en las prácticas, veinte por ciento cada una, y nueve en el parcial, que vale treinta. El final vale treinta. ¿Cuánto necesito para un once?
+
+Paso a paso: diez por cero punto dos, dos. Doce por cero punto dos, dos punto cuatro. Nueve por cero punto tres, dos punto siete. Llevas siete punto uno.
+
+Para llegar a once te faltan tres punto nueve. Divides entre cero punto tres y da trece. Necesitas trece en el final.
+
+Luego activa Aprendizaje guiado y pide: hazme cinco preguntas tipo examen y corrígeme una por una. Revisa los pesos en tu sílabo.
+
+Comenta NOTA y te paso el prompt. ¿Cuánto necesitas tú en tu final?

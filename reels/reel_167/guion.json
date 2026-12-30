@@ -1,0 +1,90 @@
+{
+ "id": "reel_167",
+ "titulo": "¿Cuánto necesitas en el final? Gemini te lo calcula",
+ "descripcion": "Gemini gratis calcula tu nota: con 10, 12 y 9 llevas 7.1 puntos y necesitas 13 en el final para salir con 11. ¿Cuánto necesitas tú en tu final? Guárdalo para después 📚",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#estudiar",
+  "#examenes",
+  "#universidad"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Necesitas 13",
+    "en el final"
+   ],
+   "pill": "Gratis con Gemini",
+   "say": "Necesitas trece en el final para aprobar con once. Gemini gratis te lo calcula en diez segundos."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "esto"
+   ],
+   "lines": [
+    "\"Saqué 10 y 12 en prácticas",
+    "(20% cada una) y 9 en el",
+    "parcial (30%). El final",
+    "vale 30%. ¿Cuánto necesito",
+    "para sacar 11?\""
+   ],
+   "say": "Escribe: saqué diez y doce en las prácticas, veinte por ciento cada una, y nueve en el parcial, que vale treinta. El final vale treinta. ¿Cuánto necesito para un once?"
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Lo que",
+    "ya tienes"
+   ],
+   "items": [
+    "10 × 0.2 = 2",
+    "12 × 0.2 = 2.4",
+    "9 × 0.3 = 2.7",
+    "Llevas 7.1 puntos"
+   ],
+   "say": "Paso a paso: diez por cero punto dos, dos. Doce por cero punto dos, dos punto cuatro. Nueve por cero punto tres, dos punto siete. Llevas siete punto uno."
+  },
+  {
+   "type": "list",
+   "badge": "FINAL",
+   "title": [
+    "Lo que",
+    "te falta"
+   ],
+   "items": [
+    "11 − 7.1 = 3.9",
+    "3.9 ÷ 0.3 = 13",
+    "Necesitas 13"
+   ],
+   "say": "Para llegar a once te faltan tres punto nueve. Divides entre cero punto tres y da trece. Necesitas trece en el final."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Que te",
+    "prepare"
+   ],
+   "lines": [
+    "\"Hazme 5 preguntas",
+    "tipo examen y",
+    "corrígeme una por una\""
+   ],
+   "say": "Luego activa Aprendizaje guiado y pide: hazme cinco preguntas tipo examen y corrígeme una por una. Revisa los pesos en tu sílabo."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "NOTA"
+   ],
+   "say": "Comenta NOTA y te paso el prompt. ¿Cuánto necesitas tú en tu final?"
+  }
+ ]
+}
