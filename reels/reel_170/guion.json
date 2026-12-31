@@ -1,0 +1,88 @@
+{
+ "id": "reel_170",
+ "titulo": "Probabilidad sin fórmulas con Gemini gratis",
+ "descripcion": "Gemini gratis te explica la probabilidad con 2 dados: sacar 7 es 6 de 36, o sea 1 de 6 (16.7%), y luego te toma 3 ejercicios. ¿Qué tema de mate te cuesta más? Guárdalo para después 🎲",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#estudiar",
+  "#matematicas",
+  "#tareas"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Sacar 7 con 2 dados:",
+    "1 de cada 6"
+   ],
+   "pill": "Gratis con Gemini",
+   "say": "Con dos dados, sacar siete te sale una de cada seis veces. Así lo entiendes en diez segundos, sin memorizar fórmulas."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "esto"
+   ],
+   "lines": [
+    "\"Explícame la probabilidad",
+    "de sacar 7 con 2 dados,",
+    "paso a paso, como a un",
+    "alumno de secundaria\""
+   ],
+   "say": "En Gemini gratis activa Aprendizaje guiado y escribe: explícame la probabilidad de sacar siete con dos dados, paso a paso, como a un alumno de secundaria."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Cuenta los",
+    "casos"
+   ],
+   "items": [
+    "6 × 6 = 36 resultados",
+    "Suman 7: 1+6, 2+5, 3+4…",
+    "6 casos de 36"
+   ],
+   "say": "Te responde: seis por seis, treinta y seis resultados. Suman siete: uno y seis, dos y cinco, tres y cuatro, y al revés. Seis casos de treinta y seis."
+  },
+  {
+   "type": "list",
+   "badge": "SOLUCIÓN",
+   "title": [
+    "La",
+    "respuesta"
+   ],
+   "items": [
+    "6 ÷ 36 = 1/6",
+    "Es 16.7%",
+    "Sacar 12: 1/36 = 2.8%"
+   ],
+   "say": "Seis entre treinta y seis es un sexto: dieciséis coma siete por ciento. Y sacar doce es solo uno de treinta y seis: dos coma ocho por ciento."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Que te",
+    "tome examen"
+   ],
+   "lines": [
+    "\"Dame 3 ejercicios",
+    "parecidos y corrígeme",
+    "uno por uno\""
+   ],
+   "say": "Luego pide: dame tres ejercicios parecidos y corrígeme uno por uno. Intenta tú primero y revisa con tu libro."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "DADOS"
+   ],
+   "say": "Comenta DADOS y te paso el prompt. ¿Qué tema de mate te cuesta más?"
+  }
+ ]
+}

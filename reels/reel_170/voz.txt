@@ -1,0 +1,11 @@
+Con dos dados, sacar siete te sale una de cada seis veces. Así lo entiendes en diez segundos, sin memorizar fórmulas.
+
+En Gemini gratis activa Aprendizaje guiado y escribe: explícame la probabilidad de sacar siete con dos dados, paso a paso, como a un alumno de secundaria.
+
+Te responde: seis por seis, treinta y seis resultados. Suman siete: uno y seis, dos y cinco, tres y cuatro, y al revés. Seis casos de treinta y seis.
+
+Seis entre treinta y seis es un sexto: dieciséis coma siete por ciento. Y sacar doce es solo uno de treinta y seis: dos coma ocho por ciento.
+
+Luego pide: dame tres ejercicios parecidos y corrígeme uno por uno. Intenta tú primero y revisa con tu libro.
+
+Comenta DADOS y te paso el prompt. ¿Qué tema de mate te cuesta más?
