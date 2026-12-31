@@ -1,0 +1,88 @@
+{
+ "id": "reel_172",
+ "titulo": "Tu mapa conceptual en 10 segundos con ChatGPT",
+ "descripcion": "ChatGPT gratis te arma el mapa conceptual de la fotosíntesis: 4 ramas y 8 ideas para copiar en tu cuaderno, y luego 5 preguntas de examen. ¿De qué tema lo harías? Guárdalo para después 🌿",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#estudiar",
+  "#examen",
+  "#tareas"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "4 ramas y 8 ideas",
+    "en 10 segundos"
+   ],
+   "pill": "Gratis con ChatGPT",
+   "say": "Tu mapa conceptual de la fotosíntesis, con cuatro ramas y ocho ideas, listo en diez segundos. Sin saber por dónde empezar."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "esto"
+   ],
+   "lines": [
+    "\"Mapa conceptual de la",
+    "fotosíntesis: tema al",
+    "centro, 4 ramas y 2 ideas",
+    "por rama, para copiar\""
+   ],
+   "say": "En ChatGPT gratis escribe: mapa conceptual de la fotosíntesis, tema al centro, cuatro ramas y dos ideas por rama, para copiar en mi cuaderno."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Las primeras",
+    "ramas"
+   ],
+   "items": [
+    "Dónde: hojas, cloroplastos",
+    "Entra: luz, agua y CO2",
+    "Sale: glucosa y oxígeno"
+   ],
+   "say": "Te responde con el esquema: dónde pasa, en las hojas y los cloroplastos. Qué entra: luz, agua y dióxido de carbono. Qué sale: glucosa y oxígeno."
+  },
+  {
+   "type": "list",
+   "badge": "RAMA 4",
+   "title": [
+    "Las dos",
+    "fases"
+   ],
+   "items": [
+    "Fase luminosa",
+    "Fase oscura (Calvin)",
+    "4 ramas, 8 ideas"
+   ],
+   "say": "Y la cuarta rama, las fases: la fase luminosa y la fase oscura, o ciclo de Calvin. Cuatro ramas, ocho ideas."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Que te",
+    "pregunte"
+   ],
+   "lines": [
+    "\"Hazme 5 preguntas de",
+    "examen y corrígeme",
+    "una por una\""
+   ],
+   "say": "Luego pide: hazme cinco preguntas de examen y corrígeme una por una. Cópialo a mano y compáralo con tu libro."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "MAPA"
+   ],
+   "say": "Comenta MAPA y te paso el prompt. ¿De qué tema harías tu mapa conceptual?"
+  }
+ ]
+}
