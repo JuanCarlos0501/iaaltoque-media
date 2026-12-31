@@ -1,0 +1,88 @@
+{
+ "id": "reel_171",
+ "titulo": "¿ChatGPT o Gemini para tu recibo por honorarios?",
+ "descripcion": "Recibo por honorarios de S/ 2 000: te retienen 8%, S/ 160, y te llegan S/ 1 840. ChatGPT y Gemini gratis lo calculan igual. ¿Tú emites recibos? Guárdalo para después 🧾",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#sunat",
+  "#trabajo"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "S/ 2 000 y te",
+    "llegan S/ 1 840"
+   ],
+   "pill": "ChatGPT vs Gemini",
+   "say": "Emites un recibo por honorarios de dos mil soles y te llegan mil ochocientos cuarenta. ¿Quién lo explica mejor: ChatGPT o Gemini?"
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Emití un recibo por",
+    "honorarios de S/ 2 000 a",
+    "una empresa. ¿Cuánto me",
+    "retienen? Paso a paso\""
+   ],
+   "say": "En las dos versiones gratis escribe: emití un recibo por honorarios de dos mil soles a una empresa. ¿Cuánto me retienen? Paso a paso."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Las dos",
+    "dicen"
+   ],
+   "items": [
+    "Pasa S/ 1 500: retienen 8%",
+    "8% de 2 000 = S/ 160",
+    "Te llegan S/ 1 840"
+   ],
+   "say": "Las dos dan lo mismo: como pasa de mil quinientos, te retienen el ocho por ciento. Ciento sesenta soles. Te llegan mil ochocientos cuarenta."
+  },
+  {
+   "type": "list",
+   "badge": "OTRA",
+   "title": [
+    "Para no",
+    "perder"
+   ],
+   "items": [
+    "S/ 1 400: sin retención",
+    "Ganas hasta S/ 4 010/mes",
+    "Pide suspensión en SUNAT"
+   ],
+   "say": "Un recibo de mil cuatrocientos no tiene retención. Y si al mes no pasas de cuatro mil diez soles, puedes pedir la suspensión en SUNAT y cobrar completo."
+  },
+  {
+   "type": "list",
+   "badge": "DIFERENCIA",
+   "title": [
+    "¿Cuál",
+    "elegir?"
+   ],
+   "items": [
+    "ChatGPT: arma la tabla",
+    "Gemini: lo pasa a Hojas",
+    "Confirma en sunat.gob.pe"
+   ],
+   "say": "ChatGPT te arma la tabla de tus recibos, Gemini la pasa a Hojas de cálculo. Y confirma los montos en la página de SUNAT."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "RECIBO"
+   ],
+   "say": "Comenta RECIBO y te paso el prompt. ¿Tú emites recibos?"
+  }
+ ]
+}

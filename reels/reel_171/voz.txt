@@ -1,0 +1,11 @@
+Emites un recibo por honorarios de dos mil soles y te llegan mil ochocientos cuarenta. ¿Quién lo explica mejor: ChatGPT o Gemini?
+
+En las dos versiones gratis escribe: emití un recibo por honorarios de dos mil soles a una empresa. ¿Cuánto me retienen? Paso a paso.
+
+Las dos dan lo mismo: como pasa de mil quinientos, te retienen el ocho por ciento. Ciento sesenta soles. Te llegan mil ochocientos cuarenta.
+
+Un recibo de mil cuatrocientos no tiene retención. Y si al mes no pasas de cuatro mil diez soles, puedes pedir la suspensión en SUNAT y cobrar completo.
+
+ChatGPT te arma la tabla de tus recibos, Gemini la pasa a Hojas de cálculo. Y confirma los montos en la página de SUNAT.
+
+Comenta RECIBO y te paso el prompt. ¿Tú emites recibos?
