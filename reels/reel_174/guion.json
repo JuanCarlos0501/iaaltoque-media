@@ -1,0 +1,88 @@
+{
+ "id": "reel_174",
+ "titulo": "¿ChatGPT o Gemini para saber cuánto gana tu ahorro?",
+ "descripcion": "Mismo prompt en ChatGPT y Gemini gratis: S/ 5 000 en cuenta de ahorros al 0.5% dan S/ 25 al año; a plazo al 4% TREA, S/ 200. ¿Tú ahorras en cuenta o a plazo? Guárdalo para después 💰",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#ahorro",
+  "#finanzas"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "S/ 25 o S/ 200",
+    "por el mismo ahorro"
+   ],
+   "pill": "ChatGPT vs Gemini gratis",
+   "say": "Cinco mil soles ahorrados: en un año te dan veinticinco soles o doscientos. Le pregunté a ChatGPT y a Gemini."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Tengo S/ 5 000, ¿cuánto",
+    "gano en 1 año: ahorro al",
+    "0.5% o a plazo al 4%",
+    "TREA? Paso a paso\""
+   ],
+   "say": "Mismo prompt en las dos gratis: tengo cinco mil soles, ¿cuánto gano en un año, en una cuenta de ahorros al cero punto cinco por ciento o a plazo al cuatro por ciento TREA? Paso a paso."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Las dos",
+    "dicen"
+   ],
+   "items": [
+    "Ahorro 0.5%: S/ 25",
+    "Plazo 4%: S/ 200",
+    "8 veces más"
+   ],
+   "say": "Las dos aciertan: en la cuenta de ahorros ganas veinticinco soles. A plazo, doscientos. Ocho veces más."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "Antes de",
+    "abrirlo"
+   ],
+   "items": [
+    "A 6 meses: casi S/ 100",
+    "Si retiras antes, pierdes",
+    "La TREA cambia por banco"
+   ],
+   "say": "A seis meses, casi cien soles. Si lo retiras antes, pierdes parte del interés. Y la TREA cambia según el banco."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Compara",
+    "la tasa"
+   ],
+   "lines": [
+    "Busca en la SBS:",
+    "\"Compara el rendimiento",
+    "de los depósitos\""
+   ],
+   "say": "Antes de abrirlo, busca la TREA real en el comparador de la SBS: compara el rendimiento de los depósitos."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "AHORRO"
+   ],
+   "say": "Comenta AHORRO y te paso el prompt. ¿Tú ahorras en cuenta o a plazo?"
+  }
+ ]
+}
