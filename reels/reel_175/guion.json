@@ -1,0 +1,88 @@
+{
+ "id": "reel_175",
+ "titulo": "Sistemas de ecuaciones en 10 segundos con ChatGPT",
+ "descripcion": "ChatGPT gratis con Estudiar y aprender te resuelve x + y = 10 y x − y = 2 paso a paso: x = 6, y = 4, y te explica por qué. ¿Qué tema de mate te cuesta más? Guárdalo para después 📐",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#matematicas",
+  "#estudiar",
+  "#tareas"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "x = 6, y = 4",
+    "en 10 segundos"
+   ],
+   "pill": "Gratis con ChatGPT",
+   "say": "Tu sistema de ecuaciones resuelto en diez segundos: equis igual a seis, ye igual a cuatro. Y entiendes cómo."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "esto"
+   ],
+   "lines": [
+    "\"Resuelve x + y = 10 y",
+    "x − y = 2 por reducción,",
+    "paso a paso, como a un",
+    "alumno de secundaria\""
+   ],
+   "say": "En ChatGPT gratis activa Estudiar y aprender y escribe: resuelve equis más ye igual a diez, y equis menos ye igual a dos, por reducción, paso a paso, como a un alumno de secundaria."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Paso a",
+    "paso"
+   ],
+   "items": [
+    "Sumas: 2x = 12",
+    "x = 12 ÷ 2 = 6",
+    "y = 10 − 6 = 4"
+   ],
+   "say": "Te explica: sumas las dos ecuaciones y la ye se va. Dos equis igual a doce, equis igual a seis. Reemplazas: ye igual a diez menos seis, cuatro."
+  },
+  {
+   "type": "list",
+   "badge": "COMPRUEBA",
+   "title": [
+    "¿Cumple?",
+    "Sí"
+   ],
+   "items": [
+    "6 + 4 = 10",
+    "6 − 4 = 2",
+    "Otro: x = 4, y = 3"
+   ],
+   "say": "Comprueba: seis más cuatro, diez; seis menos cuatro, dos. Con dos equis más ye igual a once y equis menos ye igual a uno, sale equis cuatro, ye tres."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Que te",
+    "corrija"
+   ],
+   "lines": [
+    "\"Dame 3 sistemas",
+    "parecidos y corrígeme",
+    "uno por uno\""
+   ],
+   "say": "Luego pide: dame tres sistemas parecidos y corrígeme uno por uno. Inténtalo tú primero."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "SISTEMA"
+   ],
+   "say": "Comenta SISTEMA y te paso el prompt. ¿Qué tema de mate te cuesta más?"
+  }
+ ]
+}

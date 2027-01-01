@@ -1,0 +1,11 @@
+Tu sistema de ecuaciones resuelto en diez segundos: equis igual a seis, ye igual a cuatro. Y entiendes cómo.
+
+En ChatGPT gratis activa Estudiar y aprender y escribe: resuelve equis más ye igual a diez, y equis menos ye igual a dos, por reducción, paso a paso, como a un alumno de secundaria.
+
+Te explica: sumas las dos ecuaciones y la ye se va. Dos equis igual a doce, equis igual a seis. Reemplazas: ye igual a diez menos seis, cuatro.
+
+Comprueba: seis más cuatro, diez; seis menos cuatro, dos. Con dos equis más ye igual a once y equis menos ye igual a uno, sale equis cuatro, ye tres.
+
+Luego pide: dame tres sistemas parecidos y corrígeme uno por uno. Inténtalo tú primero.
+
+Comenta SISTEMA y te paso el prompt. ¿Qué tema de mate te cuesta más?
