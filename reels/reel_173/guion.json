@@ -1,0 +1,88 @@
+{
+ "id": "reel_173",
+ "titulo": "Calcula tus descuentos en 10 segundos con Gemini",
+ "descripcion": "¿30% + 20% de descuento es la mitad? No: Gemini gratis te saca que pagas S/ 140 y no S/ 125, un descuento real de 44%. ¿Qué vas a comprar en las rebajas? Guárdalo para después 🛍️",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#descuentos",
+  "#ahorro",
+  "#trucos"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "¿30% + 20% = 50%?",
+    "No: pagas S/ 140"
+   ],
+   "pill": "Gratis con Gemini",
+   "say": "Zapatillas de doscientos cincuenta soles con treinta más veinte por ciento de descuento. ¿Pagas la mitad? No: pagas ciento cuarenta."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "esto"
+   ],
+   "lines": [
+    "\"Zapatillas de S/ 250 con",
+    "30% de descuento y 20%",
+    "adicional en caja, ¿cuánto",
+    "pago? Paso a paso\""
+   ],
+   "say": "En Gemini gratis escribe: zapatillas de doscientos cincuenta soles con treinta por ciento de descuento y veinte adicional en caja, ¿cuánto pago? Paso a paso."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Lo que",
+    "pagas"
+   ],
+   "items": [
+    "250 − 30% = S/ 175",
+    "175 − 20% = S/ 140",
+    "Ahorras S/ 110"
+   ],
+   "say": "Te responde: el treinta por ciento de doscientos cincuenta son setenta y cinco, quedan ciento setenta y cinco. El veinte sale de eso: treinta y cinco menos. Pagas ciento cuarenta."
+  },
+  {
+   "type": "list",
+   "badge": "OJO",
+   "title": [
+    "El descuento",
+    "real"
+   ],
+   "items": [
+    "Es 44%, no 50%",
+    "La mitad sería S/ 125",
+    "Pagas S/ 15 más"
+   ],
+   "say": "El descuento real es cuarenta y cuatro por ciento, no cincuenta. Si fuera la mitad, pagarías ciento veinticinco."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Compara",
+    "ofertas"
+   ],
+   "lines": [
+    "\"Compara estas 3 ofertas",
+    "y dime cuál me",
+    "conviene más\""
+   ],
+   "say": "Luego pega tres ofertas y pide: dime cuál me conviene. Revisa el precio en caja."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "OFERTA"
+   ],
+   "say": "Comenta OFERTA y te paso el prompt. ¿Qué vas a comprar en las rebajas de enero?"
+  }
+ ]
+}

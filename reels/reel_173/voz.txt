@@ -1,0 +1,11 @@
+Zapatillas de doscientos cincuenta soles con treinta más veinte por ciento de descuento. ¿Pagas la mitad? No: pagas ciento cuarenta.
+
+En Gemini gratis escribe: zapatillas de doscientos cincuenta soles con treinta por ciento de descuento y veinte adicional en caja, ¿cuánto pago? Paso a paso.
+
+Te responde: el treinta por ciento de doscientos cincuenta son setenta y cinco, quedan ciento setenta y cinco. El veinte sale de eso: treinta y cinco menos. Pagas ciento cuarenta.
+
+El descuento real es cuarenta y cuatro por ciento, no cincuenta. Si fuera la mitad, pagarías ciento veinticinco.
+
+Luego pega tres ofertas y pide: dime cuál me conviene. Revisa el precio en caja.
+
+Comenta OFERTA y te paso el prompt. ¿Qué vas a comprar en las rebajas de enero?
