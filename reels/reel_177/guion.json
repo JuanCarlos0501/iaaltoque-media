@@ -1,0 +1,89 @@
+{
+ "id": "reel_177",
+ "titulo": "¿ChatGPT o Gemini: cuánto gasta tu ventilador?",
+ "descripcion": "Mismo prompt en ChatGPT y Gemini gratis: ventilador de 60 W, 8 horas al día, S/ 11.52 al mes; aire de 1 200 W, 4 horas, S/ 115.20. ¿Tú usas ventilador o aire? Guárdalo para después",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#gemini",
+  "#ahorro",
+  "#verano"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Ventilador: S/ 11",
+    "Aire: S/ 115"
+   ],
+   "pill": "ChatGPT vs Gemini",
+   "say": "Tu ventilador te cuesta once soles al mes. El aire, ciento quince. Así lo calculas en diez segundos."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "El mismo",
+    "prompt"
+   ],
+   "lines": [
+    "\"Ventilador de 60 W, 8 h",
+    "al día; aire de 1 200 W,",
+    "4 h al día. El kWh a",
+    "S/ 0.80, ¿cuánto pago",
+    "al mes? Paso a paso\""
+   ],
+   "say": "Escribe lo mismo en ChatGPT y en Gemini gratis: ventilador de sesenta watts, ocho horas al día; aire de mil doscientos watts, cuatro horas; kilovatio hora a ochenta céntimos. ¿Cuánto pago al mes?"
+  },
+  {
+   "type": "list",
+   "badge": "VENTILADOR",
+   "title": [
+    "Las dos",
+    "aciertan"
+   ],
+   "items": [
+    "60 W × 8 h = 0.48 kWh",
+    "× 30 días = 14.4 kWh",
+    "× S/ 0.80 = S/ 11.52"
+   ],
+   "say": "Las dos aciertan. Ventilador: cero coma cuarenta y ocho kilovatios al día, catorce coma cuatro al mes, once soles con cincuenta y dos."
+  },
+  {
+   "type": "list",
+   "badge": "AIRE",
+   "title": [
+    "10 veces",
+    "más"
+   ],
+   "items": [
+    "1 200 W × 4 h = 4.8 kWh",
+    "× 30 días = 144 kWh",
+    "× S/ 0.80 = S/ 115.20"
+   ],
+   "say": "Aire: cuatro coma ocho al día, ciento cuarenta y cuatro al mes, ciento quince con veinte. Diez veces más."
+  },
+  {
+   "type": "list",
+   "badge": "DIFERENCIA",
+   "title": [
+    "¿Cuál",
+    "conviene?"
+   ],
+   "items": [
+    "ChatGPT: tabla con total",
+    "Gemini: la pasa a Hojas",
+    "Watts: en la etiqueta"
+   ],
+   "say": "ChatGPT te arma una tabla con el total; Gemini la pasa a Hojas de cálculo. Los watts están en la etiqueta y el precio del kilovatio, en tu recibo."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "LUZ"
+   ],
+   "say": "Comenta LUZ y te paso el prompt. ¿Tú usas ventilador o aire?"
+  }
+ ]
+}

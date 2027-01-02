@@ -1,0 +1,11 @@
+Tu ventilador te cuesta once soles al mes. El aire, ciento quince. Así lo calculas en diez segundos.
+
+Escribe lo mismo en ChatGPT y en Gemini gratis: ventilador de sesenta watts, ocho horas al día; aire de mil doscientos watts, cuatro horas; kilovatio hora a ochenta céntimos. ¿Cuánto pago al mes?
+
+Las dos aciertan. Ventilador: cero coma cuarenta y ocho kilovatios al día, catorce coma cuatro al mes, once soles con cincuenta y dos.
+
+Aire: cuatro coma ocho al día, ciento cuarenta y cuatro al mes, ciento quince con veinte. Diez veces más.
+
+ChatGPT te arma una tabla con el total; Gemini la pasa a Hojas de cálculo. Los watts están en la etiqueta y el precio del kilovatio, en tu recibo.
+
+Comenta LUZ y te paso el prompt. ¿Tú usas ventilador o aire?
