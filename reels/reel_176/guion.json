@@ -1,0 +1,91 @@
+{
+ "id": "reel_176",
+ "titulo": "Tu carta de renuncia en 10 segundos con Gemini",
+ "descripcion": "Gemini gratis te escribe la carta de renuncia con el pedido de exoneración del preaviso de 30 días. Si no te responden por escrito en 3 días, se entiende aceptada. ¿Tú avisarías con 30 días? Guárdalo para después",
+ "hashtags": [
+  "#iaaltoque",
+  "#gemini",
+  "#trabajo",
+  "#renuncia",
+  "#peru"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "Tu carta de renuncia",
+    "en 10 segundos"
+   ],
+   "pill": "Gratis con Gemini",
+   "say": "Tu carta de renuncia lista en diez segundos, sin saber redactar, y con el truco para no esperar treinta días."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "esto"
+   ],
+   "lines": [
+    "\"Carta de renuncia a mi",
+    "cargo de asistente de",
+    "ventas, pide exonerar el",
+    "preaviso de 30 días,",
+    "tono cordial\""
+   ],
+   "say": "Abre Gemini gratis y escribe: carta de renuncia a mi cargo de asistente de ventas, pide exonerar el preaviso de treinta días, tono cordial."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tu carta",
+    "lista"
+   ],
+   "items": [
+    "Fecha y a quién va",
+    "Renuncio al cargo de…",
+    "Pido exonerar 30 días",
+    "Gracias + firma y DNI"
+   ],
+   "say": "Te da la carta completa: fecha, a quién va, renuncio al cargo de asistente de ventas, solicito exonerar el plazo de treinta días, un agradecimiento y tu firma con DNI."
+  },
+  {
+   "type": "list",
+   "badge": "LOS NÚMEROS",
+   "title": [
+    "Lo que",
+    "dice la ley"
+   ],
+   "items": [
+    "Preaviso: 30 días",
+    "Sin respuesta en 3 días:",
+    "exoneración aceptada",
+    "Liquidación: 48 horas"
+   ],
+   "say": "En Perú el preaviso es de treinta días. Si la empresa no rechaza por escrito tu exoneración en tres días, se entiende aceptada. Y tu liquidación se paga en cuarenta y ocho horas."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "Pide tu",
+    "cargo"
+   ],
+   "lines": [
+    "Imprime dos copias",
+    "y que te firmen una",
+    "con fecha y sello"
+   ],
+   "say": "Imprime dos copias y pide que te firmen una con fecha y sello. Esa es tu prueba."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "CARTA"
+   ],
+   "say": "Comenta CARTA y te paso el prompt. ¿Tú avisarías con treinta días?"
+  }
+ ]
+}
