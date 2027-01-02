@@ -1,0 +1,91 @@
+{
+ "id": "reel_178",
+ "titulo": "Tu plan de estudio para admisión con ChatGPT",
+ "descripcion": "ChatGPT gratis te arma un plan de 8 semanas para tu examen de admisión: 96 horas repartidas por curso, 4 pomodoros al día y simulacro cada sábado. ¿A qué universidad postulas? Guárdalo para después",
+ "hashtags": [
+  "#iaaltoque",
+  "#chatgpt",
+  "#admision",
+  "#estudiar",
+  "#examen"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title": [
+    "96 horas de estudio",
+    "ya organizadas"
+   ],
+   "pill": "Gratis con ChatGPT",
+   "say": "Noventa y seis horas de estudio para admisión, ya organizadas por curso y por día. Tu propio plan, gratis."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": [
+    "Escribe",
+    "esto"
+   ],
+   "lines": [
+    "\"Tengo 8 semanas para",
+    "admisión, 2 horas al día",
+    "de lunes a sábado: mate,",
+    "verbal, ciencias e",
+    "historia. Plan semanal\""
+   ],
+   "say": "En ChatGPT gratis escribe: tengo ocho semanas para admisión, dos horas al día de lunes a sábado: matemática, verbal, ciencias e historia. Arma un plan semanal."
+  },
+  {
+   "type": "list",
+   "badge": "RESULTADO",
+   "title": [
+    "Tus 96",
+    "horas"
+   ],
+   "items": [
+    "8 × 6 días × 2 h = 96 h",
+    "Mate 32 h · Verbal 32 h",
+    "Ciencias 16 · Historia 16"
+   ],
+   "say": "Te hace la cuenta: ocho semanas, seis días, dos horas: noventa y seis horas. Treinta y dos para matemática y verbal, dieciséis para ciencias e historia."
+  },
+  {
+   "type": "list",
+   "badge": "TU SEMANA",
+   "title": [
+    "Día por",
+    "día"
+   ],
+   "items": [
+    "Lun y jue: matemática",
+    "Mar y vie: verbal",
+    "Mié: ciencias",
+    "Sáb: historia + simulacro"
+   ],
+   "say": "Y la semana: lunes y jueves matemática, martes y viernes verbal, miércoles ciencias, sábado historia y simulacro."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": [
+    "4 pomodoros",
+    "al día"
+   ],
+   "lines": [
+    "25 min de estudio",
+    "+ 5 min de descanso",
+    "\"Cada sábado dame 10",
+    "preguntas y corrígeme\""
+   ],
+   "say": "Cada día, cuatro pomodoros de veinticinco minutos con cinco de descanso. Y el sábado pide: dame diez preguntas y corrígeme una por una."
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Comenta",
+    "PLAN"
+   ],
+   "say": "Comenta PLAN y te paso el prompt. ¿A qué universidad postulas?"
+  }
+ ]
+}

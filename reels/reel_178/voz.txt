@@ -1,0 +1,11 @@
+Noventa y seis horas de estudio para admisión, ya organizadas por curso y por día. Tu propio plan, gratis.
+
+En ChatGPT gratis escribe: tengo ocho semanas para admisión, dos horas al día de lunes a sábado: matemática, verbal, ciencias e historia. Arma un plan semanal.
+
+Te hace la cuenta: ocho semanas, seis días, dos horas: noventa y seis horas. Treinta y dos para matemática y verbal, dieciséis para ciencias e historia.
+
+Y la semana: lunes y jueves matemática, martes y viernes verbal, miércoles ciencias, sábado historia y simulacro.
+
+Cada día, cuatro pomodoros de veinticinco minutos con cinco de descanso. Y el sábado pide: dame diez preguntas y corrígeme una por una.
+
+Comenta PLAN y te paso el prompt. ¿A qué universidad postulas?
